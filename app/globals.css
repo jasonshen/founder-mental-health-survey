@@ -1149,3 +1149,820 @@ footer.foot a:hover {
   padding-top: 24px;
   border-top: 1px solid var(--line);
 }
+
+/* ---------- Public results page (/results/2026) ---------- */
+
+/* Headline stat band */
+.stat-band {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 8px 0 4px;
+}
+.stat-cell {
+  flex: 1 1 130px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 16px 18px;
+  background: #fff;
+}
+.stat-cell .stat-num {
+  font-family: var(--font-serif), Georgia, serif;
+  font-size: 30px;
+  font-weight: 500;
+  line-height: 1;
+  color: var(--ink);
+}
+.stat-cell .stat-lab {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 6px;
+  letter-spacing: 0.01em;
+}
+
+/* One question's distribution */
+.dist {
+  padding: 22px 0;
+  border-top: 1px solid var(--line);
+}
+.dist:first-of-type {
+  border-top: none;
+}
+.dist-h {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+.dist-q {
+  font-family: var(--font-inter), sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink);
+  margin: 0;
+}
+.dist-n {
+  font-size: 12px;
+  color: var(--muted);
+  white-space: nowrap;
+}
+.dist-stats {
+  font-family: var(--font-inter), sans-serif;
+  font-size: 12.5px;
+  color: var(--muted);
+  margin: -4px 0 16px;
+}
+.dist-stats strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+.dist-row {
+  display: grid;
+  grid-template-columns: 168px 1fr 64px;
+  align-items: center;
+  gap: 12px;
+  margin: 7px 0;
+}
+.dist-row .dist-label {
+  font-size: 12.5px;
+  color: var(--ink-2);
+  text-align: right;
+  line-height: 1.3;
+}
+.dist-track {
+  display: block;
+  height: 18px;
+  background: var(--line);
+  border-radius: 3px;
+  overflow: hidden;
+}
+.dist-fill {
+  display: block;
+  height: 100%;
+  background: var(--orange);
+  border-radius: 3px;
+  min-width: 2px;
+}
+.dist-row.lead .dist-fill {
+  background: var(--orange-deep, var(--orange));
+}
+.dist-val {
+  font-size: 12.5px;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+.dist-val .dist-ct {
+  color: var(--muted);
+  margin-left: 5px;
+}
+@media (max-width: 560px) {
+  .dist-row {
+    grid-template-columns: 110px 1fr 56px;
+    gap: 8px;
+  }
+  .dist-row .dist-label {
+    font-size: 11.5px;
+  }
+}
+
+/* ─── Table of contents ───────────────────────────────────────────── */
+.results-toc {
+  margin: 24px 0 12px;
+  padding: 16px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.toc-label {
+  font-family: var(--font-inter), sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+.toc-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.toc-item {
+  font-size: 12px;
+  color: var(--ink-2);
+  text-decoration: none;
+  padding: 4px 10px;
+  border-radius: 4px;
+  background: #f8f7f5;
+  transition: background 0.15s, color 0.15s;
+  white-space: nowrap;
+}
+.toc-item:hover {
+  background: var(--orange);
+  color: #fff;
+}
+.toc-num {
+  font-weight: 600;
+  margin-right: 4px;
+  color: var(--muted);
+}
+.toc-item:hover .toc-num {
+  color: #fff;
+}
+
+/* ─── Accordion sections ──────────────────────────────────────────── */
+.acc-section {
+  border-top: 1px solid var(--line);
+  margin-top: 0;
+}
+.acc-section[open] {
+  padding-bottom: 8px;
+}
+.acc-section-summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 0 12px;
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
+}
+.acc-section-summary::-webkit-details-marker {
+  display: none;
+}
+.acc-section-summary::marker {
+  content: "";
+}
+.acc-section-title {
+  font-family: var(--font-serif), Georgia, serif;
+  font-size: 19px;
+  font-weight: 400;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+}
+.acc-section-num {
+  font-family: var(--font-inter), sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+  margin-right: 6px;
+}
+.acc-chevron {
+  color: var(--muted);
+  flex-shrink: 0;
+  transition: transform 0.2s;
+}
+.acc-section[open] > .acc-section-summary .acc-chevron {
+  transform: rotate(180deg);
+}
+.acc-section:not([open]) > .acc-section-summary .acc-chevron {
+  transform: rotate(0deg);
+}
+.acc-section-body {
+  padding-bottom: 8px;
+}
+.acc-section-body > p:first-child {
+  margin-top: 0;
+  font-size: 14px;
+  color: var(--ink-2);
+  line-height: 1.6;
+}
+
+/* ─── Section insight text ────────────────────────────────────────── */
+.section-insight {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--ink-2);
+  margin: -4px 0 20px;
+  padding: 14px 18px;
+  background: #f8f7f5;
+  border-radius: 6px;
+  border-left: 3px solid var(--orange);
+}
+.section-insight strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* ─── Subsection labels ───────────────────────────────────────────── */
+.subsection-label {
+  font-family: var(--font-inter), sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 28px 0 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--line);
+}
+
+/* ─── Footnote ────────────────────────────────────────────────────── */
+.footnote {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.5;
+  margin-top: 12px;
+}
+
+/* ─── Scale bar (0–10 items) ──────────────────────────────────────── */
+.scale-item {
+  display: grid;
+  grid-template-columns: 1fr 180px 36px;
+  align-items: center;
+  gap: 14px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+}
+.scale-item:first-of-type {
+  border-top: 1px solid var(--line);
+}
+.scale-text {
+  font-size: 13px;
+  color: var(--ink-2);
+  line-height: 1.4;
+}
+.scale-bar-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.scale-track-bg {
+  display: block;
+  position: relative;
+  height: 16px;
+  background: var(--line);
+  border-radius: 3px;
+  overflow: visible;
+}
+.scale-iqr {
+  display: block;
+  position: absolute;
+  top: 0;
+  height: 100%;
+  background: var(--orange);
+  opacity: 0.35;
+  border-radius: 3px;
+}
+.scale-dot {
+  display: block;
+  position: absolute;
+  top: 50%;
+  width: 10px;
+  height: 10px;
+  margin-left: -5px;
+  margin-top: -5px;
+  background: var(--orange-deep, var(--orange));
+  border-radius: 50%;
+  border: 2px solid #fff;
+  box-shadow: 0 0 0 1px var(--orange-deep, var(--orange));
+}
+.scale-endpoints {
+  display: flex;
+  justify-content: space-between;
+  font-size: 10px;
+  color: var(--muted);
+  padding: 0 1px;
+}
+.scale-median {
+  font-family: var(--font-inter), sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--ink);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 560px) {
+  .scale-item {
+    grid-template-columns: 1fr 120px 30px;
+    gap: 8px;
+  }
+  .scale-text {
+    font-size: 12px;
+  }
+}
+
+/* ─── Composite score card (PHQ-9, GAD-7, ASRS) ──────────────────── */
+.composite-card {
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 20px;
+  margin: 12px 0 8px;
+  background: #fff;
+}
+.composite-header {
+  margin-bottom: 14px;
+}
+.composite-title {
+  font-family: var(--font-inter), sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink);
+}
+.composite-meta {
+  font-size: 12.5px;
+  color: var(--muted);
+  margin-top: 4px;
+}
+.composite-meta strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* Stacked severity bar */
+.severity-track {
+  display: flex;
+  height: 28px;
+  border-radius: 4px;
+  overflow: hidden;
+  gap: 1px;
+}
+.severity-seg {
+  display: block;
+  height: 100%;
+  min-width: 3px;
+  transition: width 0.3s;
+}
+
+/* Severity legend */
+.severity-legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  margin-top: 12px;
+}
+.severity-label {
+  font-size: 12px;
+  color: var(--ink-2);
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.severity-label strong {
+  font-weight: 600;
+  color: var(--ink);
+}
+.severity-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+/* ─── Subscale cards (MBI, Dark Triad) ────────────────────────────── */
+.subscale-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 12px 0;
+}
+.subscale-grid-wide .subscale-card {
+  flex: 1 1 280px;
+}
+.subscale-card {
+  flex: 1 1 200px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 16px;
+  background: #fff;
+}
+.subscale-name {
+  font-family: var(--font-inter), sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: 2px;
+}
+.subscale-desc {
+  font-size: 12px;
+  color: var(--muted);
+  margin-bottom: 10px;
+  line-height: 1.4;
+}
+.subscale-track {
+  display: block;
+  position: relative;
+  height: 16px;
+  background: var(--line);
+  border-radius: 3px;
+  overflow: visible;
+  margin-bottom: 4px;
+}
+.subscale-fill {
+  display: block;
+  height: 100%;
+  background: var(--orange);
+  border-radius: 3px;
+  min-width: 2px;
+}
+.subscale-marker {
+  position: absolute;
+  top: -2px;
+  width: 2px;
+  height: 20px;
+  background: var(--ink);
+  opacity: 0.5;
+  border-radius: 1px;
+}
+.subscale-range-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 10px;
+  color: var(--muted);
+  margin-bottom: 6px;
+  padding: 0 1px;
+}
+.subscale-stats {
+  font-size: 11.5px;
+  color: var(--muted);
+  line-height: 1.4;
+}
+.subscale-stats strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* Baseline comparison marker on subscale tracks */
+.baseline-marker {
+  position: absolute;
+  top: -6px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transform: translateX(-50%);
+  z-index: 2;
+  pointer-events: auto;
+}
+.baseline-marker::before {
+  content: "▼";
+  font-size: 10px;
+  line-height: 1;
+  color: var(--muted);
+}
+.baseline-flag {
+  position: absolute;
+  top: 22px;
+  white-space: nowrap;
+  font-size: 9px;
+  color: var(--muted);
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+
+/* ─── Social support cards ────────────────────────────────────────── */
+.support-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 12px;
+  margin: 16px 0;
+}
+.support-card {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 18px;
+  background: #fff;
+}
+.support-num {
+  font-family: var(--font-serif), Georgia, serif;
+  font-size: 28px;
+  font-weight: 500;
+  color: var(--ink);
+  line-height: 1;
+  margin-bottom: 8px;
+}
+.support-label {
+  font-size: 13px;
+  color: var(--ink-2);
+  line-height: 1.4;
+  margin-bottom: 6px;
+}
+.support-meta {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+/* ─── Challenge ranking ───────────────────────────────────────────── */
+.challenges {
+  margin: 16px 0 8px;
+}
+.challenge-row {
+  display: grid;
+  grid-template-columns: 1fr 180px 40px;
+  align-items: center;
+  gap: 12px;
+  margin: 7px 0;
+}
+.challenge-label {
+  font-size: 12.5px;
+  color: var(--ink-2);
+  line-height: 1.3;
+  text-transform: capitalize;
+}
+.challenge-val {
+  font-family: var(--font-inter), sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ─── Substance use table ─────────────────────────────────────────── */
+.substance-table {
+  margin: 16px 0 8px;
+}
+.substance-header-row {
+  display: grid;
+  grid-template-columns: 140px 1fr 1fr;
+  gap: 12px;
+  padding: 0 0 6px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 4px;
+}
+.substance-header-name {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.substance-header-metric {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.substance-row {
+  display: grid;
+  grid-template-columns: 140px 1fr 1fr;
+  gap: 12px;
+  align-items: center;
+  padding: 6px 0;
+  border-bottom: 1px solid var(--line-faint, #f0f0f0);
+}
+.substance-name {
+  font-size: 12.5px;
+  color: var(--ink-2);
+  line-height: 1.3;
+}
+.substance-cell {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.substance-bar-wrap {
+  flex: 1;
+  display: block;
+  height: 14px;
+  background: var(--line);
+  border-radius: 3px;
+  overflow: hidden;
+}
+.substance-bar {
+  display: block;
+  height: 100%;
+  border-radius: 3px;
+  min-width: 1px;
+}
+.substance-bar-any {
+  background: var(--orange);
+}
+.substance-bar-monthly {
+  background: #c0392b;
+}
+.substance-pct {
+  font-family: var(--font-inter), sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink);
+  min-width: 36px;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+@media (max-width: 560px) {
+  .substance-header-row,
+  .substance-row {
+    grid-template-columns: 100px 1fr 1fr;
+    gap: 8px;
+  }
+  .substance-name {
+    font-size: 11.5px;
+  }
+}
+
+/* ─── Trait scale bar (Life-Outlook-style, used for Dirty Dozen) ──── */
+.trait-list {
+  margin: 16px 0;
+}
+.trait-item {
+  display: grid;
+  grid-template-columns: 1fr 200px 36px;
+  align-items: center;
+  gap: 14px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--line);
+}
+.trait-item:first-child {
+  border-top: 1px solid var(--line);
+}
+.trait-header {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.trait-name {
+  font-family: var(--font-inter), sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--ink);
+}
+.trait-desc {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.3;
+}
+.trait-bar-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.trait-val {
+  font-family: var(--font-inter), sans-serif;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--ink);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+/* Diamond marker for mean (distinct from the dot used for median) */
+.trait-diamond {
+  display: block;
+  position: absolute;
+  top: 50%;
+  width: 10px;
+  height: 10px;
+  margin-left: -5px;
+  margin-top: -5px;
+  background: var(--orange-deep, var(--orange));
+  transform: rotate(45deg);
+  border: 2px solid #fff;
+  box-shadow: 0 0 0 1px var(--orange-deep, var(--orange));
+}
+/* Baseline comparison marker on trait scale bars */
+.trait-baseline {
+  display: block;
+  position: absolute;
+  top: -5px;
+  transform: translateX(-50%);
+  z-index: 1;
+  width: 0;
+  height: 0;
+  pointer-events: auto;
+}
+.trait-baseline::before {
+  content: "▼";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 9px;
+  line-height: 1;
+  color: var(--muted);
+}
+.trait-baseline::after {
+  content: "";
+  position: absolute;
+  top: 9px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 1.5px;
+  height: 14px;
+  background: var(--muted);
+  opacity: 0.5;
+}
+
+@media (max-width: 560px) {
+  .trait-item {
+    grid-template-columns: 1fr 130px 30px;
+    gap: 8px;
+  }
+  .trait-name {
+    font-size: 13px;
+  }
+  .trait-desc {
+    font-size: 11px;
+  }
+}
+
+/* ─── Founder quotes ──────────────────────────────────────────────── */
+.quotes-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin: 16px 0;
+}
+.founder-quote {
+  margin: 0;
+  padding: 18px 20px 14px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  border-left: 3px solid var(--orange);
+}
+.founder-quote p {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--ink);
+  margin: 0 0 10px;
+  font-style: italic;
+}
+.quote-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 12px;
+}
+.quote-theme {
+  font-style: normal;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--orange-deep, var(--orange));
+}
+.quote-bio {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.4;
+}
+
+@media (max-width: 560px) {
+  .challenge-row {
+    grid-template-columns: 1fr 100px 36px;
+    gap: 8px;
+  }
+  .challenge-label {
+    font-size: 11.5px;
+  }
+  .subscale-grid {
+    flex-direction: column;
+  }
+  .severity-legend {
+    flex-direction: column;
+    gap: 4px;
+  }
+  .support-grid {
+    grid-template-columns: 1fr;
+  }
+  .results-toc {
+    gap: 4px;
+  }
+  .toc-item {
+    font-size: 11px;
+    padding: 3px 8px;
+  }
+}

@@ -41,3 +41,7 @@ likert-interaction.png
 # to the public repo. The codebook is harmless on its own but lives next to
 # the response files so the whole folder is gitignored as a unit.
 /exports/
+.env*
+
+# Per-send delivery logs — contain respondent email addresses (PII). Never commit.
+scripts/.sent/

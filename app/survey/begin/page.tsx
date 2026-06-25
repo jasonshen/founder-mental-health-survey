@@ -194,7 +194,17 @@ export default function SurveyPage() {
       }
       window.localStorage.removeItem(FOUNDER_STATUS_SEED_KEY);
 
-      const cohortSeed = window.localStorage.getItem(COHORT_SEED_KEY);
+      let cohortSeed = window.localStorage.getItem(COHORT_SEED_KEY);
+      // Fallback: honor ?cohort= in the URL so deep links that point straight
+      // at /survey/begin (bypassing the consent screener) still tag the cohort.
+      // The consent seed wins when both are present. Note this only recovers
+      // cohort, not founder_status — consent is still the complete entry path.
+      if (cohortSeed !== "yc" && cohortSeed !== "general") {
+        const urlCohort = new URLSearchParams(window.location.search).get("cohort");
+        if (urlCohort === "yc" || urlCohort === "general") {
+          cohortSeed = urlCohort;
+        }
+      }
       if (cohortSeed === "yc" || cohortSeed === "general") {
         setResponses((prev) =>
           prev.cohort === undefined ? { ...prev, cohort: cohortSeed } : prev

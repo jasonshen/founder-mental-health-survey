@@ -1,8 +1,6 @@
-"use client";
-
 import Link from "next/link";
-import { useState } from "react";
 
+/* Arrow icon used inside the primary CTA. */
 function Arrow() {
   return (
     <svg
@@ -24,71 +22,21 @@ function Arrow() {
 }
 
 /**
- * Single "Begin" CTA on the about page that expands into a
- * YC / non-YC picker, then routes to the matching cohort landing.
- * Replaces the two side-by-side CTAs so the homepage has one
- * obvious starting point.
+ * About-page CTA. Results are the primary action; taking the survey is secondary.
  */
 export default function CohortPicker() {
-  const [expanded, setExpanded] = useState(false);
-
-  if (!expanded) {
-    return (
-      <div className="cta-row" style={{ marginTop: 32 }}>
-        <button
-          type="button"
-          className="btn"
-          onClick={() => setExpanded(true)}
-        >
-          Begin the survey
-          <Arrow />
-        </button>
-        <span className="btn-meta">~10 min · Anonymous · Survey ends May 31, 2026</span>
-      </div>
-    );
-  }
-
   return (
-    <div
-      style={{
-        marginTop: 32,
-        padding: "20px 22px",
-        border: "1px solid var(--line)",
-        borderRadius: 6,
-        background: "var(--orange-tint)",
-      }}
-    >
-      <p
-        className="field-label"
-        style={{ float: "none", marginBottom: 14, fontSize: 15 }}
-      >
-        Quick question — are you a Y Combinator founder?
-      </p>
-      <div
-        style={{
-          display: "flex",
-          gap: 12,
-          flexWrap: "wrap",
-          marginBottom: 12,
-        }}
-      >
-        <Link href="/consent?cohort=yc" className="btn">
-          Yes — YC alum
-          <Arrow />
+    <div className="cta-row" style={{ marginTop: 32 }}>
+      <Link href="/results/2026" className="btn">
+        See the 2026 results
+        <Arrow />
+      </Link>
+      <span className="btn-meta">
+        266 founders and counting ·{" "}
+        <Link href="/survey" style={{ color: "var(--orange)", textDecoration: "underline" }}>
+          Take the survey
         </Link>
-        <Link href="/consent?cohort=general" className="btn btn-ghost">
-          No — general founder
-          <Arrow />
-        </Link>
-      </div>
-      <button
-        type="button"
-        className="btn-link"
-        onClick={() => setExpanded(false)}
-        style={{ fontSize: 13 }}
-      >
-        ← Back
-      </button>
+      </span>
     </div>
   );
 }

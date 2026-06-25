@@ -99,11 +99,14 @@ export default function YcLandingPage() {
         </div>
 
         <div className="cta-row">
-          <span className="btn" aria-disabled="true">
-            Survey closed
-          </span>
+          <Link href="/results/2026" className="btn">
+            See the 2026 results →
+          </Link>
           <span className="btn-meta">
-            Thank you to everyone who took part — aggregate results coming soon.
+            266 founders and counting ·{" "}
+            <Link href="/consent?cohort=yc" style={{ color: "var(--orange)", textDecoration: "underline" }}>
+              Take the survey (YC)
+            </Link>
           </span>
         </div>
 
