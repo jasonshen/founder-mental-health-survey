@@ -4,6 +4,7 @@ import { computeAllScores } from "@/lib/scoring";
 import { SurveySubmissionSchema } from "@/lib/schemas";
 import { generateToken } from "@/lib/token";
 import { log, tokenPrefix } from "@/lib/log";
+import { rateLimit, getClientIp, tooManyRequests } from "@/lib/rate-limit";
 import { SECTION_COLUMN } from "@/lib/types";
 import type { SectionId, SurveyResponses } from "@/lib/types";
 
@@ -43,6 +44,13 @@ function extractCohort(
 }
 
 export async function POST(request: Request) {
+  // Anonymous write endpoint — cap per IP to prevent mass junk-row insertion
+  // that would poison aggregate stats. 10/min is well above any real finalize rate.
+  if (!(await rateLimit(`submit:${getClientIp(request)}`, { max: 10, windowSeconds: 60 }))) {
+    log.warn("submit_rate_limited", {});
+    return tooManyRequests();
+  }
+
   let body: unknown;
   try {
     body = await request.json();

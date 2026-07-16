@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { createServerClient } from "@/lib/supabase";
 import { TokenParamSchema } from "@/lib/schemas";
 import { log, tokenPrefix } from "@/lib/log";
+import { rateLimit, getClientIp, tooManyRequests } from "@/lib/rate-limit";
 import { scoreAQ10, scoreDarkTriad } from "@/lib/scoring";
 import type { AllScores, SurveyResponses } from "@/lib/types";
 
@@ -11,6 +12,14 @@ export async function GET(
   request: Request,
   context: { params: Promise<{ token: string }> }
 ) {
+  // Rate limit first: this endpoint is the token-enumeration surface.
+  // 30 req/min per IP is generous for a human loading their own results,
+  // but turns a full-keyspace sweep from hours into weeks.
+  if (!(await rateLimit(`results:${getClientIp(request)}`, { max: 30, windowSeconds: 60 }))) {
+    log.warn("results_rate_limited", {});
+    return tooManyRequests();
+  }
+
   const { token: rawToken } = await context.params;
 
   const tokenParse = TokenParamSchema.safeParse(rawToken);

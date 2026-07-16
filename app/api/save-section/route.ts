@@ -4,10 +4,18 @@ import { SectionSaveSchema } from "@/lib/schemas";
 import { SECTION_COLUMN } from "@/lib/types";
 import type { SectionId } from "@/lib/types";
 import { log } from "@/lib/log";
+import { rateLimit, getClientIp, tooManyRequests } from "@/lib/rate-limit";
 
 export const dynamic = "force-dynamic";
 
 export async function POST(request: Request) {
+  // Called once per section as a user progresses (~15/session), so the ceiling
+  // is high — enough headroom for real use, still caps runaway flooding.
+  if (!(await rateLimit(`save:${getClientIp(request)}`, { max: 60, windowSeconds: 60 }))) {
+    log.warn("save_section_rate_limited", {});
+    return tooManyRequests();
+  }
+
   let body: unknown;
   try {
     body = await request.json();

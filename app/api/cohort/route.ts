@@ -3,6 +3,7 @@ import { createServerClient } from "@/lib/supabase";
 import { isFlagEnabled, FLAG_KEYS } from "@/lib/flags";
 import { TokenParamSchema } from "@/lib/schemas";
 import { log, tokenPrefix } from "@/lib/log";
+import { rateLimit, getClientIp, tooManyRequests } from "@/lib/rate-limit";
 import type { AllScores } from "@/lib/types";
 
 export const dynamic = "force-dynamic";
@@ -15,6 +16,12 @@ export const dynamic = "force-dynamic";
  * Usage:  GET /api/cohort?token=FMH-XXXX
  */
 export async function GET(request: Request) {
+  // Same small token keyspace as /api/results — rate limit to block enumeration.
+  if (!(await rateLimit(`cohort:${getClientIp(request)}`, { max: 30, windowSeconds: 60 }))) {
+    log.warn("cohort_rate_limited", {});
+    return tooManyRequests();
+  }
+
   const enabled = await isFlagEnabled(FLAG_KEYS.founderCohortPercentiles);
   if (!enabled) {
     return NextResponse.json({ error: "Flag off" }, { status: 404 });

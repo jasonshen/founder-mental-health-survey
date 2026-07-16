@@ -2,6 +2,7 @@ import { NextResponse } from "next/server";
 import { createServerClient } from "@/lib/supabase";
 import { EmailSubmissionSchema } from "@/lib/schemas";
 import { log, tokenPrefix } from "@/lib/log";
+import { rateLimit, getClientIp, tooManyRequests } from "@/lib/rate-limit";
 import { sendEmail } from "@/lib/email";
 import {
   confirmationEmailHtml,
@@ -12,6 +13,13 @@ import {
 export const dynamic = "force-dynamic";
 
 export async function POST(request: Request) {
+  // Sends a Resend email to a caller-supplied address — strict cap to prevent
+  // email-bombing / quota burn. 5 per 5 min per IP is ample for real use.
+  if (!(await rateLimit(`email:${getClientIp(request)}`, { max: 5, windowSeconds: 300 }))) {
+    log.warn("email_rate_limited", {});
+    return tooManyRequests();
+  }
+
   let body: unknown;
   try {
     body = await request.json();
