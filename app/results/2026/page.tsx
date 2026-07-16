@@ -1006,6 +1006,23 @@ export default function Results2026Page() {
           the survey has been open since April 27, 2026 and results are
           updated periodically.
         </p>
+        <p style={{ fontSize: 13, color: "var(--muted)", marginTop: 12 }}>
+          <strong>July 2026 update:</strong> This page now reflects 388
+          responses (200 completed), up from the 266 (131 completed) in the
+          June publication. Most of the new responses arrived in June after
+          we shared posts about founder anxiety, depression, and ADHD, and
+          that wave scored noticeably higher on current symptoms: the PHQ-9
+          and GAD-7 medians each rose from 6 to 7, the share with moderate
+          or worse anxiety grew about 3 points, and the ASRS
+          &ldquo;high&rdquo; band grew about 4 points. Notably, the newer
+          respondents were no more likely to report a prior diagnosis,
+          therapy, or medication — the shift looks like founders who are
+          struggling right now, not members of diagnosed communities. Read
+          the aggregate figures with that recruitment skew in mind: they
+          likely lean toward founders currently under strain. The June wave
+          was recruited primarily through YC channels and is counted in the
+          YC cohort.
+        </p>
       </section>
 
       <div className="nav-row">

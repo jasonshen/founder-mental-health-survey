@@ -1,28 +1,28 @@
 {
-  "generatedAt": "2026-06-05",
-  "source": "exports/2026-06-04",
+  "generatedAt": "2026-07-16",
+  "source": "/private/tmp/claude-501/-Users-jasonshen-Dropbox-Projects-Claude-Code-2026-founder-mental-health-survey/cc3adb27-a089-437b-9920-3dc460f9db63/scratchpad/exports",
   "note": "Aggregate counts only. No row-level or free-text data is included.",
   "totals": {
-    "responses": 266,
-    "completed": 131,
-    "yc": 211,
+    "responses": 388,
+    "completed": 200,
+    "yc": 333,
     "general": 49
   },
   "cohort": {
     "id": "cohort",
     "text": "Which founder community are you part of?",
     "kind": "categorical",
-    "answered": 260,
+    "answered": 382,
     "options": [
       {
         "label": "Y Combinator",
-        "count": 211,
-        "pct": 81.2
+        "count": 333,
+        "pct": 87.2
       },
       {
         "label": "General / non-YC",
         "count": 49,
-        "pct": 18.8
+        "pct": 12.8
       }
     ]
   },
@@ -34,32 +34,32 @@
           "id": "company_role",
           "text": "What is your role?",
           "kind": "categorical",
-          "answered": 244,
+          "answered": 359,
           "options": [
             {
               "label": "Solo Founder",
-              "count": 48,
-              "pct": 19.7
+              "count": 68,
+              "pct": 18.9
             },
             {
               "label": "Co-Founder / CEO",
-              "count": 106,
-              "pct": 43.4
+              "count": 148,
+              "pct": 41.2
             },
             {
               "label": "Co-Founder / CTO",
-              "count": 75,
-              "pct": 30.7
+              "count": 113,
+              "pct": 31.5
             },
             {
               "label": "Co-Founder / Other",
-              "count": 14,
-              "pct": 5.7
+              "count": 27,
+              "pct": 7.5
             },
             {
               "label": "Other",
-              "count": 1,
-              "pct": 0.4
+              "count": 3,
+              "pct": 0.8
             }
           ]
         },
@@ -67,45 +67,45 @@
           "id": "company_age",
           "text": "What is your age?",
           "kind": "numeric",
-          "answered": 230,
+          "answered": 339,
           "stats": {
             "median": 31,
-            "mean": 32.4,
-            "min": 19,
+            "mean": 32.1,
+            "min": 18,
             "max": 66,
             "p25": 26,
-            "p75": 38
+            "p75": 37
           },
           "buckets": [
             {
               "label": "Under 25",
-              "count": 48,
-              "pct": 20.9
+              "count": 67,
+              "pct": 19.8
             },
             {
               "label": "25–29",
-              "count": 53,
-              "pct": 23
+              "count": 76,
+              "pct": 22.4
             },
             {
               "label": "30–34",
-              "count": 47,
-              "pct": 20.4
+              "count": 76,
+              "pct": 22.4
             },
             {
               "label": "35–39",
-              "count": 38,
-              "pct": 16.5
+              "count": 62,
+              "pct": 18.3
             },
             {
               "label": "40–49",
-              "count": 32,
-              "pct": 13.9
+              "count": 46,
+              "pct": 13.6
             },
             {
               "label": "50+",
               "count": 12,
-              "pct": 5.2
+              "pct": 3.5
             }
           ]
         },
@@ -113,27 +113,27 @@
           "id": "company_gender",
           "text": "What is your gender?",
           "kind": "categorical",
-          "answered": 238,
+          "answered": 347,
           "options": [
             {
               "label": "Male",
-              "count": 208,
-              "pct": 87.4
+              "count": 297,
+              "pct": 85.6
             },
             {
               "label": "Female",
-              "count": 28,
-              "pct": 11.8
+              "count": 45,
+              "pct": 13
             },
             {
               "label": "Non-binary",
-              "count": 1,
-              "pct": 0.4
+              "count": 2,
+              "pct": 0.6
             },
             {
               "label": "Prefer not to say",
-              "count": 1,
-              "pct": 0.4
+              "count": 3,
+              "pct": 0.9
             }
           ]
         },
@@ -141,47 +141,47 @@
           "id": "company_ethnicity",
           "text": "What is your race/ethnicity?",
           "kind": "categorical",
-          "answered": 228,
+          "answered": 334,
           "options": [
             {
               "label": "Asian",
-              "count": 86,
-              "pct": 37.7
+              "count": 124,
+              "pct": 37.1
             },
             {
               "label": "Black / African American",
-              "count": 5,
-              "pct": 2.2
+              "count": 7,
+              "pct": 2.1
             },
             {
               "label": "Hispanic / Latino",
-              "count": 9,
-              "pct": 3.9
+              "count": 18,
+              "pct": 5.4
             },
             {
               "label": "Middle Eastern / North African",
-              "count": 6,
-              "pct": 2.6
+              "count": 7,
+              "pct": 2.1
             },
             {
               "label": "White / Caucasian",
-              "count": 101,
-              "pct": 44.3
+              "count": 152,
+              "pct": 45.5
             },
             {
               "label": "Multiracial / Mixed",
-              "count": 9,
-              "pct": 3.9
+              "count": 10,
+              "pct": 3
             },
             {
               "label": "Prefer not to say",
-              "count": 10,
-              "pct": 4.4
+              "count": 14,
+              "pct": 4.2
             },
             {
               "label": "Other",
               "count": 2,
-              "pct": 0.9
+              "pct": 0.6
             }
           ]
         }
@@ -194,52 +194,52 @@
           "id": "company_industry",
           "text": "What industry is your company in?",
           "kind": "categorical",
-          "answered": 224,
+          "answered": 328,
           "options": [
             {
               "label": "SaaS / Software",
-              "count": 91,
-              "pct": 40.6
+              "count": 132,
+              "pct": 40.2
             },
             {
               "label": "AI / Machine Learning",
-              "count": 60,
-              "pct": 26.8
+              "count": 76,
+              "pct": 23.2
             },
             {
               "label": "Fintech",
-              "count": 15,
-              "pct": 6.7
+              "count": 26,
+              "pct": 7.9
             },
             {
               "label": "Healthcare / Biotech",
-              "count": 18,
-              "pct": 8
+              "count": 34,
+              "pct": 10.4
             },
             {
               "label": "Consumer / E-commerce",
-              "count": 12,
-              "pct": 5.4
+              "count": 18,
+              "pct": 5.5
             },
             {
               "label": "Climate / Energy",
-              "count": 3,
-              "pct": 1.3
+              "count": 5,
+              "pct": 1.5
             },
             {
               "label": "Education",
-              "count": 6,
-              "pct": 2.7
+              "count": 8,
+              "pct": 2.4
             },
             {
               "label": "Hardware / Robotics",
-              "count": 6,
-              "pct": 2.7
+              "count": 12,
+              "pct": 3.7
             },
             {
               "label": "Other",
-              "count": 13,
-              "pct": 5.8
+              "count": 17,
+              "pct": 5.2
             }
           ]
         },
@@ -247,37 +247,37 @@
           "id": "company_team_size",
           "text": "How many people are on your team? (employees + full-time contractors, including yourself)",
           "kind": "categorical",
-          "answered": 223,
+          "answered": 326,
           "options": [
             {
               "label": "Just me",
-              "count": 25,
-              "pct": 11.2
+              "count": 28,
+              "pct": 8.6
             },
             {
               "label": "2-5",
-              "count": 118,
-              "pct": 52.9
+              "count": 163,
+              "pct": 50
             },
             {
               "label": "6-15",
-              "count": 44,
-              "pct": 19.7
+              "count": 73,
+              "pct": 22.4
             },
             {
               "label": "16-50",
-              "count": 19,
-              "pct": 8.5
+              "count": 35,
+              "pct": 10.7
             },
             {
               "label": "51-100",
-              "count": 9,
-              "pct": 4
+              "count": 12,
+              "pct": 3.7
             },
             {
               "label": "100+",
-              "count": 8,
-              "pct": 3.6
+              "count": 15,
+              "pct": 4.6
             }
           ]
         },
@@ -285,42 +285,42 @@
           "id": "company_funding",
           "text": "How much total funding has your company raised?",
           "kind": "categorical",
-          "answered": 222,
+          "answered": 325,
           "options": [
             {
               "label": "Less than $1M",
-              "count": 84,
-              "pct": 37.8
+              "count": 104,
+              "pct": 32
             },
             {
               "label": "$1M - $2M",
-              "count": 47,
-              "pct": 21.2
+              "count": 61,
+              "pct": 18.8
             },
             {
               "label": "$2M - $5M",
-              "count": 42,
-              "pct": 18.9
+              "count": 84,
+              "pct": 25.8
             },
             {
               "label": "$5M - $10M",
-              "count": 20,
-              "pct": 9
+              "count": 30,
+              "pct": 9.2
             },
             {
               "label": "$10M - $25M",
-              "count": 11,
-              "pct": 5
+              "count": 22,
+              "pct": 6.8
             },
             {
               "label": "$25M - $50M",
-              "count": 11,
-              "pct": 5
+              "count": 12,
+              "pct": 3.7
             },
             {
               "label": "$50M+",
-              "count": 7,
-              "pct": 3.2
+              "count": 12,
+              "pct": 3.7
             }
           ]
         },
@@ -328,42 +328,42 @@
           "id": "company_revenue",
           "text": "What is your approximate annual run rate?",
           "kind": "categorical",
-          "answered": 217,
+          "answered": 318,
           "options": [
             {
               "label": "Pre-revenue",
-              "count": 42,
-              "pct": 19.4
+              "count": 55,
+              "pct": 17.3
             },
             {
               "label": "Less than $100K",
-              "count": 40,
-              "pct": 18.4
+              "count": 54,
+              "pct": 17
             },
             {
               "label": "$100K - $500K",
-              "count": 54,
-              "pct": 24.9
+              "count": 76,
+              "pct": 23.9
             },
             {
               "label": "$500K - $1M",
-              "count": 23,
-              "pct": 10.6
+              "count": 32,
+              "pct": 10.1
             },
             {
               "label": "$1M - $5M",
-              "count": 31,
-              "pct": 14.3
+              "count": 59,
+              "pct": 18.6
             },
             {
               "label": "$5M - $10M",
-              "count": 10,
-              "pct": 4.6
+              "count": 13,
+              "pct": 4.1
             },
             {
               "label": "$10M+",
-              "count": 17,
-              "pct": 7.8
+              "count": 29,
+              "pct": 9.1
             }
           ]
         },
@@ -371,52 +371,52 @@
           "id": "company_year_founded",
           "text": "What year was your company founded?",
           "kind": "categorical",
-          "answered": 240,
+          "answered": 352,
           "options": [
             {
               "label": "2026",
-              "count": 28,
-              "pct": 11.7
+              "count": 44,
+              "pct": 12.5
             },
             {
               "label": "2025",
-              "count": 68,
-              "pct": 28.3
+              "count": 91,
+              "pct": 25.9
             },
             {
               "label": "2024",
-              "count": 38,
-              "pct": 15.8
+              "count": 52,
+              "pct": 14.8
             },
             {
               "label": "2023",
-              "count": 23,
-              "pct": 9.6
+              "count": 36,
+              "pct": 10.2
             },
             {
               "label": "2022",
-              "count": 12,
-              "pct": 5
+              "count": 20,
+              "pct": 5.7
             },
             {
               "label": "2021",
-              "count": 14,
-              "pct": 5.8
+              "count": 27,
+              "pct": 7.7
             },
             {
               "label": "2020",
-              "count": 10,
-              "pct": 4.2
+              "count": 17,
+              "pct": 4.8
             },
             {
               "label": "2019",
-              "count": 9,
-              "pct": 3.8
+              "count": 12,
+              "pct": 3.4
             },
             {
               "label": "2018 or earlier",
-              "count": 38,
-              "pct": 15.8
+              "count": 53,
+              "pct": 15.1
             }
           ]
         }
@@ -429,65 +429,70 @@
           "id": "life_satisfaction",
           "text": "Overall, how satisfied are you with life as a whole these days?",
           "kind": "scale",
-          "answered": 163,
+          "answered": 239,
           "stats": {
-            "median": 7,
-            "mean": 6.2,
-            "min": 1,
+            "median": 6,
+            "mean": 6,
+            "min": 0,
             "max": 10,
             "p25": 5,
             "p75": 8
           },
           "options": [
             {
+              "label": "0",
+              "count": 2,
+              "pct": 0.8
+            },
+            {
               "label": "1",
-              "count": 4,
+              "count": 6,
               "pct": 2.5
             },
             {
               "label": "2",
-              "count": 7,
-              "pct": 4.3
+              "count": 14,
+              "pct": 5.9
             },
             {
               "label": "3",
-              "count": 11,
-              "pct": 6.7
+              "count": 18,
+              "pct": 7.5
             },
             {
               "label": "4",
-              "count": 10,
-              "pct": 6.1
+              "count": 19,
+              "pct": 7.9
             },
             {
               "label": "5",
-              "count": 25,
-              "pct": 15.3
+              "count": 30,
+              "pct": 12.6
             },
             {
               "label": "6",
-              "count": 24,
-              "pct": 14.7
+              "count": 37,
+              "pct": 15.5
             },
             {
               "label": "7",
-              "count": 30,
-              "pct": 18.4
+              "count": 41,
+              "pct": 17.2
             },
             {
               "label": "8",
-              "count": 33,
-              "pct": 20.2
+              "count": 48,
+              "pct": 20.1
             },
             {
               "label": "9",
-              "count": 14,
-              "pct": 8.6
+              "count": 18,
+              "pct": 7.5
             },
             {
               "label": "10",
-              "count": 5,
-              "pct": 3.1
+              "count": 6,
+              "pct": 2.5
             }
           ]
         },
@@ -495,65 +500,70 @@
           "id": "life_happy",
           "text": "In general, how happy or unhappy do you usually feel?",
           "kind": "scale",
-          "answered": 163,
+          "answered": 239,
           "stats": {
             "median": 6,
-            "mean": 6,
-            "min": 1,
+            "mean": 5.8,
+            "min": 0,
             "max": 10,
-            "p25": 5,
-            "p75": 8
+            "p25": 4,
+            "p75": 7
           },
           "options": [
             {
-              "label": "1",
+              "label": "0",
               "count": 3,
-              "pct": 1.8
+              "pct": 1.3
+            },
+            {
+              "label": "1",
+              "count": 5,
+              "pct": 2.1
             },
             {
               "label": "2",
-              "count": 6,
-              "pct": 3.7
+              "count": 12,
+              "pct": 5
             },
             {
               "label": "3",
-              "count": 16,
-              "pct": 9.8
+              "count": 25,
+              "pct": 10.5
             },
             {
               "label": "4",
-              "count": 14,
-              "pct": 8.6
+              "count": 24,
+              "pct": 10
             },
             {
               "label": "5",
-              "count": 24,
-              "pct": 14.7
+              "count": 31,
+              "pct": 13
             },
             {
               "label": "6",
-              "count": 24,
-              "pct": 14.7
+              "count": 32,
+              "pct": 13.4
             },
             {
               "label": "7",
-              "count": 34,
-              "pct": 20.9
+              "count": 48,
+              "pct": 20.1
             },
             {
               "label": "8",
-              "count": 27,
-              "pct": 16.6
+              "count": 41,
+              "pct": 17.2
             },
             {
               "label": "9",
-              "count": 13,
-              "pct": 8
+              "count": 15,
+              "pct": 6.3
             },
             {
               "label": "10",
-              "count": 2,
-              "pct": 1.2
+              "count": 3,
+              "pct": 1.3
             }
           ]
         },
@@ -561,70 +571,70 @@
           "id": "life_worthwhile",
           "text": "Overall, to what extent do you feel the things you do in your life are worthwhile?",
           "kind": "scale",
-          "answered": 162,
+          "answered": 236,
           "stats": {
             "median": 7,
-            "mean": 6.9,
+            "mean": 6.7,
             "min": 0,
             "max": 10,
-            "p25": 6,
+            "p25": 5,
             "p75": 9
           },
           "options": [
             {
               "label": "0",
-              "count": 2,
-              "pct": 1.2
+              "count": 3,
+              "pct": 1.3
             },
             {
               "label": "1",
-              "count": 4,
-              "pct": 2.5
+              "count": 5,
+              "pct": 2.1
             },
             {
               "label": "2",
-              "count": 5,
-              "pct": 3.1
+              "count": 14,
+              "pct": 5.9
             },
             {
               "label": "3",
-              "count": 8,
-              "pct": 4.9
+              "count": 12,
+              "pct": 5.1
             },
             {
               "label": "4",
-              "count": 5,
-              "pct": 3.1
+              "count": 8,
+              "pct": 3.4
             },
             {
               "label": "5",
-              "count": 15,
-              "pct": 9.3
+              "count": 23,
+              "pct": 9.7
             },
             {
               "label": "6",
-              "count": 17,
-              "pct": 10.5
+              "count": 25,
+              "pct": 10.6
             },
             {
               "label": "7",
-              "count": 30,
-              "pct": 18.5
+              "count": 36,
+              "pct": 15.3
             },
             {
               "label": "8",
-              "count": 34,
-              "pct": 21
+              "count": 51,
+              "pct": 21.6
             },
             {
               "label": "9",
-              "count": 20,
+              "count": 29,
               "pct": 12.3
             },
             {
               "label": "10",
-              "count": 22,
-              "pct": 13.6
+              "count": 30,
+              "pct": 12.7
             }
           ]
         },
@@ -632,70 +642,70 @@
           "id": "life_purpose",
           "text": "I understand my purpose in life.",
           "kind": "scale",
-          "answered": 161,
+          "answered": 236,
           "stats": {
             "median": 7,
             "mean": 6.4,
             "min": 0,
             "max": 10,
-            "p25": 5,
-            "p75": 8
+            "p25": 4,
+            "p75": 9
           },
           "options": [
             {
               "label": "0",
-              "count": 3,
-              "pct": 1.9
+              "count": 6,
+              "pct": 2.5
             },
             {
               "label": "1",
-              "count": 7,
-              "pct": 4.3
+              "count": 10,
+              "pct": 4.2
             },
             {
               "label": "2",
-              "count": 8,
-              "pct": 5
+              "count": 13,
+              "pct": 5.5
             },
             {
               "label": "3",
-              "count": 7,
-              "pct": 4.3
+              "count": 15,
+              "pct": 6.4
             },
             {
               "label": "4",
-              "count": 13,
-              "pct": 8.1
+              "count": 17,
+              "pct": 7.2
             },
             {
               "label": "5",
-              "count": 19,
-              "pct": 11.8
+              "count": 23,
+              "pct": 9.7
             },
             {
               "label": "6",
-              "count": 16,
-              "pct": 9.9
+              "count": 23,
+              "pct": 9.7
             },
             {
               "label": "7",
-              "count": 18,
-              "pct": 11.2
+              "count": 26,
+              "pct": 11
             },
             {
               "label": "8",
-              "count": 31,
-              "pct": 19.3
+              "count": 40,
+              "pct": 16.9
             },
             {
               "label": "9",
-              "count": 20,
-              "pct": 12.4
+              "count": 31,
+              "pct": 13.1
             },
             {
               "label": "10",
-              "count": 19,
-              "pct": 11.8
+              "count": 32,
+              "pct": 13.6
             }
           ]
         },
@@ -703,151 +713,9 @@
           "id": "life_relationships_satisfying",
           "text": "My relationships are as satisfying as I would want them to be.",
           "kind": "scale",
-          "answered": 161,
+          "answered": 236,
           "stats": {
             "median": 7,
-            "mean": 6.1,
-            "min": 0,
-            "max": 10,
-            "p25": 4,
-            "p75": 8
-          },
-          "options": [
-            {
-              "label": "0",
-              "count": 3,
-              "pct": 1.9
-            },
-            {
-              "label": "1",
-              "count": 4,
-              "pct": 2.5
-            },
-            {
-              "label": "2",
-              "count": 14,
-              "pct": 8.7
-            },
-            {
-              "label": "3",
-              "count": 10,
-              "pct": 6.2
-            },
-            {
-              "label": "4",
-              "count": 11,
-              "pct": 6.8
-            },
-            {
-              "label": "5",
-              "count": 18,
-              "pct": 11.2
-            },
-            {
-              "label": "6",
-              "count": 15,
-              "pct": 9.3
-            },
-            {
-              "label": "7",
-              "count": 32,
-              "pct": 19.9
-            },
-            {
-              "label": "8",
-              "count": 25,
-              "pct": 15.5
-            },
-            {
-              "label": "9",
-              "count": 18,
-              "pct": 11.2
-            },
-            {
-              "label": "10",
-              "count": 11,
-              "pct": 6.8
-            }
-          ]
-        },
-        {
-          "id": "life_physical_health",
-          "text": "In general, how would you rate your physical health?",
-          "kind": "scale",
-          "answered": 161,
-          "stats": {
-            "median": 7,
-            "mean": 6.2,
-            "min": 0,
-            "max": 10,
-            "p25": 4,
-            "p75": 8
-          },
-          "options": [
-            {
-              "label": "0",
-              "count": 2,
-              "pct": 1.2
-            },
-            {
-              "label": "1",
-              "count": 2,
-              "pct": 1.2
-            },
-            {
-              "label": "2",
-              "count": 10,
-              "pct": 6.2
-            },
-            {
-              "label": "3",
-              "count": 14,
-              "pct": 8.7
-            },
-            {
-              "label": "4",
-              "count": 15,
-              "pct": 9.3
-            },
-            {
-              "label": "5",
-              "count": 14,
-              "pct": 8.7
-            },
-            {
-              "label": "6",
-              "count": 21,
-              "pct": 13
-            },
-            {
-              "label": "7",
-              "count": 23,
-              "pct": 14.3
-            },
-            {
-              "label": "8",
-              "count": 33,
-              "pct": 20.5
-            },
-            {
-              "label": "9",
-              "count": 17,
-              "pct": 10.6
-            },
-            {
-              "label": "10",
-              "count": 10,
-              "pct": 6.2
-            }
-          ]
-        },
-        {
-          "id": "life_mental_health",
-          "text": "How would you rate your overall mental health?",
-          "kind": "scale",
-          "answered": 160,
-          "stats": {
-            "median": 6,
             "mean": 5.9,
             "min": 0,
             "max": 10,
@@ -857,66 +725,137 @@
           "options": [
             {
               "label": "0",
-              "count": 2,
+              "count": 5,
+              "pct": 2.1
+            },
+            {
+              "label": "1",
+              "count": 7,
+              "pct": 3
+            },
+            {
+              "label": "2",
+              "count": 22,
+              "pct": 9.3
+            },
+            {
+              "label": "3",
+              "count": 18,
+              "pct": 7.6
+            },
+            {
+              "label": "4",
+              "count": 15,
+              "pct": 6.4
+            },
+            {
+              "label": "5",
+              "count": 25,
+              "pct": 10.6
+            },
+            {
+              "label": "6",
+              "count": 25,
+              "pct": 10.6
+            },
+            {
+              "label": "7",
+              "count": 47,
+              "pct": 19.9
+            },
+            {
+              "label": "8",
+              "count": 38,
+              "pct": 16.1
+            },
+            {
+              "label": "9",
+              "count": 20,
+              "pct": 8.5
+            },
+            {
+              "label": "10",
+              "count": 14,
+              "pct": 5.9
+            }
+          ]
+        },
+        {
+          "id": "life_physical_health",
+          "text": "In general, how would you rate your physical health?",
+          "kind": "scale",
+          "answered": 236,
+          "stats": {
+            "median": 7,
+            "mean": 6.2,
+            "min": 0,
+            "max": 10,
+            "p25": 5,
+            "p75": 8
+          },
+          "options": [
+            {
+              "label": "0",
+              "count": 3,
               "pct": 1.3
             },
             {
               "label": "1",
               "count": 3,
-              "pct": 1.9
+              "pct": 1.3
             },
             {
               "label": "2",
-              "count": 5,
-              "pct": 3.1
+              "count": 12,
+              "pct": 5.1
             },
             {
               "label": "3",
-              "count": 22,
-              "pct": 13.8
-            },
-            {
-              "label": "4",
-              "count": 13,
+              "count": 19,
               "pct": 8.1
             },
             {
+              "label": "4",
+              "count": 21,
+              "pct": 8.9
+            },
+            {
               "label": "5",
-              "count": 20,
-              "pct": 12.5
+              "count": 22,
+              "pct": 9.3
             },
             {
               "label": "6",
-              "count": 22,
-              "pct": 13.8
+              "count": 33,
+              "pct": 14
             },
             {
               "label": "7",
-              "count": 30,
-              "pct": 18.8
+              "count": 39,
+              "pct": 16.5
             },
             {
               "label": "8",
-              "count": 27,
-              "pct": 16.9
+              "count": 46,
+              "pct": 19.5
             },
             {
               "label": "9",
-              "count": 11,
-              "pct": 6.9
+              "count": 26,
+              "pct": 11
             },
             {
               "label": "10",
-              "count": 5,
-              "pct": 3.1
+              "count": 12,
+              "pct": 5.1
             }
           ]
         },
         {
-          "id": "life_have_to",
-          "text": "Most of what I do as a founder feels like 'I have to' rather than 'I want to.'",
+          "id": "life_mental_health",
+          "text": "How would you rate your overall mental health?",
           "kind": "scale",
-          "answered": 161,
+          "answered": 235,
           "stats": {
             "median": 6,
             "mean": 5.6,
@@ -928,58 +867,129 @@
           "options": [
             {
               "label": "0",
-              "count": 3,
-              "pct": 1.9
+              "count": 4,
+              "pct": 1.7
             },
             {
               "label": "1",
-              "count": 9,
-              "pct": 5.6
+              "count": 6,
+              "pct": 2.6
             },
             {
               "label": "2",
-              "count": 9,
-              "pct": 5.6
+              "count": 8,
+              "pct": 3.4
             },
             {
               "label": "3",
-              "count": 15,
+              "count": 35,
+              "pct": 14.9
+            },
+            {
+              "label": "4",
+              "count": 27,
+              "pct": 11.5
+            },
+            {
+              "label": "5",
+              "count": 27,
+              "pct": 11.5
+            },
+            {
+              "label": "6",
+              "count": 30,
+              "pct": 12.8
+            },
+            {
+              "label": "7",
+              "count": 42,
+              "pct": 17.9
+            },
+            {
+              "label": "8",
+              "count": 35,
+              "pct": 14.9
+            },
+            {
+              "label": "9",
+              "count": 16,
+              "pct": 6.8
+            },
+            {
+              "label": "10",
+              "count": 5,
+              "pct": 2.1
+            }
+          ]
+        },
+        {
+          "id": "life_have_to",
+          "text": "Most of what I do as a founder feels like 'I have to' rather than 'I want to.'",
+          "kind": "scale",
+          "answered": 236,
+          "stats": {
+            "median": 6,
+            "mean": 5.8,
+            "min": 0,
+            "max": 10,
+            "p25": 4,
+            "p75": 8
+          },
+          "options": [
+            {
+              "label": "0",
+              "count": 5,
+              "pct": 2.1
+            },
+            {
+              "label": "1",
+              "count": 10,
+              "pct": 4.2
+            },
+            {
+              "label": "2",
+              "count": 11,
+              "pct": 4.7
+            },
+            {
+              "label": "3",
+              "count": 22,
               "pct": 9.3
             },
             {
               "label": "4",
-              "count": 19,
-              "pct": 11.8
+              "count": 26,
+              "pct": 11
             },
             {
               "label": "5",
-              "count": 19,
-              "pct": 11.8
+              "count": 27,
+              "pct": 11.4
             },
             {
               "label": "6",
-              "count": 17,
-              "pct": 10.6
+              "count": 28,
+              "pct": 11.9
             },
             {
               "label": "7",
-              "count": 30,
-              "pct": 18.6
+              "count": 41,
+              "pct": 17.4
             },
             {
               "label": "8",
-              "count": 23,
-              "pct": 14.3
+              "count": 35,
+              "pct": 14.8
             },
             {
               "label": "9",
-              "count": 13,
-              "pct": 8.1
+              "count": 23,
+              "pct": 9.7
             },
             {
               "label": "10",
-              "count": 4,
-              "pct": 2.5
+              "count": 8,
+              "pct": 3.4
             }
           ]
         },
@@ -987,70 +997,70 @@
           "id": "life_alone",
           "text": "I feel alone carrying the weight of this company.",
           "kind": "scale",
-          "answered": 160,
+          "answered": 235,
           "stats": {
             "median": 6,
             "mean": 5.5,
             "min": 0,
             "max": 10,
-            "p25": 2,
+            "p25": 3,
             "p75": 9
           },
           "options": [
             {
               "label": "0",
-              "count": 21,
-              "pct": 13.1
+              "count": 30,
+              "pct": 12.8
             },
             {
               "label": "1",
-              "count": 7,
-              "pct": 4.4
+              "count": 9,
+              "pct": 3.8
             },
             {
               "label": "2",
-              "count": 14,
-              "pct": 8.8
+              "count": 19,
+              "pct": 8.1
             },
             {
               "label": "3",
-              "count": 11,
-              "pct": 6.9
+              "count": 15,
+              "pct": 6.4
             },
             {
               "label": "4",
-              "count": 9,
-              "pct": 5.6
+              "count": 18,
+              "pct": 7.7
             },
             {
               "label": "5",
-              "count": 14,
-              "pct": 8.8
+              "count": 23,
+              "pct": 9.8
             },
             {
               "label": "6",
-              "count": 12,
-              "pct": 7.5
+              "count": 20,
+              "pct": 8.5
             },
             {
               "label": "7",
-              "count": 15,
-              "pct": 9.4
+              "count": 20,
+              "pct": 8.5
             },
             {
               "label": "8",
-              "count": 11,
-              "pct": 6.9
+              "count": 21,
+              "pct": 8.9
             },
             {
               "label": "9",
-              "count": 17,
-              "pct": 10.6
+              "count": 21,
+              "pct": 8.9
             },
             {
               "label": "10",
-              "count": 29,
-              "pct": 18.1
+              "count": 39,
+              "pct": 16.6
             }
           ]
         }
@@ -1063,32 +1073,32 @@
           "id": "fc_own_way",
           "text": "I keep getting in my own way.",
           "kind": "ordinal",
-          "answered": 201,
+          "answered": 294,
           "options": [
             {
               "label": "Not a challenge for me",
-              "count": 28,
-              "pct": 13.9
+              "count": 40,
+              "pct": 13.6
             },
             {
               "label": "Minor challenge",
-              "count": 60,
-              "pct": 29.9
+              "count": 87,
+              "pct": 29.6
             },
             {
               "label": "Moderate challenge",
-              "count": 70,
-              "pct": 34.8
+              "count": 98,
+              "pct": 33.3
             },
             {
               "label": "Significant challenge",
-              "count": 33,
-              "pct": 16.4
+              "count": 54,
+              "pct": 18.4
             },
             {
               "label": "Major challenge",
-              "count": 10,
-              "pct": 5
+              "count": 15,
+              "pct": 5.1
             }
           ],
           "stats": {
@@ -1104,32 +1114,32 @@
           "id": "fc_ic_to_leader",
           "text": "I struggle to evolve from being a technical/functional contributor to being a leader.",
           "kind": "ordinal",
-          "answered": 195,
+          "answered": 286,
           "options": [
             {
               "label": "Not a challenge for me",
-              "count": 47,
-              "pct": 24.1
+              "count": 70,
+              "pct": 24.5
             },
             {
               "label": "Minor challenge",
-              "count": 57,
-              "pct": 29.2
+              "count": 85,
+              "pct": 29.7
             },
             {
               "label": "Moderate challenge",
-              "count": 62,
-              "pct": 31.8
+              "count": 93,
+              "pct": 32.5
             },
             {
               "label": "Significant challenge",
-              "count": 22,
-              "pct": 11.3
+              "count": 29,
+              "pct": 10.1
             },
             {
               "label": "Major challenge",
-              "count": 7,
-              "pct": 3.6
+              "count": 9,
+              "pct": 3.1
             }
           ],
           "stats": {
@@ -1145,37 +1155,37 @@
           "id": "fc_operational_trap",
           "text": "I am trapped in operational details instead of being strategic.",
           "kind": "ordinal",
-          "answered": 193,
+          "answered": 280,
           "options": [
             {
               "label": "Not a challenge for me",
-              "count": 26,
-              "pct": 13.5
+              "count": 41,
+              "pct": 14.6
             },
             {
               "label": "Minor challenge",
-              "count": 27,
-              "pct": 14
+              "count": 45,
+              "pct": 16.1
             },
             {
               "label": "Moderate challenge",
-              "count": 68,
-              "pct": 35.2
+              "count": 97,
+              "pct": 34.6
             },
             {
               "label": "Significant challenge",
-              "count": 55,
-              "pct": 28.5
+              "count": 72,
+              "pct": 25.7
             },
             {
               "label": "Major challenge",
-              "count": 17,
-              "pct": 8.8
+              "count": 25,
+              "pct": 8.9
             }
           ],
           "stats": {
             "median": 2,
-            "mean": 2.1,
+            "mean": 2,
             "min": 0,
             "max": 4,
             "p25": 1,
@@ -1186,78 +1196,78 @@
           "id": "fc_fraud",
           "text": "I feel like a fraud or pretend leader.",
           "kind": "ordinal",
-          "answered": 194,
+          "answered": 280,
           "options": [
             {
               "label": "Not a challenge for me",
-              "count": 52,
-              "pct": 26.8
+              "count": 70,
+              "pct": 25
             },
             {
               "label": "Minor challenge",
-              "count": 57,
-              "pct": 29.4
+              "count": 78,
+              "pct": 27.9
             },
             {
               "label": "Moderate challenge",
-              "count": 37,
-              "pct": 19.1
+              "count": 56,
+              "pct": 20
             },
             {
               "label": "Significant challenge",
-              "count": 33,
-              "pct": 17
+              "count": 52,
+              "pct": 18.6
             },
             {
               "label": "Major challenge",
-              "count": 15,
-              "pct": 7.7
+              "count": 24,
+              "pct": 8.6
             }
           ],
           "stats": {
             "median": 1,
-            "mean": 1.5,
+            "mean": 1.6,
             "min": 0,
             "max": 4,
-            "p25": 0,
-            "p75": 2
+            "p25": 1,
+            "p75": 3
           }
         },
         {
           "id": "fc_accountability",
           "text": "I struggle to hold my team accountable.",
           "kind": "ordinal",
-          "answered": 190,
+          "answered": 277,
           "options": [
             {
               "label": "Not a challenge for me",
-              "count": 33,
-              "pct": 17.4
+              "count": 40,
+              "pct": 14.4
             },
             {
               "label": "Minor challenge",
-              "count": 40,
-              "pct": 21.1
+              "count": 60,
+              "pct": 21.7
             },
             {
               "label": "Moderate challenge",
-              "count": 64,
-              "pct": 33.7
+              "count": 97,
+              "pct": 35
             },
             {
               "label": "Significant challenge",
-              "count": 38,
-              "pct": 20
+              "count": 53,
+              "pct": 19.1
             },
             {
               "label": "Major challenge",
-              "count": 15,
-              "pct": 7.9
+              "count": 27,
+              "pct": 9.7
             }
           ],
           "stats": {
             "median": 2,
-            "mean": 1.8,
+            "mean": 1.9,
             "min": 0,
             "max": 4,
             "p25": 1,
@@ -1268,32 +1278,32 @@
           "id": "fc_hard_conversations",
           "text": "I avoid hard calls and difficult conversations I know I need to have.",
           "kind": "ordinal",
-          "answered": 189,
+          "answered": 276,
           "options": [
             {
               "label": "Not a challenge for me",
-              "count": 36,
-              "pct": 19
+              "count": 47,
+              "pct": 17
             },
             {
               "label": "Minor challenge",
-              "count": 52,
-              "pct": 27.5
+              "count": 75,
+              "pct": 27.2
             },
             {
               "label": "Moderate challenge",
-              "count": 57,
-              "pct": 30.2
+              "count": 90,
+              "pct": 32.6
             },
             {
               "label": "Significant challenge",
-              "count": 27,
-              "pct": 14.3
+              "count": 41,
+              "pct": 14.9
             },
             {
               "label": "Major challenge",
-              "count": 17,
-              "pct": 9
+              "count": 23,
+              "pct": 8.3
             }
           ],
           "stats": {
@@ -1309,40 +1319,40 @@
           "id": "fc_team_slow",
           "text": "Our team is moving too slowly given what we need to accomplish.",
           "kind": "ordinal",
-          "answered": 189,
+          "answered": 276,
           "options": [
             {
               "label": "Not a challenge for me",
-              "count": 16,
-              "pct": 8.5
+              "count": 19,
+              "pct": 6.9
             },
             {
               "label": "Minor challenge",
-              "count": 33,
-              "pct": 17.5
+              "count": 43,
+              "pct": 15.6
             },
             {
               "label": "Moderate challenge",
-              "count": 40,
-              "pct": 21.2
+              "count": 68,
+              "pct": 24.6
             },
             {
               "label": "Significant challenge",
-              "count": 56,
-              "pct": 29.6
+              "count": 80,
+              "pct": 29
             },
             {
               "label": "Major challenge",
-              "count": 44,
-              "pct": 23.3
+              "count": 66,
+              "pct": 23.9
             }
           ],
           "stats": {
             "median": 3,
-            "mean": 2.4,
+            "mean": 2.5,
             "min": 0,
             "max": 4,
-            "p25": 1,
+            "p25": 2,
             "p75": 3
           }
         },
@@ -1350,31 +1360,31 @@
           "id": "fc_cofounder_friction",
           "text": "There is too much friction between me and my cofounder(s).",
           "kind": "ordinal",
-          "answered": 144,
+          "answered": 217,
           "options": [
             {
               "label": "Not a challenge for me",
-              "count": 42,
-              "pct": 29.2
+              "count": 63,
+              "pct": 29
             },
             {
               "label": "Minor challenge",
-              "count": 38,
-              "pct": 26.4
+              "count": 60,
+              "pct": 27.6
             },
             {
               "label": "Moderate challenge",
-              "count": 32,
-              "pct": 22.2
+              "count": 40,
+              "pct": 18.4
             },
             {
               "label": "Significant challenge",
-              "count": 20,
-              "pct": 13.9
+              "count": 36,
+              "pct": 16.6
             },
             {
               "label": "Major challenge",
-              "count": 12,
+              "count": 18,
               "pct": 8.3
             }
           ],
@@ -1391,32 +1401,32 @@
           "id": "fc_board_conflict",
           "text": "I am dealing with conflict with my board or investors.",
           "kind": "ordinal",
-          "answered": 186,
+          "answered": 273,
           "options": [
             {
               "label": "Not a challenge for me",
-              "count": 147,
-              "pct": 79
+              "count": 215,
+              "pct": 78.8
             },
             {
               "label": "Minor challenge",
-              "count": 24,
-              "pct": 12.9
+              "count": 37,
+              "pct": 13.6
             },
             {
               "label": "Moderate challenge",
-              "count": 9,
-              "pct": 4.8
+              "count": 10,
+              "pct": 3.7
             },
             {
               "label": "Significant challenge",
-              "count": 5,
-              "pct": 2.7
+              "count": 8,
+              "pct": 2.9
             },
             {
               "label": "Major challenge",
-              "count": 1,
-              "pct": 0.5
+              "count": 3,
+              "pct": 1.1
             }
           ],
           "stats": {
@@ -1432,37 +1442,37 @@
           "id": "fc_runway_worry",
           "text": "I am worried we will run out of money.",
           "kind": "ordinal",
-          "answered": 183,
+          "answered": 270,
           "options": [
             {
               "label": "Not a challenge for me",
-              "count": 54,
-              "pct": 29.5
+              "count": 90,
+              "pct": 33.3
             },
             {
               "label": "Minor challenge",
-              "count": 46,
-              "pct": 25.1
+              "count": 67,
+              "pct": 24.8
             },
             {
               "label": "Moderate challenge",
-              "count": 25,
-              "pct": 13.7
+              "count": 36,
+              "pct": 13.3
             },
             {
               "label": "Significant challenge",
-              "count": 24,
-              "pct": 13.1
+              "count": 29,
+              "pct": 10.7
             },
             {
               "label": "Major challenge",
-              "count": 34,
-              "pct": 18.6
+              "count": 48,
+              "pct": 17.8
             }
           ],
           "stats": {
             "median": 1,
-            "mean": 1.7,
+            "mean": 1.5,
             "min": 0,
             "max": 4,
             "p25": 0,
@@ -1473,32 +1483,32 @@
           "id": "fc_next_round",
           "text": "I am worried we won't be able to raise our next round.",
           "kind": "ordinal",
-          "answered": 185,
+          "answered": 272,
           "options": [
             {
               "label": "Not a challenge for me",
-              "count": 51,
-              "pct": 27.6
+              "count": 69,
+              "pct": 25.4
             },
             {
               "label": "Minor challenge",
-              "count": 29,
-              "pct": 15.7
+              "count": 52,
+              "pct": 19.1
             },
             {
               "label": "Moderate challenge",
-              "count": 40,
-              "pct": 21.6
+              "count": 55,
+              "pct": 20.2
             },
             {
               "label": "Significant challenge",
-              "count": 30,
+              "count": 44,
               "pct": 16.2
             },
             {
               "label": "Major challenge",
-              "count": 35,
-              "pct": 18.9
+              "count": 52,
+              "pct": 19.1
             }
           ],
           "stats": {
@@ -1514,32 +1524,32 @@
           "id": "fc_pivot",
           "text": "I am worried we may need to pivot the company.",
           "kind": "ordinal",
-          "answered": 184,
+          "answered": 270,
           "options": [
             {
               "label": "Not a challenge for me",
-              "count": 44,
-              "pct": 23.9
+              "count": 69,
+              "pct": 25.6
             },
             {
               "label": "Minor challenge",
-              "count": 42,
-              "pct": 22.8
+              "count": 58,
+              "pct": 21.5
             },
             {
               "label": "Moderate challenge",
-              "count": 33,
-              "pct": 17.9
+              "count": 46,
+              "pct": 17
             },
             {
               "label": "Significant challenge",
-              "count": 37,
-              "pct": 20.1
+              "count": 55,
+              "pct": 20.4
             },
             {
               "label": "Major challenge",
-              "count": 28,
-              "pct": 15.2
+              "count": 42,
+              "pct": 15.6
             }
           ],
           "stats": {
@@ -1547,7 +1557,7 @@
             "mean": 1.8,
             "min": 0,
             "max": 4,
-            "p25": 1,
+            "p25": 0,
             "p75": 3
           }
         },
@@ -1555,32 +1565,32 @@
           "id": "fc_growth",
           "text": "We are not growing fast enough.",
           "kind": "ordinal",
-          "answered": 184,
+          "answered": 270,
           "options": [
             {
               "label": "Not a challenge for me",
-              "count": 12,
-              "pct": 6.5
+              "count": 18,
+              "pct": 6.7
             },
             {
               "label": "Minor challenge",
-              "count": 11,
-              "pct": 6
+              "count": 19,
+              "pct": 7
             },
             {
               "label": "Moderate challenge",
-              "count": 40,
-              "pct": 21.7
+              "count": 54,
+              "pct": 20
             },
             {
               "label": "Significant challenge",
-              "count": 50,
-              "pct": 27.2
+              "count": 72,
+              "pct": 26.7
             },
             {
               "label": "Major challenge",
-              "count": 71,
-              "pct": 38.6
+              "count": 107,
+              "pct": 39.6
             }
           ],
           "stats": {
@@ -1596,32 +1606,32 @@
           "id": "fc_competition",
           "text": "I am anxious about competition.",
           "kind": "ordinal",
-          "answered": 184,
+          "answered": 270,
           "options": [
             {
               "label": "Not a challenge for me",
-              "count": 25,
-              "pct": 13.6
+              "count": 40,
+              "pct": 14.8
             },
             {
               "label": "Minor challenge",
-              "count": 52,
-              "pct": 28.3
+              "count": 70,
+              "pct": 25.9
             },
             {
               "label": "Moderate challenge",
-              "count": 54,
-              "pct": 29.3
+              "count": 82,
+              "pct": 30.4
             },
             {
               "label": "Significant challenge",
-              "count": 28,
-              "pct": 15.2
+              "count": 43,
+              "pct": 15.9
             },
             {
               "label": "Major challenge",
-              "count": 25,
-              "pct": 13.6
+              "count": 35,
+              "pct": 13
             }
           ],
           "stats": {
@@ -1642,21 +1652,21 @@
           "id": "cf_gender",
           "text": "What is your primary cofounder's gender?",
           "kind": "categorical",
-          "answered": 134,
+          "answered": 202,
           "options": [
             {
               "label": "Male",
-              "count": 117,
-              "pct": 87.3
+              "count": 174,
+              "pct": 86.1
             },
             {
               "label": "Female",
-              "count": 15,
-              "pct": 11.2
+              "count": 25,
+              "pct": 12.4
             },
             {
               "label": "Prefer not to say",
-              "count": 2,
+              "count": 3,
               "pct": 1.5
             }
           ]
@@ -1665,37 +1675,37 @@
           "id": "cf_role",
           "text": "What is your primary cofounder's role?",
           "kind": "categorical",
-          "answered": 133,
+          "answered": 200,
           "options": [
             {
               "label": "CEO",
-              "count": 60,
-              "pct": 45.1
+              "count": 89,
+              "pct": 44.5
             },
             {
               "label": "CTO",
-              "count": 49,
-              "pct": 36.8
+              "count": 74,
+              "pct": 37
             },
             {
               "label": "COO",
-              "count": 12,
-              "pct": 9
+              "count": 14,
+              "pct": 7
             },
             {
               "label": "CPO / Head of Product",
-              "count": 4,
-              "pct": 3
+              "count": 9,
+              "pct": 4.5
             },
             {
               "label": "Head of Engineering",
-              "count": 2,
+              "count": 3,
               "pct": 1.5
             },
             {
               "label": "Other",
-              "count": 6,
-              "pct": 4.5
+              "count": 11,
+              "pct": 5.5
             }
           ]
         },
@@ -1703,32 +1713,32 @@
           "id": "cf_aligned_vision",
           "text": "My cofounder and I are aligned on where we want to take the company.",
           "kind": "ordinal",
-          "answered": 132,
+          "answered": 198,
           "options": [
             {
               "label": "Strongly disagree",
-              "count": 3,
-              "pct": 2.3
+              "count": 5,
+              "pct": 2.5
             },
             {
               "label": "Disagree",
-              "count": 15,
-              "pct": 11.4
+              "count": 22,
+              "pct": 11.1
             },
             {
               "label": "Neither agree nor disagree",
-              "count": 19,
-              "pct": 14.4
+              "count": 27,
+              "pct": 13.6
             },
             {
               "label": "Agree",
-              "count": 62,
-              "pct": 47
+              "count": 96,
+              "pct": 48.5
             },
             {
               "label": "Strongly agree",
-              "count": 33,
-              "pct": 25
+              "count": 48,
+              "pct": 24.2
             }
           ],
           "stats": {
@@ -1737,44 +1747,44 @@
             "min": 0,
             "max": 4,
             "p25": 2,
-            "p75": 4
+            "p75": 3
           }
         },
         {
           "id": "cf_quality_standards",
           "text": "My cofounder and I share the same standards for quality and excellence.",
           "kind": "ordinal",
-          "answered": 132,
+          "answered": 196,
           "options": [
             {
               "label": "Strongly disagree",
-              "count": 3,
-              "pct": 2.3
+              "count": 6,
+              "pct": 3.1
             },
             {
               "label": "Disagree",
-              "count": 23,
-              "pct": 17.4
+              "count": 32,
+              "pct": 16.3
             },
             {
               "label": "Neither agree nor disagree",
-              "count": 22,
-              "pct": 16.7
+              "count": 29,
+              "pct": 14.8
             },
             {
               "label": "Agree",
-              "count": 57,
-              "pct": 43.2
+              "count": 86,
+              "pct": 43.9
             },
             {
               "label": "Strongly agree",
-              "count": 27,
-              "pct": 20.5
+              "count": 43,
+              "pct": 21.9
             }
           ],
           "stats": {
             "median": 3,
-            "mean": 2.6,
+            "mean": 2.7,
             "min": 0,
             "max": 4,
             "p25": 2,
@@ -1785,32 +1795,32 @@
           "id": "cf_trust_do",
           "text": "I trust my cofounder to do what they say they'll do.",
           "kind": "ordinal",
-          "answered": 132,
+          "answered": 196,
           "options": [
             {
               "label": "Strongly disagree",
-              "count": 5,
-              "pct": 3.8
+              "count": 8,
+              "pct": 4.1
             },
             {
               "label": "Disagree",
-              "count": 11,
-              "pct": 8.3
+              "count": 19,
+              "pct": 9.7
             },
             {
               "label": "Neither agree nor disagree",
-              "count": 22,
-              "pct": 16.7
+              "count": 30,
+              "pct": 15.3
             },
             {
               "label": "Agree",
-              "count": 50,
-              "pct": 37.9
+              "count": 73,
+              "pct": 37.2
             },
             {
               "label": "Strongly agree",
-              "count": 44,
-              "pct": 33.3
+              "count": 66,
+              "pct": 33.7
             }
           ],
           "stats": {
@@ -1826,32 +1836,32 @@
           "id": "cf_honest_doubts",
           "text": "I can be honest with my cofounder about my doubts, fears, and mistakes.",
           "kind": "ordinal",
-          "answered": 130,
+          "answered": 195,
           "options": [
             {
               "label": "Strongly disagree",
-              "count": 5,
-              "pct": 3.8
+              "count": 7,
+              "pct": 3.6
             },
             {
               "label": "Disagree",
-              "count": 14,
-              "pct": 10.8
+              "count": 23,
+              "pct": 11.8
             },
             {
               "label": "Neither agree nor disagree",
-              "count": 19,
-              "pct": 14.6
+              "count": 27,
+              "pct": 13.8
             },
             {
               "label": "Agree",
-              "count": 41,
-              "pct": 31.5
+              "count": 69,
+              "pct": 35.4
             },
             {
               "label": "Strongly agree",
-              "count": 51,
-              "pct": 39.2
+              "count": 69,
+              "pct": 35.4
             }
           ],
           "stats": {
@@ -1867,32 +1877,32 @@
           "id": "cf_work_through",
           "text": "When my cofounder and I disagree, we work through it rather than avoid it.",
           "kind": "ordinal",
-          "answered": 130,
+          "answered": 195,
           "options": [
             {
               "label": "Strongly disagree",
-              "count": 3,
-              "pct": 2.3
+              "count": 5,
+              "pct": 2.6
             },
             {
               "label": "Disagree",
-              "count": 11,
-              "pct": 8.5
+              "count": 20,
+              "pct": 10.3
             },
             {
               "label": "Neither agree nor disagree",
-              "count": 27,
-              "pct": 20.8
+              "count": 35,
+              "pct": 17.9
             },
             {
               "label": "Agree",
-              "count": 51,
-              "pct": 39.2
+              "count": 82,
+              "pct": 42.1
             },
             {
               "label": "Strongly agree",
-              "count": 38,
-              "pct": 29.2
+              "count": 53,
+              "pct": 27.2
             }
           ],
           "stats": {
@@ -1908,32 +1918,32 @@
           "id": "cf_difficult_topics",
           "text": "I can raise difficult topics with my cofounder without it damaging the relationship.",
           "kind": "ordinal",
-          "answered": 127,
+          "answered": 192,
           "options": [
             {
               "label": "Strongly disagree",
-              "count": 3,
-              "pct": 2.4
+              "count": 5,
+              "pct": 2.6
             },
             {
               "label": "Disagree",
-              "count": 18,
-              "pct": 14.2
+              "count": 29,
+              "pct": 15.1
             },
             {
               "label": "Neither agree nor disagree",
-              "count": 21,
-              "pct": 16.5
+              "count": 29,
+              "pct": 15.1
             },
             {
               "label": "Agree",
-              "count": 42,
-              "pct": 33.1
+              "count": 69,
+              "pct": 35.9
             },
             {
               "label": "Strongly agree",
-              "count": 43,
-              "pct": 33.9
+              "count": 60,
+              "pct": 31.3
             }
           ],
           "stats": {
@@ -1949,32 +1959,32 @@
           "id": "cf_roles",
           "text": "My cofounder and I have clear, agreed-upon roles and decision rights.",
           "kind": "ordinal",
-          "answered": 127,
+          "answered": 192,
           "options": [
             {
               "label": "Strongly disagree",
-              "count": 4,
-              "pct": 3.1
+              "count": 8,
+              "pct": 4.2
             },
             {
               "label": "Disagree",
-              "count": 20,
-              "pct": 15.7
+              "count": 27,
+              "pct": 14.1
             },
             {
               "label": "Neither agree nor disagree",
-              "count": 18,
-              "pct": 14.2
+              "count": 30,
+              "pct": 15.6
             },
             {
               "label": "Agree",
-              "count": 50,
-              "pct": 39.4
+              "count": 78,
+              "pct": 40.6
             },
             {
               "label": "Strongly agree",
-              "count": 35,
-              "pct": 27.6
+              "count": 49,
+              "pct": 25.5
             }
           ],
           "stats": {
@@ -1990,32 +2000,32 @@
           "id": "cf_fair_division",
           "text": "The division of labor between my cofounder and me feels fair.",
           "kind": "ordinal",
-          "answered": 128,
+          "answered": 193,
           "options": [
             {
               "label": "Strongly disagree",
-              "count": 7,
-              "pct": 5.5
+              "count": 13,
+              "pct": 6.7
             },
             {
               "label": "Disagree",
-              "count": 19,
-              "pct": 14.8
+              "count": 24,
+              "pct": 12.4
             },
             {
               "label": "Neither agree nor disagree",
-              "count": 16,
-              "pct": 12.5
+              "count": 25,
+              "pct": 13
             },
             {
               "label": "Agree",
-              "count": 50,
-              "pct": 39.1
+              "count": 81,
+              "pct": 42
             },
             {
               "label": "Strongly agree",
-              "count": 36,
-              "pct": 28.1
+              "count": 50,
+              "pct": 25.9
             }
           ],
           "stats": {
@@ -2031,10 +2041,10 @@
           "id": "cf_overall_health",
           "text": "Overall, how would you rate the health of your cofounder relationship today?",
           "kind": "scale",
-          "answered": 123,
+          "answered": 185,
           "stats": {
             "median": 8,
-            "mean": 7.2,
+            "mean": 7.1,
             "min": 0,
             "max": 10,
             "p25": 6,
@@ -2043,58 +2053,58 @@
           "options": [
             {
               "label": "0",
-              "count": 1,
-              "pct": 0.8
+              "count": 2,
+              "pct": 1.1
             },
             {
               "label": "1",
               "count": 1,
-              "pct": 0.8
+              "pct": 0.5
             },
             {
               "label": "2",
-              "count": 5,
-              "pct": 4.1
+              "count": 9,
+              "pct": 4.9
             },
             {
               "label": "3",
-              "count": 3,
-              "pct": 2.4
+              "count": 5,
+              "pct": 2.7
             },
             {
               "label": "4",
-              "count": 3,
-              "pct": 2.4
+              "count": 7,
+              "pct": 3.8
             },
             {
               "label": "5",
-              "count": 9,
-              "pct": 7.3
+              "count": 13,
+              "pct": 7
             },
             {
               "label": "6",
-              "count": 15,
-              "pct": 12.2
+              "count": 27,
+              "pct": 14.6
             },
             {
               "label": "7",
-              "count": 19,
-              "pct": 15.4
+              "count": 24,
+              "pct": 13
             },
             {
               "label": "8",
-              "count": 30,
-              "pct": 24.4
+              "count": 39,
+              "pct": 21.1
             },
             {
               "label": "9",
-              "count": 27,
-              "pct": 22
+              "count": 38,
+              "pct": 20.5
             },
             {
               "label": "10",
-              "count": 10,
-              "pct": 8.1
+              "count": 20,
+              "pct": 10.8
             }
           ]
         }
@@ -2107,7 +2117,7 @@
           "id": "amb_ambitious",
           "text": "I am ambitious.",
           "kind": "ordinal",
-          "answered": 157,
+          "answered": 233,
           "options": [
             {
               "label": "Strongly disagree",
@@ -2116,29 +2126,29 @@
             },
             {
               "label": "Disagree",
-              "count": 0,
-              "pct": 0
+              "count": 2,
+              "pct": 0.9
             },
             {
               "label": "Neither agree nor disagree",
               "count": 10,
-              "pct": 6.4
+              "pct": 4.3
             },
             {
               "label": "Agree",
-              "count": 62,
+              "count": 92,
               "pct": 39.5
             },
             {
               "label": "Strongly agree",
-              "count": 85,
-              "pct": 54.1
+              "count": 129,
+              "pct": 55.4
             }
           ],
           "stats": {
             "median": 4,
             "mean": 3.5,
-            "min": 2,
+            "min": 1,
             "max": 4,
             "p25": 3,
             "p75": 4
@@ -2148,7 +2158,7 @@
           "id": "amb_strive",
           "text": "I strive for success.",
           "kind": "ordinal",
-          "answered": 156,
+          "answered": 232,
           "options": [
             {
               "label": "Strongly disagree",
@@ -2158,22 +2168,22 @@
             {
               "label": "Disagree",
               "count": 1,
-              "pct": 0.6
+              "pct": 0.4
             },
             {
               "label": "Neither agree nor disagree",
-              "count": 4,
-              "pct": 2.6
+              "count": 7,
+              "pct": 3
             },
             {
               "label": "Agree",
-              "count": 51,
-              "pct": 32.7
+              "count": 76,
+              "pct": 32.8
             },
             {
               "label": "Strongly agree",
-              "count": 100,
-              "pct": 64.1
+              "count": 148,
+              "pct": 63.8
             }
           ],
           "stats": {
@@ -2189,7 +2199,7 @@
           "id": "amb_challenging_goals",
           "text": "I have challenging goals.",
           "kind": "ordinal",
-          "answered": 156,
+          "answered": 232,
           "options": [
             {
               "label": "Strongly disagree",
@@ -2198,27 +2208,27 @@
             },
             {
               "label": "Disagree",
-              "count": 1,
-              "pct": 0.6
+              "count": 4,
+              "pct": 1.7
             },
             {
               "label": "Neither agree nor disagree",
-              "count": 16,
-              "pct": 10.3
+              "count": 18,
+              "pct": 7.8
             },
             {
               "label": "Agree",
-              "count": 61,
-              "pct": 39.1
+              "count": 89,
+              "pct": 38.4
             },
             {
               "label": "Strongly agree",
-              "count": 78,
-              "pct": 50
+              "count": 121,
+              "pct": 52.2
             }
           ],
           "stats": {
-            "median": 3.5,
+            "median": 4,
             "mean": 3.4,
             "min": 1,
             "max": 4,
@@ -2230,32 +2240,32 @@
           "id": "amb_multi_domain",
           "text": "I am pursuing ambitious goals in more than one domain of my life (e.g., work, creative work, physical, relational, spiritual).",
           "kind": "ordinal",
-          "answered": 157,
+          "answered": 233,
           "options": [
             {
               "label": "Strongly disagree",
-              "count": 7,
-              "pct": 4.5
+              "count": 12,
+              "pct": 5.2
             },
             {
               "label": "Disagree",
-              "count": 30,
-              "pct": 19.1
+              "count": 45,
+              "pct": 19.3
             },
             {
               "label": "Neither agree nor disagree",
-              "count": 18,
-              "pct": 11.5
+              "count": 24,
+              "pct": 10.3
             },
             {
               "label": "Agree",
-              "count": 51,
-              "pct": 32.5
+              "count": 74,
+              "pct": 31.8
             },
             {
               "label": "Strongly agree",
-              "count": 51,
-              "pct": 32.5
+              "count": 78,
+              "pct": 33.5
             }
           ],
           "stats": {
@@ -2271,32 +2281,32 @@
           "id": "amb_identity_professional",
           "text": "My identity is primarily defined by what I do professionally.",
           "kind": "ordinal",
-          "answered": 157,
+          "answered": 233,
           "options": [
             {
               "label": "Strongly disagree",
-              "count": 6,
-              "pct": 3.8
+              "count": 9,
+              "pct": 3.9
             },
             {
               "label": "Disagree",
-              "count": 26,
-              "pct": 16.6
+              "count": 42,
+              "pct": 18
             },
             {
               "label": "Neither agree nor disagree",
-              "count": 28,
-              "pct": 17.8
+              "count": 42,
+              "pct": 18
             },
             {
               "label": "Agree",
-              "count": 59,
-              "pct": 37.6
+              "count": 88,
+              "pct": 37.8
             },
             {
               "label": "Strongly agree",
-              "count": 38,
-              "pct": 24.2
+              "count": 52,
+              "pct": 22.3
             }
           ],
           "stats": {
@@ -2312,32 +2322,32 @@
           "id": "asp_helping",
           "text": "How important to you is the following: Helping others improve their lives.",
           "kind": "ordinal",
-          "answered": 156,
+          "answered": 232,
           "options": [
             {
               "label": "Not at all important",
-              "count": 2,
-              "pct": 1.3
+              "count": 5,
+              "pct": 2.2
             },
             {
               "label": "Slightly important",
-              "count": 11,
-              "pct": 7.1
+              "count": 16,
+              "pct": 6.9
             },
             {
               "label": "Moderately important",
-              "count": 46,
-              "pct": 29.5
+              "count": 72,
+              "pct": 31
             },
             {
               "label": "Very important",
-              "count": 52,
-              "pct": 33.3
+              "count": 75,
+              "pct": 32.3
             },
             {
               "label": "Extremely important",
-              "count": 45,
-              "pct": 28.8
+              "count": 64,
+              "pct": 27.6
             }
           ],
           "stats": {
@@ -2353,37 +2363,37 @@
           "id": "asp_self_knowledge",
           "text": "How important to you is the following: Knowing and accepting who I really am.",
           "kind": "ordinal",
-          "answered": 156,
+          "answered": 232,
           "options": [
             {
               "label": "Not at all important",
-              "count": 5,
-              "pct": 3.2
+              "count": 11,
+              "pct": 4.7
             },
             {
               "label": "Slightly important",
-              "count": 15,
-              "pct": 9.6
+              "count": 19,
+              "pct": 8.2
             },
             {
               "label": "Moderately important",
-              "count": 34,
-              "pct": 21.8
+              "count": 56,
+              "pct": 24.1
             },
             {
               "label": "Very important",
-              "count": 53,
-              "pct": 34
+              "count": 80,
+              "pct": 34.5
             },
             {
               "label": "Extremely important",
-              "count": 49,
-              "pct": 31.4
+              "count": 66,
+              "pct": 28.4
             }
           ],
           "stats": {
             "median": 3,
-            "mean": 2.8,
+            "mean": 2.7,
             "min": 0,
             "max": 4,
             "p25": 2,
@@ -2394,37 +2404,37 @@
           "id": "asp_financial",
           "text": "How important to you is the following: Being financially successful.",
           "kind": "ordinal",
-          "answered": 155,
+          "answered": 231,
           "options": [
             {
               "label": "Not at all important",
               "count": 3,
-              "pct": 1.9
+              "pct": 1.3
             },
             {
               "label": "Slightly important",
-              "count": 10,
-              "pct": 6.5
+              "count": 11,
+              "pct": 4.8
             },
             {
               "label": "Moderately important",
-              "count": 35,
-              "pct": 22.6
+              "count": 59,
+              "pct": 25.5
             },
             {
               "label": "Very important",
-              "count": 53,
+              "count": 79,
               "pct": 34.2
             },
             {
               "label": "Extremely important",
-              "count": 54,
-              "pct": 34.8
+              "count": 79,
+              "pct": 34.2
             }
           ],
           "stats": {
             "median": 3,
-            "mean": 2.9,
+            "mean": 3,
             "min": 0,
             "max": 4,
             "p25": 2,
@@ -2435,32 +2445,32 @@
           "id": "asp_admiration",
           "text": "How important to you is the following: Being admired and recognized by many people.",
           "kind": "ordinal",
-          "answered": 155,
+          "answered": 231,
           "options": [
             {
               "label": "Not at all important",
-              "count": 35,
-              "pct": 22.6
+              "count": 46,
+              "pct": 19.9
             },
             {
               "label": "Slightly important",
-              "count": 35,
-              "pct": 22.6
+              "count": 54,
+              "pct": 23.4
             },
             {
               "label": "Moderately important",
-              "count": 49,
-              "pct": 31.6
+              "count": 70,
+              "pct": 30.3
             },
             {
               "label": "Very important",
-              "count": 21,
-              "pct": 13.5
+              "count": 36,
+              "pct": 15.6
             },
             {
               "label": "Extremely important",
-              "count": 15,
-              "pct": 9.7
+              "count": 25,
+              "pct": 10.8
             }
           ],
           "stats": {
@@ -2469,39 +2479,39 @@
             "min": 0,
             "max": 4,
             "p25": 1,
-            "p75": 2
+            "p75": 3
           }
         },
         {
           "id": "reg_external_avoid",
           "text": "I am working on my company because other people (investors, peers, family) expect me to, and there would be real consequences if I quit.",
           "kind": "ordinal",
-          "answered": 155,
+          "answered": 231,
           "options": [
             {
               "label": "Strongly disagree",
-              "count": 53,
-              "pct": 34.2
+              "count": 75,
+              "pct": 32.5
             },
             {
               "label": "Disagree",
-              "count": 40,
-              "pct": 25.8
+              "count": 61,
+              "pct": 26.4
             },
             {
               "label": "Neither agree nor disagree",
-              "count": 27,
-              "pct": 17.4
+              "count": 47,
+              "pct": 20.3
             },
             {
               "label": "Agree",
-              "count": 24,
-              "pct": 15.5
+              "count": 33,
+              "pct": 14.3
             },
             {
               "label": "Strongly agree",
-              "count": 11,
-              "pct": 7.1
+              "count": 15,
+              "pct": 6.5
             }
           ],
           "stats": {
@@ -2517,32 +2527,32 @@
           "id": "reg_external_approach",
           "text": "I am working on my company because of the rewards it can bring me — money, status, recognition.",
           "kind": "ordinal",
-          "answered": 154,
+          "answered": 230,
           "options": [
             {
               "label": "Strongly disagree",
-              "count": 9,
-              "pct": 5.8
+              "count": 10,
+              "pct": 4.3
             },
             {
               "label": "Disagree",
-              "count": 20,
-              "pct": 13
+              "count": 29,
+              "pct": 12.6
             },
             {
               "label": "Neither agree nor disagree",
-              "count": 27,
-              "pct": 17.5
+              "count": 39,
+              "pct": 17
             },
             {
               "label": "Agree",
-              "count": 63,
-              "pct": 40.9
+              "count": 108,
+              "pct": 47
             },
             {
               "label": "Strongly agree",
-              "count": 35,
-              "pct": 22.7
+              "count": 44,
+              "pct": 19.1
             }
           ],
           "stats": {
@@ -2558,32 +2568,32 @@
           "id": "reg_introjected",
           "text": "I am working on my company because I would feel guilty or like a failure if I quit.",
           "kind": "ordinal",
-          "answered": 154,
+          "answered": 230,
           "options": [
             {
               "label": "Strongly disagree",
-              "count": 18,
-              "pct": 11.7
+              "count": 28,
+              "pct": 12.2
             },
             {
               "label": "Disagree",
-              "count": 28,
-              "pct": 18.2
+              "count": 45,
+              "pct": 19.6
             },
             {
               "label": "Neither agree nor disagree",
-              "count": 37,
-              "pct": 24
+              "count": 49,
+              "pct": 21.3
             },
             {
               "label": "Agree",
-              "count": 54,
-              "pct": 35.1
+              "count": 78,
+              "pct": 33.9
             },
             {
               "label": "Strongly agree",
-              "count": 17,
-              "pct": 11
+              "count": 30,
+              "pct": 13
             }
           ],
           "stats": {
@@ -2599,32 +2609,32 @@
           "id": "reg_identified",
           "text": "I am working on my company because I genuinely value what we're building, regardless of how it turns out.",
           "kind": "ordinal",
-          "answered": 154,
+          "answered": 230,
           "options": [
             {
               "label": "Strongly disagree",
-              "count": 6,
+              "count": 9,
               "pct": 3.9
             },
             {
               "label": "Disagree",
-              "count": 17,
-              "pct": 11
+              "count": 24,
+              "pct": 10.4
             },
             {
               "label": "Neither agree nor disagree",
-              "count": 26,
-              "pct": 16.9
+              "count": 39,
+              "pct": 17
             },
             {
               "label": "Agree",
-              "count": 54,
-              "pct": 35.1
+              "count": 90,
+              "pct": 39.1
             },
             {
               "label": "Strongly agree",
-              "count": 51,
-              "pct": 33.1
+              "count": 68,
+              "pct": 29.6
             }
           ],
           "stats": {
@@ -2640,37 +2650,37 @@
           "id": "reg_integrated",
           "text": "I am working on my company because it's an expression of who I am at my core — coherent with my other values and the rest of my life.",
           "kind": "ordinal",
-          "answered": 154,
+          "answered": 230,
           "options": [
             {
               "label": "Strongly disagree",
-              "count": 8,
-              "pct": 5.2
+              "count": 11,
+              "pct": 4.8
             },
             {
               "label": "Disagree",
-              "count": 12,
-              "pct": 7.8
+              "count": 25,
+              "pct": 10.9
             },
             {
               "label": "Neither agree nor disagree",
-              "count": 22,
-              "pct": 14.3
+              "count": 37,
+              "pct": 16.1
             },
             {
               "label": "Agree",
-              "count": 65,
-              "pct": 42.2
+              "count": 88,
+              "pct": 38.3
             },
             {
               "label": "Strongly agree",
-              "count": 47,
-              "pct": 30.5
+              "count": 69,
+              "pct": 30
             }
           ],
           "stats": {
             "median": 3,
-            "mean": 2.9,
+            "mean": 2.8,
             "min": 0,
             "max": 4,
             "p25": 2,
@@ -2681,73 +2691,73 @@
           "id": "reg_intrinsic",
           "text": "I am working on my company because I find the work itself genuinely enjoyable.",
           "kind": "ordinal",
-          "answered": 153,
+          "answered": 229,
           "options": [
             {
               "label": "Strongly disagree",
-              "count": 2,
-              "pct": 1.3
+              "count": 7,
+              "pct": 3.1
             },
             {
               "label": "Disagree",
-              "count": 13,
-              "pct": 8.5
+              "count": 27,
+              "pct": 11.8
             },
             {
               "label": "Neither agree nor disagree",
-              "count": 29,
-              "pct": 19
+              "count": 37,
+              "pct": 16.2
             },
             {
               "label": "Agree",
-              "count": 70,
-              "pct": 45.8
+              "count": 105,
+              "pct": 45.9
             },
             {
               "label": "Strongly agree",
-              "count": 39,
-              "pct": 25.5
+              "count": 53,
+              "pct": 23.1
             }
           ],
           "stats": {
             "median": 3,
-            "mean": 2.9,
+            "mean": 2.7,
             "min": 0,
             "max": 4,
             "p25": 2,
-            "p75": 4
+            "p75": 3
           }
         },
         {
           "id": "reg_amotivation",
           "text": "I am working on my company because — honestly, I'm not sure why anymore.",
           "kind": "ordinal",
-          "answered": 154,
+          "answered": 230,
           "options": [
             {
               "label": "Strongly disagree",
-              "count": 51,
-              "pct": 33.1
+              "count": 75,
+              "pct": 32.6
             },
             {
               "label": "Disagree",
-              "count": 49,
-              "pct": 31.8
+              "count": 67,
+              "pct": 29.1
             },
             {
               "label": "Neither agree nor disagree",
-              "count": 22,
-              "pct": 14.3
+              "count": 35,
+              "pct": 15.2
             },
             {
               "label": "Agree",
-              "count": 22,
-              "pct": 14.3
+              "count": 40,
+              "pct": 17.4
             },
             {
               "label": "Strongly agree",
-              "count": 10,
-              "pct": 6.5
+              "count": 13,
+              "pct": 5.7
             }
           ],
           "stats": {
@@ -2768,68 +2778,68 @@
           "id": "phq9_1",
           "text": "Little interest or pleasure in doing things",
           "kind": "ordinal",
-          "answered": 147,
+          "answered": 220,
           "options": [
             {
               "label": "Not at all",
-              "count": 55,
-              "pct": 37.4
+              "count": 77,
+              "pct": 35
             },
             {
               "label": "Several days",
-              "count": 61,
-              "pct": 41.5
+              "count": 88,
+              "pct": 40
             },
             {
               "label": "More than half the days",
-              "count": 25,
-              "pct": 17
+              "count": 37,
+              "pct": 16.8
             },
             {
               "label": "Nearly every day",
-              "count": 6,
-              "pct": 4.1
+              "count": 18,
+              "pct": 8.2
             }
           ],
           "stats": {
             "median": 1,
-            "mean": 0.9,
+            "mean": 1,
             "min": 0,
             "max": 3,
             "p25": 0,
-            "p75": 1
+            "p75": 2
           }
         },
         {
           "id": "phq9_2",
           "text": "Feeling down, depressed, or hopeless",
           "kind": "ordinal",
-          "answered": 147,
+          "answered": 219,
           "options": [
             {
               "label": "Not at all",
-              "count": 46,
-              "pct": 31.3
+              "count": 62,
+              "pct": 28.3
             },
             {
               "label": "Several days",
-              "count": 73,
-              "pct": 49.7
+              "count": 108,
+              "pct": 49.3
             },
             {
               "label": "More than half the days",
-              "count": 19,
-              "pct": 12.9
+              "count": 30,
+              "pct": 13.7
             },
             {
               "label": "Nearly every day",
-              "count": 9,
-              "pct": 6.1
+              "count": 19,
+              "pct": 8.7
             }
           ],
           "stats": {
             "median": 1,
-            "mean": 0.9,
+            "mean": 1,
             "min": 0,
             "max": 3,
             "p25": 0,
@@ -2840,27 +2850,27 @@
           "id": "phq9_3",
           "text": "Trouble falling or staying asleep, or sleeping too much",
           "kind": "ordinal",
-          "answered": 147,
+          "answered": 219,
           "options": [
             {
               "label": "Not at all",
-              "count": 52,
-              "pct": 35.4
+              "count": 75,
+              "pct": 34.2
             },
             {
               "label": "Several days",
-              "count": 55,
-              "pct": 37.4
+              "count": 77,
+              "pct": 35.2
             },
             {
               "label": "More than half the days",
-              "count": 20,
-              "pct": 13.6
+              "count": 38,
+              "pct": 17.4
             },
             {
               "label": "Nearly every day",
-              "count": 20,
-              "pct": 13.6
+              "count": 29,
+              "pct": 13.2
             }
           ],
           "stats": {
@@ -2876,27 +2886,27 @@
           "id": "phq9_4",
           "text": "Feeling tired or having little energy",
           "kind": "ordinal",
-          "answered": 148,
+          "answered": 220,
           "options": [
             {
               "label": "Not at all",
-              "count": 16,
-              "pct": 10.8
+              "count": 24,
+              "pct": 10.9
             },
             {
               "label": "Several days",
-              "count": 79,
-              "pct": 53.4
+              "count": 115,
+              "pct": 52.3
             },
             {
               "label": "More than half the days",
-              "count": 31,
-              "pct": 20.9
+              "count": 47,
+              "pct": 21.4
             },
             {
               "label": "Nearly every day",
-              "count": 22,
-              "pct": 14.9
+              "count": 34,
+              "pct": 15.5
             }
           ],
           "stats": {
@@ -2912,27 +2922,27 @@
           "id": "phq9_5",
           "text": "Poor appetite or overeating",
           "kind": "ordinal",
-          "answered": 147,
+          "answered": 219,
           "options": [
             {
               "label": "Not at all",
-              "count": 72,
-              "pct": 49
+              "count": 102,
+              "pct": 46.6
             },
             {
               "label": "Several days",
-              "count": 43,
-              "pct": 29.3
+              "count": 68,
+              "pct": 31.1
             },
             {
               "label": "More than half the days",
-              "count": 20,
-              "pct": 13.6
+              "count": 30,
+              "pct": 13.7
             },
             {
               "label": "Nearly every day",
-              "count": 12,
-              "pct": 8.2
+              "count": 19,
+              "pct": 8.7
             }
           ],
           "stats": {
@@ -2948,99 +2958,99 @@
           "id": "phq9_6",
           "text": "Feeling bad about yourself — or that you are a failure or have let yourself or your family down",
           "kind": "ordinal",
-          "answered": 147,
+          "answered": 219,
           "options": [
             {
               "label": "Not at all",
-              "count": 62,
-              "pct": 42.2
+              "count": 85,
+              "pct": 38.8
             },
             {
               "label": "Several days",
-              "count": 49,
-              "pct": 33.3
+              "count": 76,
+              "pct": 34.7
             },
             {
               "label": "More than half the days",
-              "count": 22,
-              "pct": 15
+              "count": 37,
+              "pct": 16.9
             },
             {
               "label": "Nearly every day",
-              "count": 14,
-              "pct": 9.5
+              "count": 21,
+              "pct": 9.6
             }
           ],
           "stats": {
             "median": 1,
-            "mean": 0.9,
+            "mean": 1,
             "min": 0,
             "max": 3,
             "p25": 0,
-            "p75": 1
+            "p75": 2
           }
         },
         {
           "id": "phq9_7",
           "text": "Trouble concentrating on things, such as reading the newspaper or watching television",
           "kind": "ordinal",
-          "answered": 147,
+          "answered": 219,
           "options": [
             {
               "label": "Not at all",
-              "count": 62,
-              "pct": 42.2
+              "count": 84,
+              "pct": 38.4
             },
             {
               "label": "Several days",
-              "count": 60,
-              "pct": 40.8
+              "count": 78,
+              "pct": 35.6
             },
             {
               "label": "More than half the days",
-              "count": 15,
-              "pct": 10.2
+              "count": 33,
+              "pct": 15.1
             },
             {
               "label": "Nearly every day",
-              "count": 10,
-              "pct": 6.8
+              "count": 24,
+              "pct": 11
             }
           ],
           "stats": {
             "median": 1,
-            "mean": 0.8,
+            "mean": 1,
             "min": 0,
             "max": 3,
             "p25": 0,
-            "p75": 1
+            "p75": 2
           }
         },
         {
           "id": "phq9_8",
           "text": "Moving or speaking so slowly that other people could have noticed? Or the opposite — being so fidgety or restless that you have been moving around a lot more than usual",
           "kind": "ordinal",
-          "answered": 148,
+          "answered": 220,
           "options": [
             {
               "label": "Not at all",
-              "count": 113,
-              "pct": 76.4
+              "count": 165,
+              "pct": 75
             },
             {
               "label": "Several days",
-              "count": 21,
-              "pct": 14.2
+              "count": 32,
+              "pct": 14.5
             },
             {
               "label": "More than half the days",
-              "count": 10,
-              "pct": 6.8
+              "count": 16,
+              "pct": 7.3
             },
             {
               "label": "Nearly every day",
-              "count": 4,
-              "pct": 2.7
+              "count": 7,
+              "pct": 3.2
             }
           ],
           "stats": {
@@ -3049,41 +3059,41 @@
             "min": 0,
             "max": 3,
             "p25": 0,
-            "p75": 0
+            "p75": 1
           }
         },
         {
           "id": "phq9_9",
           "text": "Thoughts that you would be better off dead or of hurting yourself in some way",
           "kind": "ordinal",
-          "answered": 146,
+          "answered": 218,
           "options": [
             {
               "label": "Not at all",
-              "count": 130,
-              "pct": 89
+              "count": 190,
+              "pct": 87.2
             },
             {
               "label": "Several days",
-              "count": 16,
-              "pct": 11
+              "count": 23,
+              "pct": 10.6
             },
             {
               "label": "More than half the days",
-              "count": 0,
-              "pct": 0
+              "count": 2,
+              "pct": 0.9
             },
             {
               "label": "Nearly every day",
-              "count": 0,
-              "pct": 0
+              "count": 3,
+              "pct": 1.4
             }
           ],
           "stats": {
             "median": 0,
-            "mean": 0.1,
+            "mean": 0.2,
             "min": 0,
-            "max": 1,
+            "max": 3,
             "p25": 0,
             "p75": 0
           }
@@ -3098,40 +3108,40 @@
             0,
             27
           ],
-          "answered": 148,
+          "answered": 220,
           "stats": {
-            "median": 6,
-            "mean": 7.3,
+            "median": 7,
+            "mean": 7.9,
             "min": 0,
-            "max": 25,
+            "max": 27,
             "p25": 4,
-            "p75": 10
+            "p75": 11
           },
           "severity": [
             {
               "label": "None (0–4)",
-              "count": 57,
-              "pct": 38.5
+              "count": 77,
+              "pct": 35
             },
             {
               "label": "Mild (5–9)",
-              "count": 49,
-              "pct": 33.1
+              "count": 73,
+              "pct": 33.2
             },
             {
               "label": "Moderate (10–14)",
-              "count": 28,
-              "pct": 18.9
+              "count": 43,
+              "pct": 19.5
             },
             {
               "label": "Mod. severe (15–19)",
-              "count": 10,
-              "pct": 6.8
+              "count": 18,
+              "pct": 8.2
             },
             {
               "label": "Severe (20–27)",
-              "count": 4,
-              "pct": 2.7
+              "count": 9,
+              "pct": 4.1
             }
           ]
         }
@@ -3144,27 +3154,99 @@
           "id": "gad7_1",
           "text": "Feeling nervous, anxious, or on edge",
           "kind": "ordinal",
-          "answered": 142,
+          "answered": 214,
           "options": [
             {
               "label": "Not at all",
-              "count": 16,
-              "pct": 11.3
+              "count": 25,
+              "pct": 11.7
             },
             {
               "label": "Several days",
-              "count": 69,
-              "pct": 48.6
+              "count": 94,
+              "pct": 43.9
+            },
+            {
+              "label": "More than half the days",
+              "count": 55,
+              "pct": 25.7
+            },
+            {
+              "label": "Nearly every day",
+              "count": 40,
+              "pct": 18.7
+            }
+          ],
+          "stats": {
+            "median": 1,
+            "mean": 1.5,
+            "min": 0,
+            "max": 3,
+            "p25": 1,
+            "p75": 2
+          }
+        },
+        {
+          "id": "gad7_2",
+          "text": "Not being able to stop or control worrying",
+          "kind": "ordinal",
+          "answered": 213,
+          "options": [
+            {
+              "label": "Not at all",
+              "count": 75,
+              "pct": 35.2
+            },
+            {
+              "label": "Several days",
+              "count": 74,
+              "pct": 34.7
             },
             {
               "label": "More than half the days",
               "count": 35,
-              "pct": 24.6
+              "pct": 16.4
             },
             {
               "label": "Nearly every day",
-              "count": 22,
-              "pct": 15.5
+              "count": 29,
+              "pct": 13.6
+            }
+          ],
+          "stats": {
+            "median": 1,
+            "mean": 1.1,
+            "min": 0,
+            "max": 3,
+            "p25": 0,
+            "p75": 2
+          }
+        },
+        {
+          "id": "gad7_3",
+          "text": "Worrying too much about different things",
+          "kind": "ordinal",
+          "answered": 211,
+          "options": [
+            {
+              "label": "Not at all",
+              "count": 44,
+              "pct": 20.9
+            },
+            {
+              "label": "Several days",
+              "count": 87,
+              "pct": 41.2
+            },
+            {
+              "label": "More than half the days",
+              "count": 37,
+              "pct": 17.5
+            },
+            {
+              "label": "Nearly every day",
+              "count": 43,
+              "pct": 20.4
             }
           ],
           "stats": {
@@ -3177,71 +3259,35 @@
           }
         },
         {
-          "id": "gad7_2",
-          "text": "Not being able to stop or control worrying",
+          "id": "gad7_4",
+          "text": "Trouble relaxing",
           "kind": "ordinal",
-          "answered": 141,
+          "answered": 211,
           "options": [
             {
               "label": "Not at all",
-              "count": 55,
-              "pct": 39
+              "count": 46,
+              "pct": 21.8
             },
             {
               "label": "Several days",
-              "count": 48,
-              "pct": 34
+              "count": 76,
+              "pct": 36
             },
             {
               "label": "More than half the days",
-              "count": 20,
-              "pct": 14.2
+              "count": 38,
+              "pct": 18
             },
             {
               "label": "Nearly every day",
-              "count": 18,
-              "pct": 12.8
+              "count": 51,
+              "pct": 24.2
             }
           ],
           "stats": {
             "median": 1,
-            "mean": 1,
-            "min": 0,
-            "max": 3,
-            "p25": 0,
-            "p75": 2
-          }
-        },
-        {
-          "id": "gad7_3",
-          "text": "Worrying too much about different things",
-          "kind": "ordinal",
-          "answered": 139,
-          "options": [
-            {
-              "label": "Not at all",
-              "count": 31,
-              "pct": 22.3
-            },
-            {
-              "label": "Several days",
-              "count": 58,
-              "pct": 41.7
-            },
-            {
-              "label": "More than half the days",
-              "count": 22,
-              "pct": 15.8
-            },
-            {
-              "label": "Nearly every day",
-              "count": 28,
-              "pct": 20.1
-            }
-          ],
-          "stats": {
-            "median": 1,
-            "mean": 1.3,
+            "mean": 1.4,
             "min": 0,
             "max": 3,
             "p25": 1,
@@ -3249,71 +3295,35 @@
           }
         },
         {
-          "id": "gad7_4",
-          "text": "Trouble relaxing",
-          "kind": "ordinal",
-          "answered": 139,
-          "options": [
-            {
-              "label": "Not at all",
-              "count": 38,
-              "pct": 27.3
-            },
-            {
-              "label": "Several days",
-              "count": 50,
-              "pct": 36
-            },
-            {
-              "label": "More than half the days",
-              "count": 23,
-              "pct": 16.5
-            },
-            {
-              "label": "Nearly every day",
-              "count": 28,
-              "pct": 20.1
-            }
-          ],
-          "stats": {
-            "median": 1,
-            "mean": 1.3,
-            "min": 0,
-            "max": 3,
-            "p25": 0,
-            "p75": 2
-          }
-        },
-        {
           "id": "gad7_5",
           "text": "Being so restless that it is hard to sit still",
           "kind": "ordinal",
-          "answered": 140,
+          "answered": 212,
           "options": [
             {
               "label": "Not at all",
-              "count": 77,
-              "pct": 55
+              "count": 106,
+              "pct": 50
             },
             {
               "label": "Several days",
-              "count": 39,
-              "pct": 27.9
+              "count": 61,
+              "pct": 28.8
             },
             {
               "label": "More than half the days",
-              "count": 13,
-              "pct": 9.3
+              "count": 26,
+              "pct": 12.3
             },
             {
               "label": "Nearly every day",
-              "count": 11,
-              "pct": 7.9
+              "count": 19,
+              "pct": 9
             }
           ],
           "stats": {
-            "median": 0,
-            "mean": 0.7,
+            "median": 0.5,
+            "mean": 0.8,
             "min": 0,
             "max": 3,
             "p25": 0,
@@ -3324,35 +3334,35 @@
           "id": "gad7_6",
           "text": "Becoming easily annoyed or irritable",
           "kind": "ordinal",
-          "answered": 137,
+          "answered": 209,
           "options": [
             {
               "label": "Not at all",
-              "count": 43,
-              "pct": 31.4
+              "count": 51,
+              "pct": 24.4
             },
             {
               "label": "Several days",
-              "count": 58,
-              "pct": 42.3
+              "count": 95,
+              "pct": 45.5
             },
             {
               "label": "More than half the days",
-              "count": 26,
-              "pct": 19
+              "count": 42,
+              "pct": 20.1
             },
             {
               "label": "Nearly every day",
-              "count": 10,
-              "pct": 7.3
+              "count": 21,
+              "pct": 10
             }
           ],
           "stats": {
             "median": 1,
-            "mean": 1,
+            "mean": 1.2,
             "min": 0,
             "max": 3,
-            "p25": 0,
+            "p25": 1,
             "p75": 2
           }
         },
@@ -3360,31 +3370,31 @@
           "id": "gad7_7",
           "text": "Feeling afraid as if something awful might happen",
           "kind": "ordinal",
-          "answered": 139,
+          "answered": 211,
           "options": [
             {
               "label": "Not at all",
-              "count": 71,
-              "pct": 51.1
+              "count": 103,
+              "pct": 48.8
             },
             {
               "label": "Several days",
-              "count": 40,
-              "pct": 28.8
+              "count": 63,
+              "pct": 29.9
             },
             {
               "label": "More than half the days",
-              "count": 13,
-              "pct": 9.4
+              "count": 21,
+              "pct": 10
             },
             {
               "label": "Nearly every day",
-              "count": 15,
-              "pct": 10.8
+              "count": 24,
+              "pct": 11.4
             }
           ],
           "stats": {
-            "median": 0,
+            "median": 1,
             "mean": 0.8,
             "min": 0,
             "max": 3,
@@ -3402,35 +3412,35 @@
             0,
             21
           ],
-          "answered": 140,
+          "answered": 212,
           "stats": {
-            "median": 6,
-            "mean": 7.6,
+            "median": 7,
+            "mean": 8.2,
             "min": 0,
             "max": 21,
-            "p25": 3,
-            "p75": 11
+            "p25": 4,
+            "p75": 12
           },
           "severity": [
             {
               "label": "Minimal (0–4)",
-              "count": 55,
-              "pct": 39.3
+              "count": 70,
+              "pct": 33
             },
             {
               "label": "Mild (5–9)",
-              "count": 34,
-              "pct": 24.3
+              "count": 58,
+              "pct": 27.4
             },
             {
               "label": "Moderate (10–14)",
-              "count": 35,
-              "pct": 25
+              "count": 55,
+              "pct": 25.9
             },
             {
               "label": "Severe (15–21)",
-              "count": 16,
-              "pct": 11.4
+              "count": 29,
+              "pct": 13.7
             }
           ]
         }
@@ -3443,47 +3453,47 @@
           "id": "mbi_exhaust_1",
           "text": "I feel emotionally drained from my work.",
           "kind": "ordinal",
-          "answered": 139,
+          "answered": 210,
           "options": [
             {
               "label": "Never",
               "count": 2,
-              "pct": 1.4
+              "pct": 1
             },
             {
               "label": "A few times a year",
-              "count": 14,
-              "pct": 10.1
+              "count": 19,
+              "pct": 9
             },
             {
               "label": "Once a month or less",
-              "count": 15,
-              "pct": 10.8
+              "count": 22,
+              "pct": 10.5
             },
             {
               "label": "A few times a month",
-              "count": 35,
-              "pct": 25.2
+              "count": 50,
+              "pct": 23.8
             },
             {
               "label": "Once a week",
-              "count": 19,
-              "pct": 13.7
+              "count": 30,
+              "pct": 14.3
             },
             {
               "label": "A few times a week",
-              "count": 40,
-              "pct": 28.8
+              "count": 62,
+              "pct": 29.5
             },
             {
               "label": "Every day",
-              "count": 14,
-              "pct": 10.1
+              "count": 25,
+              "pct": 11.9
             }
           ],
           "stats": {
             "median": 4,
-            "mean": 3.7,
+            "mean": 3.8,
             "min": 0,
             "max": 6,
             "p25": 3,
@@ -3494,42 +3504,42 @@
           "id": "mbi_exhaust_2",
           "text": "I feel used up at the end of a workday.",
           "kind": "ordinal",
-          "answered": 139,
+          "answered": 210,
           "options": [
             {
               "label": "Never",
-              "count": 4,
-              "pct": 2.9
+              "count": 5,
+              "pct": 2.4
             },
             {
               "label": "A few times a year",
-              "count": 7,
-              "pct": 5
+              "count": 11,
+              "pct": 5.2
             },
             {
               "label": "Once a month or less",
-              "count": 10,
-              "pct": 7.2
+              "count": 11,
+              "pct": 5.2
             },
             {
               "label": "A few times a month",
-              "count": 16,
-              "pct": 11.5
+              "count": 29,
+              "pct": 13.8
             },
             {
               "label": "Once a week",
-              "count": 28,
-              "pct": 20.1
+              "count": 43,
+              "pct": 20.5
             },
             {
               "label": "A few times a week",
-              "count": 48,
-              "pct": 34.5
+              "count": 72,
+              "pct": 34.3
             },
             {
               "label": "Every day",
-              "count": 26,
-              "pct": 18.7
+              "count": 39,
+              "pct": 18.6
             }
           ],
           "stats": {
@@ -3545,42 +3555,42 @@
           "id": "mbi_exhaust_3",
           "text": "I feel tired when I get up in the morning and have to face another day on the job.",
           "kind": "ordinal",
-          "answered": 138,
+          "answered": 209,
           "options": [
             {
               "label": "Never",
-              "count": 17,
-              "pct": 12.3
+              "count": 24,
+              "pct": 11.5
             },
             {
               "label": "A few times a year",
-              "count": 15,
-              "pct": 10.9
+              "count": 24,
+              "pct": 11.5
             },
             {
               "label": "Once a month or less",
-              "count": 15,
-              "pct": 10.9
+              "count": 21,
+              "pct": 10
             },
             {
               "label": "A few times a month",
-              "count": 19,
-              "pct": 13.8
+              "count": 31,
+              "pct": 14.8
             },
             {
               "label": "Once a week",
-              "count": 20,
-              "pct": 14.5
+              "count": 29,
+              "pct": 13.9
             },
             {
               "label": "A few times a week",
-              "count": 37,
+              "count": 56,
               "pct": 26.8
             },
             {
               "label": "Every day",
-              "count": 15,
-              "pct": 10.9
+              "count": 24,
+              "pct": 11.5
             }
           ],
           "stats": {
@@ -3596,93 +3606,42 @@
           "id": "mbi_cynicism_1",
           "text": "I have become less interested in my work since I started this job.",
           "kind": "ordinal",
-          "answered": 139,
+          "answered": 210,
           "options": [
             {
               "label": "Never",
-              "count": 38,
-              "pct": 27.3
+              "count": 49,
+              "pct": 23.3
             },
             {
               "label": "A few times a year",
-              "count": 21,
-              "pct": 15.1
+              "count": 30,
+              "pct": 14.3
             },
             {
               "label": "Once a month or less",
-              "count": 11,
-              "pct": 7.9
+              "count": 20,
+              "pct": 9.5
             },
             {
               "label": "A few times a month",
-              "count": 20,
-              "pct": 14.4
+              "count": 34,
+              "pct": 16.2
             },
             {
               "label": "Once a week",
-              "count": 13,
-              "pct": 9.4
+              "count": 17,
+              "pct": 8.1
             },
             {
               "label": "A few times a week",
-              "count": 20,
-              "pct": 14.4
+              "count": 31,
+              "pct": 14.8
             },
             {
               "label": "Every day",
-              "count": 16,
-              "pct": 11.5
-            }
-          ],
-          "stats": {
-            "median": 2,
-            "mean": 2.5,
-            "min": 0,
-            "max": 6,
-            "p25": 0,
-            "p75": 5
-          }
-        },
-        {
-          "id": "mbi_cynicism_2",
-          "text": "I have become less enthusiastic about my work.",
-          "kind": "ordinal",
-          "answered": 138,
-          "options": [
-            {
-              "label": "Never",
-              "count": 28,
-              "pct": 20.3
-            },
-            {
-              "label": "A few times a year",
-              "count": 24,
-              "pct": 17.4
-            },
-            {
-              "label": "Once a month or less",
-              "count": 15,
-              "pct": 10.9
-            },
-            {
-              "label": "A few times a month",
-              "count": 20,
-              "pct": 14.5
-            },
-            {
-              "label": "Once a week",
-              "count": 10,
-              "pct": 7.2
-            },
-            {
-              "label": "A few times a week",
               "count": 29,
-              "pct": 21
-            },
-            {
-              "label": "Every day",
-              "count": 12,
-              "pct": 8.7
+              "pct": 13.8
             }
           ],
           "stats": {
@@ -3695,50 +3654,101 @@
           }
         },
         {
-          "id": "mbi_cynicism_3",
-          "text": "I have become more cynical about whether my work contributes anything.",
+          "id": "mbi_cynicism_2",
+          "text": "I have become less enthusiastic about my work.",
           "kind": "ordinal",
-          "answered": 138,
+          "answered": 209,
           "options": [
             {
               "label": "Never",
-              "count": 40,
-              "pct": 29
+              "count": 39,
+              "pct": 18.7
             },
             {
               "label": "A few times a year",
-              "count": 14,
-              "pct": 10.1
+              "count": 30,
+              "pct": 14.4
             },
             {
               "label": "Once a month or less",
-              "count": 10,
-              "pct": 7.2
+              "count": 26,
+              "pct": 12.4
             },
             {
               "label": "A few times a month",
-              "count": 31,
-              "pct": 22.5
+              "count": 32,
+              "pct": 15.3
             },
             {
               "label": "Once a week",
-              "count": 17,
-              "pct": 12.3
+              "count": 14,
+              "pct": 6.7
             },
             {
               "label": "A few times a week",
-              "count": 16,
-              "pct": 11.6
+              "count": 46,
+              "pct": 22
             },
             {
               "label": "Every day",
-              "count": 10,
-              "pct": 7.2
+              "count": 22,
+              "pct": 10.5
             }
           ],
           "stats": {
             "median": 3,
-            "mean": 2.4,
+            "mean": 2.9,
+            "min": 0,
+            "max": 6,
+            "p25": 1,
+            "p75": 5
+          }
+        },
+        {
+          "id": "mbi_cynicism_3",
+          "text": "I have become more cynical about whether my work contributes anything.",
+          "kind": "ordinal",
+          "answered": 209,
+          "options": [
+            {
+              "label": "Never",
+              "count": 61,
+              "pct": 29.2
+            },
+            {
+              "label": "A few times a year",
+              "count": 18,
+              "pct": 8.6
+            },
+            {
+              "label": "Once a month or less",
+              "count": 17,
+              "pct": 8.1
+            },
+            {
+              "label": "A few times a month",
+              "count": 40,
+              "pct": 19.1
+            },
+            {
+              "label": "Once a week",
+              "count": 25,
+              "pct": 12
+            },
+            {
+              "label": "A few times a week",
+              "count": 27,
+              "pct": 12.9
+            },
+            {
+              "label": "Every day",
+              "count": 21,
+              "pct": 10
+            }
+          ],
+          "stats": {
+            "median": 3,
+            "mean": 2.6,
             "min": 0,
             "max": 6,
             "p25": 0,
@@ -3749,7 +3759,7 @@
           "id": "mbi_efficacy_1",
           "text": "In my opinion, I am good at my job.",
           "kind": "ordinal",
-          "answered": 138,
+          "answered": 209,
           "options": [
             {
               "label": "Never",
@@ -3759,32 +3769,32 @@
             {
               "label": "A few times a year",
               "count": 2,
-              "pct": 1.4
+              "pct": 1
             },
             {
               "label": "Once a month or less",
-              "count": 3,
-              "pct": 2.2
+              "count": 10,
+              "pct": 4.8
             },
             {
               "label": "A few times a month",
-              "count": 18,
-              "pct": 13
+              "count": 28,
+              "pct": 13.4
             },
             {
               "label": "Once a week",
-              "count": 28,
-              "pct": 20.3
+              "count": 36,
+              "pct": 17.2
             },
             {
               "label": "A few times a week",
-              "count": 55,
-              "pct": 39.9
+              "count": 88,
+              "pct": 42.1
             },
             {
               "label": "Every day",
-              "count": 32,
-              "pct": 23.2
+              "count": 45,
+              "pct": 21.5
             }
           ],
           "stats": {
@@ -3800,47 +3810,47 @@
           "id": "mbi_efficacy_2",
           "text": "I feel exhilarated when I accomplish something at work.",
           "kind": "ordinal",
-          "answered": 137,
+          "answered": 207,
           "options": [
             {
               "label": "Never",
               "count": 1,
-              "pct": 0.7
+              "pct": 0.5
             },
             {
               "label": "A few times a year",
-              "count": 1,
-              "pct": 0.7
+              "count": 4,
+              "pct": 1.9
             },
             {
               "label": "Once a month or less",
-              "count": 7,
-              "pct": 5.1
+              "count": 15,
+              "pct": 7.2
             },
             {
               "label": "A few times a month",
-              "count": 32,
-              "pct": 23.4
+              "count": 48,
+              "pct": 23.2
             },
             {
               "label": "Once a week",
-              "count": 24,
-              "pct": 17.5
+              "count": 36,
+              "pct": 17.4
             },
             {
               "label": "A few times a week",
-              "count": 51,
-              "pct": 37.2
+              "count": 76,
+              "pct": 36.7
             },
             {
               "label": "Every day",
-              "count": 21,
-              "pct": 15.3
+              "count": 27,
+              "pct": 13
             }
           ],
           "stats": {
-            "median": 5,
-            "mean": 4.3,
+            "median": 4,
+            "mean": 4.2,
             "min": 0,
             "max": 6,
             "p25": 3,
@@ -3851,42 +3861,42 @@
           "id": "mbi_efficacy_3",
           "text": "I have accomplished many worthwhile things in this job.",
           "kind": "ordinal",
-          "answered": 137,
+          "answered": 207,
           "options": [
             {
               "label": "Never",
               "count": 2,
-              "pct": 1.5
+              "pct": 1
             },
             {
               "label": "A few times a year",
-              "count": 9,
-              "pct": 6.6
+              "count": 15,
+              "pct": 7.2
             },
             {
               "label": "Once a month or less",
-              "count": 17,
-              "pct": 12.4
+              "count": 27,
+              "pct": 13
             },
             {
               "label": "A few times a month",
-              "count": 22,
-              "pct": 16.1
+              "count": 34,
+              "pct": 16.4
             },
             {
               "label": "Once a week",
-              "count": 22,
-              "pct": 16.1
+              "count": 30,
+              "pct": 14.5
             },
             {
               "label": "A few times a week",
-              "count": 41,
-              "pct": 29.9
+              "count": 65,
+              "pct": 31.4
             },
             {
               "label": "Every day",
-              "count": 24,
-              "pct": 17.5
+              "count": 34,
+              "pct": 16.4
             }
           ],
           "stats": {
@@ -3908,10 +3918,10 @@
             0,
             6
           ],
-          "answered": 138,
+          "answered": 209,
           "stats": {
-            "median": 3.7,
-            "mean": 3.7,
+            "median": 4,
+            "mean": 3.8,
             "min": 0,
             "max": 6,
             "p25": 2.7,
@@ -3926,14 +3936,14 @@
             0,
             6
           ],
-          "answered": 138,
+          "answered": 209,
           "stats": {
-            "median": 2.3,
-            "mean": 2.6,
+            "median": 2.7,
+            "mean": 2.7,
             "min": 0,
             "max": 6,
-            "p25": 0.7,
-            "p75": 4.3
+            "p25": 1,
+            "p75": 4.7
           }
         },
         {
@@ -3944,13 +3954,13 @@
             0,
             6
           ],
-          "answered": 137,
+          "answered": 207,
           "stats": {
             "median": 4.3,
-            "mean": 4.3,
+            "mean": 4.2,
             "min": 0.7,
             "max": 6,
-            "p25": 3.7,
+            "p25": 3.3,
             "p75": 5
           }
         }
@@ -3963,32 +3973,32 @@
           "id": "asrs_1",
           "text": "How often do you have trouble wrapping up the final details of a project, once the challenging parts have been done?",
           "kind": "ordinal",
-          "answered": 132,
+          "answered": 200,
           "options": [
             {
               "label": "Never",
-              "count": 7,
-              "pct": 5.3
+              "count": 11,
+              "pct": 5.5
             },
             {
               "label": "Rarely",
-              "count": 30,
-              "pct": 22.7
+              "count": 40,
+              "pct": 20
             },
             {
               "label": "Sometimes",
-              "count": 35,
-              "pct": 26.5
+              "count": 57,
+              "pct": 28.5
             },
             {
               "label": "Often",
-              "count": 38,
-              "pct": 28.8
+              "count": 55,
+              "pct": 27.5
             },
             {
               "label": "Very often",
-              "count": 22,
-              "pct": 16.7
+              "count": 37,
+              "pct": 18.5
             }
           ],
           "stats": {
@@ -4004,37 +4014,37 @@
           "id": "asrs_2",
           "text": "How often do you have difficulty getting things in order when you have to do a task that requires organization?",
           "kind": "ordinal",
-          "answered": 129,
+          "answered": 197,
           "options": [
             {
               "label": "Never",
-              "count": 14,
-              "pct": 10.9
+              "count": 19,
+              "pct": 9.6
             },
             {
               "label": "Rarely",
-              "count": 35,
-              "pct": 27.1
+              "count": 53,
+              "pct": 26.9
             },
             {
               "label": "Sometimes",
-              "count": 39,
-              "pct": 30.2
+              "count": 57,
+              "pct": 28.9
             },
             {
               "label": "Often",
-              "count": 28,
-              "pct": 21.7
+              "count": 46,
+              "pct": 23.4
             },
             {
               "label": "Very often",
-              "count": 13,
-              "pct": 10.1
+              "count": 22,
+              "pct": 11.2
             }
           ],
           "stats": {
             "median": 2,
-            "mean": 1.9,
+            "mean": 2,
             "min": 0,
             "max": 4,
             "p25": 1,
@@ -4045,37 +4055,37 @@
           "id": "asrs_3",
           "text": "How often do you have problems remembering appointments or obligations?",
           "kind": "ordinal",
-          "answered": 130,
+          "answered": 198,
           "options": [
             {
               "label": "Never",
-              "count": 23,
-              "pct": 17.7
+              "count": 34,
+              "pct": 17.2
             },
             {
               "label": "Rarely",
-              "count": 46,
-              "pct": 35.4
+              "count": 66,
+              "pct": 33.3
             },
             {
               "label": "Sometimes",
-              "count": 37,
-              "pct": 28.5
+              "count": 51,
+              "pct": 25.8
             },
             {
               "label": "Often",
-              "count": 16,
-              "pct": 12.3
+              "count": 35,
+              "pct": 17.7
             },
             {
               "label": "Very often",
-              "count": 8,
-              "pct": 6.2
+              "count": 12,
+              "pct": 6.1
             }
           ],
           "stats": {
             "median": 1,
-            "mean": 1.5,
+            "mean": 1.6,
             "min": 0,
             "max": 4,
             "p25": 1,
@@ -4086,32 +4096,32 @@
           "id": "asrs_4",
           "text": "When you have a task that requires a lot of thought, how often do you avoid or delay getting started?",
           "kind": "ordinal",
-          "answered": 130,
+          "answered": 198,
           "options": [
             {
               "label": "Never",
-              "count": 5,
-              "pct": 3.8
+              "count": 8,
+              "pct": 4
             },
             {
               "label": "Rarely",
-              "count": 31,
-              "pct": 23.8
+              "count": 46,
+              "pct": 23.2
             },
             {
               "label": "Sometimes",
-              "count": 39,
-              "pct": 30
+              "count": 56,
+              "pct": 28.3
             },
             {
               "label": "Often",
-              "count": 35,
-              "pct": 26.9
+              "count": 55,
+              "pct": 27.8
             },
             {
               "label": "Very often",
-              "count": 20,
-              "pct": 15.4
+              "count": 33,
+              "pct": 16.7
             }
           ],
           "stats": {
@@ -4127,32 +4137,32 @@
           "id": "asrs_5",
           "text": "How often do you fidget or squirm with your hands or feet when you have to sit down for a long time?",
           "kind": "ordinal",
-          "answered": 129,
+          "answered": 197,
           "options": [
             {
               "label": "Never",
-              "count": 15,
-              "pct": 11.6
+              "count": 26,
+              "pct": 13.2
             },
             {
               "label": "Rarely",
-              "count": 24,
-              "pct": 18.6
+              "count": 38,
+              "pct": 19.3
             },
             {
               "label": "Sometimes",
-              "count": 39,
-              "pct": 30.2
+              "count": 55,
+              "pct": 27.9
             },
             {
               "label": "Often",
-              "count": 23,
-              "pct": 17.8
+              "count": 32,
+              "pct": 16.2
             },
             {
               "label": "Very often",
-              "count": 28,
-              "pct": 21.7
+              "count": 46,
+              "pct": 23.4
             }
           ],
           "stats": {
@@ -4168,32 +4178,32 @@
           "id": "asrs_6",
           "text": "How often do you feel overly active and compelled to do things, like you were driven by a motor?",
           "kind": "ordinal",
-          "answered": 130,
+          "answered": 198,
           "options": [
             {
               "label": "Never",
-              "count": 14,
-              "pct": 10.8
+              "count": 25,
+              "pct": 12.6
             },
             {
               "label": "Rarely",
-              "count": 38,
-              "pct": 29.2
+              "count": 50,
+              "pct": 25.3
             },
             {
               "label": "Sometimes",
-              "count": 27,
-              "pct": 20.8
+              "count": 45,
+              "pct": 22.7
             },
             {
               "label": "Often",
-              "count": 33,
-              "pct": 25.4
+              "count": 51,
+              "pct": 25.8
             },
             {
               "label": "Very often",
-              "count": 18,
-              "pct": 13.8
+              "count": 27,
+              "pct": 13.6
             }
           ],
           "stats": {
@@ -4215,10 +4225,10 @@
             0,
             24
           ],
-          "answered": 130,
+          "answered": 198,
           "stats": {
             "median": 12,
-            "mean": 12.2,
+            "mean": 12.4,
             "min": 3,
             "max": 24,
             "p25": 9,
@@ -4227,18 +4237,18 @@
           "severity": [
             {
               "label": "Low (0–9)",
-              "count": 40,
-              "pct": 30.8
+              "count": 58,
+              "pct": 29.3
             },
             {
               "label": "Moderate (10–13)",
-              "count": 44,
-              "pct": 33.8
+              "count": 63,
+              "pct": 31.8
             },
             {
               "label": "High (14–24)",
-              "count": 46,
-              "pct": 35.4
+              "count": 77,
+              "pct": 38.9
             }
           ]
         }
@@ -4251,27 +4261,27 @@
           "id": "aq_1",
           "text": "I often notice small sounds when others do not.",
           "kind": "ordinal",
-          "answered": 130,
+          "answered": 198,
           "options": [
             {
               "label": "Definitely agree",
-              "count": 33,
-              "pct": 25.4
+              "count": 54,
+              "pct": 27.3
             },
             {
               "label": "Slightly agree",
-              "count": 43,
-              "pct": 33.1
+              "count": 68,
+              "pct": 34.3
             },
             {
               "label": "Slightly disagree",
-              "count": 17,
-              "pct": 13.1
+              "count": 27,
+              "pct": 13.6
             },
             {
               "label": "Definitely disagree",
-              "count": 37,
-              "pct": 28.5
+              "count": 49,
+              "pct": 24.7
             }
           ],
           "stats": {
@@ -4280,34 +4290,34 @@
             "min": 0,
             "max": 3,
             "p25": 0,
-            "p75": 3
+            "p75": 2
           }
         },
         {
           "id": "aq_2",
           "text": "I usually concentrate more on the whole picture, rather than small details.",
           "kind": "ordinal",
-          "answered": 129,
+          "answered": 197,
           "options": [
             {
               "label": "Definitely agree",
-              "count": 37,
-              "pct": 28.7
+              "count": 58,
+              "pct": 29.4
             },
             {
               "label": "Slightly agree",
-              "count": 46,
-              "pct": 35.7
+              "count": 75,
+              "pct": 38.1
             },
             {
               "label": "Slightly disagree",
-              "count": 38,
-              "pct": 29.5
+              "count": 51,
+              "pct": 25.9
             },
             {
               "label": "Definitely disagree",
-              "count": 8,
-              "pct": 6.2
+              "count": 13,
+              "pct": 6.6
             }
           ],
           "stats": {
@@ -4323,27 +4333,27 @@
           "id": "aq_3",
           "text": "I find it easy to do more than one thing at once.",
           "kind": "ordinal",
-          "answered": 129,
+          "answered": 197,
           "options": [
             {
               "label": "Definitely agree",
-              "count": 28,
-              "pct": 21.7
+              "count": 42,
+              "pct": 21.3
             },
             {
               "label": "Slightly agree",
-              "count": 52,
-              "pct": 40.3
+              "count": 78,
+              "pct": 39.6
             },
             {
               "label": "Slightly disagree",
-              "count": 32,
-              "pct": 24.8
+              "count": 50,
+              "pct": 25.4
             },
             {
               "label": "Definitely disagree",
-              "count": 17,
-              "pct": 13.2
+              "count": 27,
+              "pct": 13.7
             }
           ],
           "stats": {
@@ -4359,27 +4369,27 @@
           "id": "aq_4",
           "text": "If there is an interruption, I can switch back to what I was doing very quickly.",
           "kind": "ordinal",
-          "answered": 129,
+          "answered": 197,
           "options": [
             {
               "label": "Definitely agree",
-              "count": 20,
-              "pct": 15.5
+              "count": 35,
+              "pct": 17.8
             },
             {
               "label": "Slightly agree",
-              "count": 46,
-              "pct": 35.7
+              "count": 66,
+              "pct": 33.5
             },
             {
               "label": "Slightly disagree",
-              "count": 41,
-              "pct": 31.8
+              "count": 63,
+              "pct": 32
             },
             {
               "label": "Definitely disagree",
-              "count": 22,
-              "pct": 17.1
+              "count": 33,
+              "pct": 16.8
             }
           ],
           "stats": {
@@ -4395,32 +4405,32 @@
           "id": "aq_5",
           "text": "I find it easy to 'read between the lines' when someone is talking to me.",
           "kind": "ordinal",
-          "answered": 129,
+          "answered": 197,
           "options": [
             {
               "label": "Definitely agree",
-              "count": 65,
-              "pct": 50.4
+              "count": 100,
+              "pct": 50.8
             },
             {
               "label": "Slightly agree",
-              "count": 40,
-              "pct": 31
+              "count": 58,
+              "pct": 29.4
             },
             {
               "label": "Slightly disagree",
-              "count": 20,
-              "pct": 15.5
+              "count": 25,
+              "pct": 12.7
             },
             {
               "label": "Definitely disagree",
-              "count": 4,
-              "pct": 3.1
+              "count": 14,
+              "pct": 7.1
             }
           ],
           "stats": {
             "median": 0,
-            "mean": 0.7,
+            "mean": 0.8,
             "min": 0,
             "max": 3,
             "p25": 0,
@@ -4431,27 +4441,27 @@
           "id": "aq_6",
           "text": "I know how to tell if someone listening to me is getting bored.",
           "kind": "ordinal",
-          "answered": 129,
+          "answered": 197,
           "options": [
             {
               "label": "Definitely agree",
-              "count": 76,
-              "pct": 58.9
+              "count": 120,
+              "pct": 60.9
             },
             {
               "label": "Slightly agree",
-              "count": 41,
-              "pct": 31.8
+              "count": 55,
+              "pct": 27.9
             },
             {
               "label": "Slightly disagree",
-              "count": 9,
-              "pct": 7
+              "count": 17,
+              "pct": 8.6
             },
             {
               "label": "Definitely disagree",
-              "count": 3,
-              "pct": 2.3
+              "count": 5,
+              "pct": 2.5
             }
           ],
           "stats": {
@@ -4467,32 +4477,32 @@
           "id": "aq_7",
           "text": "When I'm reading a story, I find it difficult to work out the characters' intentions.",
           "kind": "ordinal",
-          "answered": 128,
+          "answered": 196,
           "options": [
             {
               "label": "Definitely agree",
-              "count": 5,
-              "pct": 3.9
+              "count": 8,
+              "pct": 4.1
             },
             {
               "label": "Slightly agree",
-              "count": 11,
-              "pct": 8.6
+              "count": 21,
+              "pct": 10.7
             },
             {
               "label": "Slightly disagree",
-              "count": 39,
-              "pct": 30.5
+              "count": 65,
+              "pct": 33.2
             },
             {
               "label": "Definitely disagree",
-              "count": 73,
-              "pct": 57
+              "count": 102,
+              "pct": 52
             }
           ],
           "stats": {
             "median": 3,
-            "mean": 2.4,
+            "mean": 2.3,
             "min": 0,
             "max": 3,
             "p25": 2,
@@ -4503,32 +4513,32 @@
           "id": "aq_8",
           "text": "I like to collect information about categories of things (e.g., types of car, types of bird, types of train, types of plant).",
           "kind": "ordinal",
-          "answered": 129,
+          "answered": 197,
           "options": [
             {
               "label": "Definitely agree",
-              "count": 29,
-              "pct": 22.5
+              "count": 38,
+              "pct": 19.3
             },
             {
               "label": "Slightly agree",
-              "count": 23,
-              "pct": 17.8
+              "count": 40,
+              "pct": 20.3
             },
             {
               "label": "Slightly disagree",
-              "count": 32,
-              "pct": 24.8
+              "count": 52,
+              "pct": 26.4
             },
             {
               "label": "Definitely disagree",
-              "count": 45,
-              "pct": 34.9
+              "count": 67,
+              "pct": 34
             }
           ],
           "stats": {
             "median": 2,
-            "mean": 1.7,
+            "mean": 1.8,
             "min": 0,
             "max": 3,
             "p25": 1,
@@ -4539,27 +4549,27 @@
           "id": "aq_9",
           "text": "I find it easy to work out what someone is thinking or feeling just by looking at their face.",
           "kind": "ordinal",
-          "answered": 129,
+          "answered": 197,
           "options": [
             {
               "label": "Definitely agree",
-              "count": 53,
+              "count": 81,
               "pct": 41.1
             },
             {
               "label": "Slightly agree",
-              "count": 49,
-              "pct": 38
+              "count": 77,
+              "pct": 39.1
             },
             {
               "label": "Slightly disagree",
-              "count": 16,
-              "pct": 12.4
+              "count": 19,
+              "pct": 9.6
             },
             {
               "label": "Definitely disagree",
-              "count": 11,
-              "pct": 8.5
+              "count": 20,
+              "pct": 10.2
             }
           ],
           "stats": {
@@ -4575,32 +4585,32 @@
           "id": "aq_10",
           "text": "I find it difficult to work out people's intentions.",
           "kind": "ordinal",
-          "answered": 129,
+          "answered": 197,
           "options": [
             {
               "label": "Definitely agree",
-              "count": 6,
-              "pct": 4.7
+              "count": 11,
+              "pct": 5.6
             },
             {
               "label": "Slightly agree",
-              "count": 18,
-              "pct": 14
+              "count": 30,
+              "pct": 15.2
             },
             {
               "label": "Slightly disagree",
-              "count": 53,
-              "pct": 41.1
+              "count": 79,
+              "pct": 40.1
             },
             {
               "label": "Definitely disagree",
-              "count": 52,
-              "pct": 40.3
+              "count": 77,
+              "pct": 39.1
             }
           ],
           "stats": {
             "median": 2,
-            "mean": 2.2,
+            "mean": 2.1,
             "min": 0,
             "max": 3,
             "p25": 2,
@@ -4611,27 +4621,27 @@
           "id": "nd_adhd_diagnosis",
           "text": "Have you ever been formally diagnosed with ADHD?",
           "kind": "categorical",
-          "answered": 128,
+          "answered": 196,
           "options": [
             {
               "label": "Yes",
-              "count": 20,
-              "pct": 15.6
+              "count": 27,
+              "pct": 13.8
             },
             {
               "label": "No",
-              "count": 78,
-              "pct": 60.9
+              "count": 123,
+              "pct": 62.8
             },
             {
               "label": "Suspected but not diagnosed",
-              "count": 28,
-              "pct": 21.9
+              "count": 44,
+              "pct": 22.4
             },
             {
               "label": "Prefer not to say",
               "count": 2,
-              "pct": 1.6
+              "pct": 1
             }
           ]
         },
@@ -4639,22 +4649,22 @@
           "id": "nd_autism_diagnosis",
           "text": "Have you ever been formally diagnosed with autism or Asperger's?",
           "kind": "categorical",
-          "answered": 129,
+          "answered": 197,
           "options": [
             {
               "label": "Yes",
               "count": 2,
-              "pct": 1.6
+              "pct": 1
             },
             {
               "label": "No",
-              "count": 111,
-              "pct": 86
+              "count": 172,
+              "pct": 87.3
             },
             {
               "label": "Suspected but not diagnosed",
-              "count": 16,
-              "pct": 12.4
+              "count": 23,
+              "pct": 11.7
             }
           ]
         },
@@ -4662,22 +4672,22 @@
           "id": "nd_other_diagnosis",
           "text": "Have you ever been formally diagnosed with any other neurodivergent condition (e.g., dyslexia, dyscalculia, Tourette's)?",
           "kind": "categorical",
-          "answered": 129,
+          "answered": 197,
           "options": [
             {
               "label": "Yes",
-              "count": 5,
-              "pct": 3.9
+              "count": 7,
+              "pct": 3.6
             },
             {
               "label": "No",
-              "count": 122,
-              "pct": 94.6
+              "count": 188,
+              "pct": 95.4
             },
             {
               "label": "Prefer not to say",
               "count": 2,
-              "pct": 1.6
+              "pct": 1
             }
           ]
         }
@@ -4691,25 +4701,25 @@
             0,
             10
           ],
-          "answered": 129,
+          "answered": 197,
           "stats": {
             "median": 3,
-            "mean": 3,
+            "mean": 3.1,
             "min": 0,
-            "max": 9,
+            "max": 10,
             "p25": 2,
             "p75": 4
           },
           "severity": [
             {
               "label": "Below threshold (0–5)",
-              "count": 119,
-              "pct": 92.2
+              "count": 176,
+              "pct": 89.3
             },
             {
               "label": "At or above threshold (6+)",
-              "count": 10,
-              "pct": 7.8
+              "count": 21,
+              "pct": 10.7
             }
           ]
         }
@@ -4722,37 +4732,37 @@
           "id": "dd_m_1",
           "text": "I have used deceit or lied to get my way.",
           "kind": "ordinal",
-          "answered": 129,
+          "answered": 198,
           "options": [
             {
               "label": "Strongly disagree",
-              "count": 36,
-              "pct": 27.9
+              "count": 59,
+              "pct": 29.8
             },
             {
               "label": "Disagree",
-              "count": 37,
-              "pct": 28.7
+              "count": 58,
+              "pct": 29.3
             },
             {
               "label": "Neither agree nor disagree",
-              "count": 17,
-              "pct": 13.2
+              "count": 26,
+              "pct": 13.1
             },
             {
               "label": "Agree",
-              "count": 33,
-              "pct": 25.6
+              "count": 47,
+              "pct": 23.7
             },
             {
               "label": "Strongly agree",
-              "count": 6,
-              "pct": 4.7
+              "count": 8,
+              "pct": 4
             }
           ],
           "stats": {
             "median": 1,
-            "mean": 1.5,
+            "mean": 1.4,
             "min": 0,
             "max": 4,
             "p25": 0,
@@ -4763,37 +4773,37 @@
           "id": "dd_m_2",
           "text": "I have used flattery to get my way.",
           "kind": "ordinal",
-          "answered": 129,
+          "answered": 197,
           "options": [
             {
               "label": "Strongly disagree",
-              "count": 17,
-              "pct": 13.2
+              "count": 27,
+              "pct": 13.7
             },
             {
               "label": "Disagree",
-              "count": 22,
-              "pct": 17.1
+              "count": 36,
+              "pct": 18.3
             },
             {
               "label": "Neither agree nor disagree",
-              "count": 19,
-              "pct": 14.7
+              "count": 31,
+              "pct": 15.7
             },
             {
               "label": "Agree",
-              "count": 58,
-              "pct": 45
+              "count": 89,
+              "pct": 45.2
             },
             {
               "label": "Strongly agree",
-              "count": 13,
-              "pct": 10.1
+              "count": 14,
+              "pct": 7.1
             }
           ],
           "stats": {
             "median": 3,
-            "mean": 2.2,
+            "mean": 2.1,
             "min": 0,
             "max": 4,
             "p25": 1,
@@ -4804,40 +4814,40 @@
           "id": "dd_m_3",
           "text": "I tend to manipulate others to get my way.",
           "kind": "ordinal",
-          "answered": 129,
+          "answered": 197,
           "options": [
             {
               "label": "Strongly disagree",
-              "count": 30,
-              "pct": 23.3
+              "count": 54,
+              "pct": 27.4
             },
             {
               "label": "Disagree",
-              "count": 55,
-              "pct": 42.6
+              "count": 79,
+              "pct": 40.1
             },
             {
               "label": "Neither agree nor disagree",
-              "count": 23,
-              "pct": 17.8
+              "count": 40,
+              "pct": 20.3
             },
             {
               "label": "Agree",
-              "count": 19,
-              "pct": 14.7
+              "count": 22,
+              "pct": 11.2
             },
             {
               "label": "Strongly agree",
               "count": 2,
-              "pct": 1.6
+              "pct": 1
             }
           ],
           "stats": {
             "median": 1,
-            "mean": 1.3,
+            "mean": 1.2,
             "min": 0,
             "max": 4,
-            "p25": 1,
+            "p25": 0,
             "p75": 2
           }
         },
@@ -4845,32 +4855,32 @@
           "id": "dd_m_4",
           "text": "I tend to exploit others towards my own end.",
           "kind": "ordinal",
-          "answered": 129,
+          "answered": 197,
           "options": [
             {
               "label": "Strongly disagree",
-              "count": 60,
-              "pct": 46.5
+              "count": 92,
+              "pct": 46.7
             },
             {
               "label": "Disagree",
-              "count": 45,
-              "pct": 34.9
+              "count": 68,
+              "pct": 34.5
             },
             {
               "label": "Neither agree nor disagree",
-              "count": 14,
-              "pct": 10.9
+              "count": 25,
+              "pct": 12.7
             },
             {
               "label": "Agree",
-              "count": 8,
-              "pct": 6.2
+              "count": 10,
+              "pct": 5.1
             },
             {
               "label": "Strongly agree",
               "count": 2,
-              "pct": 1.6
+              "pct": 1
             }
           ],
           "stats": {
@@ -4886,32 +4896,32 @@
           "id": "dd_p_1",
           "text": "I tend to lack remorse.",
           "kind": "ordinal",
-          "answered": 129,
+          "answered": 197,
           "options": [
             {
               "label": "Strongly disagree",
-              "count": 78,
-              "pct": 60.5
+              "count": 121,
+              "pct": 61.4
             },
             {
               "label": "Disagree",
-              "count": 31,
-              "pct": 24
+              "count": 46,
+              "pct": 23.4
             },
             {
               "label": "Neither agree nor disagree",
-              "count": 11,
-              "pct": 8.5
+              "count": 15,
+              "pct": 7.6
             },
             {
               "label": "Agree",
-              "count": 8,
-              "pct": 6.2
+              "count": 10,
+              "pct": 5.1
             },
             {
               "label": "Strongly agree",
-              "count": 1,
-              "pct": 0.8
+              "count": 5,
+              "pct": 2.5
             }
           ],
           "stats": {
@@ -4927,37 +4937,37 @@
           "id": "dd_p_2",
           "text": "I tend to be unconcerned with the morality of my actions.",
           "kind": "ordinal",
-          "answered": 129,
+          "answered": 197,
           "options": [
             {
               "label": "Strongly disagree",
-              "count": 95,
-              "pct": 73.6
+              "count": 141,
+              "pct": 71.6
             },
             {
               "label": "Disagree",
-              "count": 23,
-              "pct": 17.8
+              "count": 37,
+              "pct": 18.8
             },
             {
               "label": "Neither agree nor disagree",
-              "count": 4,
-              "pct": 3.1
+              "count": 7,
+              "pct": 3.6
             },
             {
               "label": "Agree",
-              "count": 5,
-              "pct": 3.9
+              "count": 7,
+              "pct": 3.6
             },
             {
               "label": "Strongly agree",
-              "count": 2,
-              "pct": 1.6
+              "count": 5,
+              "pct": 2.5
             }
           ],
           "stats": {
             "median": 0,
-            "mean": 0.4,
+            "mean": 0.5,
             "min": 0,
             "max": 4,
             "p25": 0,
@@ -4968,37 +4978,37 @@
           "id": "dd_p_3",
           "text": "I tend to be callous or insensitive.",
           "kind": "ordinal",
-          "answered": 129,
+          "answered": 197,
           "options": [
             {
               "label": "Strongly disagree",
-              "count": 49,
-              "pct": 38
+              "count": 78,
+              "pct": 39.6
             },
             {
               "label": "Disagree",
-              "count": 40,
-              "pct": 31
+              "count": 52,
+              "pct": 26.4
             },
             {
               "label": "Neither agree nor disagree",
-              "count": 21,
-              "pct": 16.3
+              "count": 28,
+              "pct": 14.2
             },
             {
               "label": "Agree",
-              "count": 18,
-              "pct": 14
+              "count": 35,
+              "pct": 17.8
             },
             {
               "label": "Strongly agree",
-              "count": 1,
-              "pct": 0.8
+              "count": 4,
+              "pct": 2
             }
           ],
           "stats": {
             "median": 1,
-            "mean": 1.1,
+            "mean": 1.2,
             "min": 0,
             "max": 4,
             "p25": 0,
@@ -5009,37 +5019,37 @@
           "id": "dd_p_4",
           "text": "I tend to be cynical.",
           "kind": "ordinal",
-          "answered": 129,
+          "answered": 197,
           "options": [
             {
               "label": "Strongly disagree",
-              "count": 29,
-              "pct": 22.5
+              "count": 39,
+              "pct": 19.8
             },
             {
               "label": "Disagree",
-              "count": 31,
-              "pct": 24
+              "count": 52,
+              "pct": 26.4
             },
             {
               "label": "Neither agree nor disagree",
-              "count": 28,
-              "pct": 21.7
+              "count": 38,
+              "pct": 19.3
             },
             {
               "label": "Agree",
-              "count": 33,
-              "pct": 25.6
+              "count": 53,
+              "pct": 26.9
             },
             {
               "label": "Strongly agree",
-              "count": 8,
-              "pct": 6.2
+              "count": 15,
+              "pct": 7.6
             }
           ],
           "stats": {
             "median": 2,
-            "mean": 1.7,
+            "mean": 1.8,
             "min": 0,
             "max": 4,
             "p25": 1,
@@ -5050,40 +5060,40 @@
           "id": "dd_n_1",
           "text": "I tend to want others to admire me.",
           "kind": "ordinal",
-          "answered": 129,
+          "answered": 197,
           "options": [
             {
               "label": "Strongly disagree",
-              "count": 12,
-              "pct": 9.3
+              "count": 17,
+              "pct": 8.6
             },
             {
               "label": "Disagree",
-              "count": 23,
-              "pct": 17.8
+              "count": 30,
+              "pct": 15.2
             },
             {
               "label": "Neither agree nor disagree",
-              "count": 24,
-              "pct": 18.6
+              "count": 41,
+              "pct": 20.8
             },
             {
               "label": "Agree",
-              "count": 51,
-              "pct": 39.5
+              "count": 82,
+              "pct": 41.6
             },
             {
               "label": "Strongly agree",
-              "count": 19,
-              "pct": 14.7
+              "count": 27,
+              "pct": 13.7
             }
           ],
           "stats": {
             "median": 3,
-            "mean": 2.3,
+            "mean": 2.4,
             "min": 0,
             "max": 4,
-            "p25": 1,
+            "p25": 2,
             "p75": 3
           }
         },
@@ -5091,37 +5101,37 @@
           "id": "dd_n_2",
           "text": "I tend to want others to pay attention to me.",
           "kind": "ordinal",
-          "answered": 129,
+          "answered": 197,
           "options": [
             {
               "label": "Strongly disagree",
-              "count": 16,
-              "pct": 12.4
+              "count": 25,
+              "pct": 12.7
             },
             {
               "label": "Disagree",
-              "count": 32,
-              "pct": 24.8
+              "count": 44,
+              "pct": 22.3
             },
             {
               "label": "Neither agree nor disagree",
-              "count": 23,
-              "pct": 17.8
+              "count": 40,
+              "pct": 20.3
             },
             {
               "label": "Agree",
-              "count": 48,
-              "pct": 37.2
+              "count": 70,
+              "pct": 35.5
             },
             {
               "label": "Strongly agree",
-              "count": 10,
-              "pct": 7.8
+              "count": 18,
+              "pct": 9.1
             }
           ],
           "stats": {
             "median": 2,
-            "mean": 2,
+            "mean": 2.1,
             "min": 0,
             "max": 4,
             "p25": 1,
@@ -5132,32 +5142,32 @@
           "id": "dd_n_3",
           "text": "I tend to seek prestige or status.",
           "kind": "ordinal",
-          "answered": 129,
+          "answered": 197,
           "options": [
             {
               "label": "Strongly disagree",
-              "count": 21,
-              "pct": 16.3
+              "count": 31,
+              "pct": 15.7
             },
             {
               "label": "Disagree",
-              "count": 20,
-              "pct": 15.5
+              "count": 35,
+              "pct": 17.8
             },
             {
               "label": "Neither agree nor disagree",
-              "count": 29,
-              "pct": 22.5
+              "count": 40,
+              "pct": 20.3
             },
             {
               "label": "Agree",
-              "count": 42,
-              "pct": 32.6
+              "count": 68,
+              "pct": 34.5
             },
             {
               "label": "Strongly agree",
-              "count": 17,
-              "pct": 13.2
+              "count": 23,
+              "pct": 11.7
             }
           ],
           "stats": {
@@ -5173,32 +5183,32 @@
           "id": "dd_n_4",
           "text": "I tend to expect special favors from others.",
           "kind": "ordinal",
-          "answered": 129,
+          "answered": 197,
           "options": [
             {
               "label": "Strongly disagree",
-              "count": 51,
-              "pct": 39.5
+              "count": 73,
+              "pct": 37.1
             },
             {
               "label": "Disagree",
-              "count": 38,
-              "pct": 29.5
+              "count": 65,
+              "pct": 33
             },
             {
               "label": "Neither agree nor disagree",
-              "count": 24,
-              "pct": 18.6
+              "count": 35,
+              "pct": 17.8
             },
             {
               "label": "Agree",
-              "count": 14,
-              "pct": 10.9
+              "count": 21,
+              "pct": 10.7
             },
             {
               "label": "Strongly agree",
-              "count": 2,
-              "pct": 1.6
+              "count": 3,
+              "pct": 1.5
             }
           ],
           "stats": {
@@ -5220,10 +5230,10 @@
             0,
             4
           ],
-          "answered": 129,
+          "answered": 197,
           "stats": {
             "median": 1.5,
-            "mean": 1.5,
+            "mean": 1.4,
             "min": 0,
             "max": 4,
             "p25": 0.8,
@@ -5238,14 +5248,14 @@
             0,
             4
           ],
-          "answered": 129,
+          "answered": 197,
           "stats": {
             "median": 1,
             "mean": 1,
             "min": 0,
-            "max": 3.8,
+            "max": 4,
             "p25": 0.5,
-            "p75": 1.3
+            "p75": 1.5
           }
         },
         {
@@ -5256,12 +5266,12 @@
             0,
             4
           ],
-          "answered": 129,
+          "answered": 197,
           "stats": {
             "median": 2,
             "mean": 1.9,
             "min": 0,
-            "max": 3.8,
+            "max": 4,
             "p25": 1.3,
             "p75": 2.5
           }
@@ -5275,10 +5285,10 @@
           "id": "ss_could_confide_work",
           "text": "How many people outside your company could you confide in about work struggles?",
           "kind": "numeric",
-          "answered": 129,
+          "answered": 197,
           "stats": {
             "median": 4,
-            "mean": 5.6,
+            "mean": 5.2,
             "min": 0,
             "max": 50,
             "p25": 2,
@@ -5289,10 +5299,10 @@
           "id": "ss_could_confide_personal",
           "text": "How many people outside your company could you confide in about personal struggles?",
           "kind": "numeric",
-          "answered": 128,
+          "answered": 196,
           "stats": {
             "median": 3,
-            "mean": 5.4,
+            "mean": 5,
             "min": 0,
             "max": 50,
             "p25": 2,
@@ -5303,7 +5313,7 @@
           "id": "ss_confide_work_freq",
           "text": "In the past month, how many times did you confide in someone outside your company about work struggles?",
           "kind": "numeric",
-          "answered": 127,
+          "answered": 195,
           "stats": {
             "median": 3,
             "mean": 4.4,
@@ -5317,10 +5327,10 @@
           "id": "ss_confide_personal_freq",
           "text": "In the past month, how many times did you confide in someone outside your company about personal struggles?",
           "kind": "numeric",
-          "answered": 128,
+          "answered": 196,
           "stats": {
             "median": 2,
-            "mean": 3.4,
+            "mean": 3.5,
             "min": 0,
             "max": 30,
             "p25": 1,
@@ -5336,17 +5346,17 @@
           "id": "hs_therapy_ever",
           "text": "Have you ever worked with a therapist or counselor?",
           "kind": "ordinal",
-          "answered": 127,
+          "answered": 195,
           "options": [
             {
               "label": "Yes",
-              "count": 77,
-              "pct": 60.6
+              "count": 121,
+              "pct": 62.1
             },
             {
               "label": "No",
-              "count": 50,
-              "pct": 39.4
+              "count": 74,
+              "pct": 37.9
             }
           ],
           "stats": {
@@ -5362,17 +5372,17 @@
           "id": "hs_therapy_current",
           "text": "Are you currently in therapy?",
           "kind": "ordinal",
-          "answered": 77,
+          "answered": 123,
           "options": [
             {
               "label": "Yes",
-              "count": 21,
-              "pct": 27.3
+              "count": 35,
+              "pct": 28.5
             },
             {
               "label": "No",
-              "count": 56,
-              "pct": 72.7
+              "count": 88,
+              "pct": 71.5
             }
           ],
           "stats": {
@@ -5388,27 +5398,27 @@
           "id": "hs_therapy_duration",
           "text": "How long have you been with your current therapist?",
           "kind": "categorical",
-          "answered": 21,
+          "answered": 36,
           "options": [
             {
               "label": "Under 3 months",
-              "count": 5,
-              "pct": 23.8
+              "count": 10,
+              "pct": 27.8
             },
             {
               "label": "3-12 months",
-              "count": 5,
-              "pct": 23.8
+              "count": 10,
+              "pct": 27.8
             },
             {
               "label": "1-3 years",
-              "count": 5,
-              "pct": 23.8
+              "count": 8,
+              "pct": 22.2
             },
             {
               "label": "3+ years",
-              "count": 6,
-              "pct": 28.6
+              "count": 8,
+              "pct": 22.2
             }
           ]
         },
@@ -5416,17 +5426,17 @@
           "id": "hs_coach_ever",
           "text": "Have you ever worked with an executive, leadership, or other professional coach?",
           "kind": "ordinal",
-          "answered": 124,
+          "answered": 192,
           "options": [
             {
               "label": "Yes",
-              "count": 47,
-              "pct": 37.9
+              "count": 76,
+              "pct": 39.6
             },
             {
               "label": "No",
-              "count": 77,
-              "pct": 62.1
+              "count": 116,
+              "pct": 60.4
             }
           ],
           "stats": {
@@ -5442,17 +5452,17 @@
           "id": "hs_coach_current",
           "text": "Are you currently working with a coach?",
           "kind": "ordinal",
-          "answered": 48,
+          "answered": 75,
           "options": [
             {
               "label": "Yes",
-              "count": 20,
-              "pct": 41.7
+              "count": 31,
+              "pct": 41.3
             },
             {
               "label": "No",
-              "count": 28,
-              "pct": 58.3
+              "count": 44,
+              "pct": 58.7
             }
           ],
           "stats": {
@@ -5468,22 +5478,27 @@
           "id": "hs_coach_type",
           "text": "What kind of coach?",
           "kind": "categorical",
-          "answered": 19,
+          "answered": 30,
           "options": [
             {
               "label": "Executive / leadership",
-              "count": 14,
-              "pct": 73.7
+              "count": 23,
+              "pct": 76.7
+            },
+            {
+              "label": "Cofounder or partnership",
+              "count": 2,
+              "pct": 6.7
             },
             {
               "label": "Life",
               "count": 4,
-              "pct": 21.1
+              "pct": 13.3
             },
             {
               "label": "Performance",
               "count": 1,
-              "pct": 5.3
+              "pct": 3.3
             }
           ]
         },
@@ -5491,17 +5506,17 @@
           "id": "hs_considered_no_go",
           "text": "In the last 12 months, have you considered seeking mental health support but didn't?",
           "kind": "ordinal",
-          "answered": 127,
+          "answered": 195,
           "options": [
             {
               "label": "Yes",
-              "count": 37,
-              "pct": 29.1
+              "count": 64,
+              "pct": 32.8
             },
             {
               "label": "No",
-              "count": 90,
-              "pct": 70.9
+              "count": 131,
+              "pct": 67.2
             }
           ],
           "stats": {
@@ -5517,16 +5532,16 @@
           "id": "hs_leave",
           "text": "In the last 12 months, have you taken a mental health leave or extended break from work?",
           "kind": "ordinal",
-          "answered": 128,
+          "answered": 196,
           "options": [
             {
               "label": "Yes",
-              "count": 15,
+              "count": 23,
               "pct": 11.7
             },
             {
               "label": "No",
-              "count": 113,
+              "count": 173,
               "pct": 88.3
             }
           ],
@@ -5543,7 +5558,7 @@
           "id": "hs_therapy_impact",
           "text": "How would you rate the overall impact of therapy on your life?",
           "kind": "scale",
-          "answered": 77,
+          "answered": 123,
           "stats": {
             "median": 6,
             "mean": 6.3,
@@ -5555,58 +5570,58 @@
           "options": [
             {
               "label": "0",
-              "count": 3,
-              "pct": 3.9
+              "count": 4,
+              "pct": 3.3
             },
             {
               "label": "1",
               "count": 2,
-              "pct": 2.6
+              "pct": 1.6
             },
             {
               "label": "2",
-              "count": 1,
-              "pct": 1.3
+              "count": 2,
+              "pct": 1.6
             },
             {
               "label": "3",
-              "count": 6,
-              "pct": 7.8
+              "count": 9,
+              "pct": 7.3
             },
             {
               "label": "4",
-              "count": 3,
-              "pct": 3.9
+              "count": 8,
+              "pct": 6.5
             },
             {
               "label": "5",
-              "count": 15,
-              "pct": 19.5
+              "count": 22,
+              "pct": 17.9
             },
             {
               "label": "6",
-              "count": 9,
-              "pct": 11.7
+              "count": 15,
+              "pct": 12.2
             },
             {
               "label": "7",
-              "count": 11,
-              "pct": 14.3
-            },
-            {
-              "label": "8",
-              "count": 10,
+              "count": 16,
               "pct": 13
             },
             {
+              "label": "8",
+              "count": 18,
+              "pct": 14.6
+            },
+            {
               "label": "9",
-              "count": 6,
-              "pct": 7.8
+              "count": 10,
+              "pct": 8.1
             },
             {
               "label": "10",
-              "count": 11,
-              "pct": 14.3
+              "count": 17,
+              "pct": 13.8
             }
           ]
         },
@@ -5614,65 +5629,70 @@
           "id": "hs_coach_impact",
           "text": "How would you rate the overall impact of coaching on your life?",
           "kind": "scale",
-          "answered": 45,
+          "answered": 74,
           "stats": {
             "median": 7,
-            "mean": 6.5,
+            "mean": 6.4,
             "min": 0,
             "max": 10,
             "p25": 5,
-            "p75": 9
+            "p75": 8
           },
           "options": [
             {
               "label": "0",
               "count": 2,
-              "pct": 4.4
+              "pct": 2.7
             },
             {
               "label": "1",
-              "count": 1,
-              "pct": 2.2
+              "count": 2,
+              "pct": 2.7
             },
             {
               "label": "2",
               "count": 2,
-              "pct": 4.4
+              "pct": 2.7
+            },
+            {
+              "label": "3",
+              "count": 4,
+              "pct": 5.4
             },
             {
               "label": "4",
-              "count": 3,
-              "pct": 6.7
+              "count": 5,
+              "pct": 6.8
             },
             {
               "label": "5",
-              "count": 7,
-              "pct": 15.6
+              "count": 10,
+              "pct": 13.5
             },
             {
               "label": "6",
-              "count": 6,
-              "pct": 13.3
+              "count": 8,
+              "pct": 10.8
             },
             {
               "label": "7",
-              "count": 8,
-              "pct": 17.8
+              "count": 13,
+              "pct": 17.6
             },
             {
               "label": "8",
-              "count": 4,
-              "pct": 8.9
+              "count": 11,
+              "pct": 14.9
             },
             {
               "label": "9",
-              "count": 5,
-              "pct": 11.1
+              "count": 8,
+              "pct": 10.8
             },
             {
               "label": "10",
-              "count": 7,
-              "pct": 15.6
+              "count": 9,
+              "pct": 12.2
             }
           ]
         },
@@ -5680,47 +5700,47 @@
           "id": "hs_barriers",
           "text": "What got in the way? (select all that apply)",
           "kind": "categorical",
-          "answered": 37,
+          "answered": 64,
           "options": [
             {
               "label": "Time",
-              "count": 23,
-              "pct": 62.2
-            },
-            {
-              "label": "Cost",
-              "count": 14,
-              "pct": 37.8
+              "count": 41,
+              "pct": 64.1
             },
             {
               "label": "Didn't know where to start",
-              "count": 14,
-              "pct": 37.8
+              "count": 25,
+              "pct": 39.1
+            },
+            {
+              "label": "Cost",
+              "count": 24,
+              "pct": 37.5
             },
             {
               "label": "Didn't think my issues were serious enough",
-              "count": 13,
-              "pct": 35.1
+              "count": 19,
+              "pct": 29.7
             },
             {
               "label": "Couldn't find someone who understood founders",
-              "count": 11,
+              "count": 19,
               "pct": 29.7
             },
             {
               "label": "Other",
-              "count": 5,
-              "pct": 13.5
-            },
-            {
-              "label": "Concerned about stigma or what investors/employees would think",
-              "count": 3,
-              "pct": 8.1
+              "count": 10,
+              "pct": 15.6
             },
             {
               "label": "Previous bad experience with mental health care",
-              "count": 3,
-              "pct": 8.1
+              "count": 6,
+              "pct": 9.4
+            },
+            {
+              "label": "Concerned about stigma or what investors/employees would think",
+              "count": 4,
+              "pct": 6.3
             }
           ]
         }
@@ -5733,52 +5753,52 @@
           "id": "med_current",
           "text": "Are you currently taking any of the following? Select all that apply. Responses are anonymous.",
           "kind": "categorical",
-          "answered": 126,
+          "answered": 192,
           "options": [
             {
               "label": "None of the above",
-              "count": 90,
-              "pct": 71.4
+              "count": 150,
+              "pct": 78.1
             },
             {
               "label": "SSRI or SNRI antidepressant (e.g., Lexapro, Zoloft, Prozac, Wellbutrin, Effexor)",
-              "count": 15,
-              "pct": 11.9
+              "count": 19,
+              "pct": 9.9
             },
             {
               "label": "Stimulant for ADHD (e.g., Adderall, Vyvanse, Concerta, Ritalin)",
-              "count": 15,
-              "pct": 11.9
+              "count": 17,
+              "pct": 8.9
             },
             {
               "label": "Benzodiazepine (e.g., Xanax, Ativan, Klonopin)",
               "count": 7,
-              "pct": 5.6
+              "pct": 3.6
             },
             {
               "label": "Other psychiatric medication",
-              "count": 6,
-              "pct": 4.8
+              "count": 7,
+              "pct": 3.6
             },
             {
               "label": "Prescription sleep medication (e.g., Ambien, Lunesta, trazodone)",
               "count": 3,
-              "pct": 2.4
+              "pct": 1.6
+            },
+            {
+              "label": "Mood stabilizer or antipsychotic (e.g., lithium, lamotrigine, quetiapine)",
+              "count": 2,
+              "pct": 1
             },
             {
               "label": "Prefer not to say",
               "count": 2,
-              "pct": 1.6
+              "pct": 1
             },
             {
               "label": "Beta blocker for performance or anxiety (e.g., propranolol)",
               "count": 1,
-              "pct": 0.8
-            },
-            {
-              "label": "Mood stabilizer or antipsychotic (e.g., lithium, lamotrigine, quetiapine)",
-              "count": 1,
-              "pct": 0.8
+              "pct": 0.5
             }
           ]
         }
@@ -5791,37 +5811,37 @@
           "id": "sub_alcohol",
           "text": "Alcohol",
           "kind": "ordinal",
-          "answered": 130,
+          "answered": 198,
           "options": [
             {
               "label": "Never",
-              "count": 24,
-              "pct": 18.5
+              "count": 33,
+              "pct": 16.7
             },
             {
               "label": "Once or twice",
-              "count": 29,
-              "pct": 22.3
+              "count": 38,
+              "pct": 19.2
             },
             {
               "label": "Monthly",
-              "count": 38,
-              "pct": 29.2
+              "count": 64,
+              "pct": 32.3
             },
             {
               "label": "Weekly",
-              "count": 21,
-              "pct": 16.2
+              "count": 38,
+              "pct": 19.2
             },
             {
               "label": "2-3 times per week",
-              "count": 14,
-              "pct": 10.8
+              "count": 20,
+              "pct": 10.1
             },
             {
               "label": "Daily or near-daily",
-              "count": 4,
-              "pct": 3.1
+              "count": 5,
+              "pct": 2.5
             }
           ],
           "stats": {
@@ -5837,42 +5857,42 @@
           "id": "sub_cannabis",
           "text": "Cannabis / marijuana",
           "kind": "ordinal",
-          "answered": 130,
+          "answered": 198,
           "options": [
             {
               "label": "Never",
-              "count": 72,
-              "pct": 55.4
+              "count": 118,
+              "pct": 59.6
             },
             {
               "label": "Once or twice",
-              "count": 36,
-              "pct": 27.7
+              "count": 43,
+              "pct": 21.7
             },
             {
               "label": "Monthly",
-              "count": 9,
-              "pct": 6.9
+              "count": 14,
+              "pct": 7.1
             },
             {
               "label": "Weekly",
-              "count": 2,
-              "pct": 1.5
+              "count": 7,
+              "pct": 3.5
             },
             {
               "label": "2-3 times per week",
-              "count": 2,
-              "pct": 1.5
+              "count": 4,
+              "pct": 2
             },
             {
               "label": "Daily or near-daily",
-              "count": 9,
-              "pct": 6.9
+              "count": 12,
+              "pct": 6.1
             }
           ],
           "stats": {
             "median": 0,
-            "mean": 0.9,
+            "mean": 0.8,
             "min": 0,
             "max": 5,
             "p25": 0,
@@ -5883,42 +5903,42 @@
           "id": "sub_nicotine",
           "text": "Nicotine (cigarettes, vapes, pouches)",
           "kind": "ordinal",
-          "answered": 129,
+          "answered": 197,
           "options": [
             {
               "label": "Never",
-              "count": 104,
-              "pct": 80.6
+              "count": 155,
+              "pct": 78.7
             },
             {
               "label": "Once or twice",
-              "count": 13,
-              "pct": 10.1
+              "count": 20,
+              "pct": 10.2
             },
             {
               "label": "Monthly",
-              "count": 4,
-              "pct": 3.1
+              "count": 5,
+              "pct": 2.5
             },
             {
               "label": "Weekly",
               "count": 1,
-              "pct": 0.8
+              "pct": 0.5
             },
             {
               "label": "2-3 times per week",
-              "count": 1,
-              "pct": 0.8
+              "count": 3,
+              "pct": 1.5
             },
             {
               "label": "Daily or near-daily",
-              "count": 6,
-              "pct": 4.7
+              "count": 13,
+              "pct": 6.6
             }
           ],
           "stats": {
             "median": 0,
-            "mean": 0.4,
+            "mean": 0.6,
             "min": 0,
             "max": 5,
             "p25": 0,
@@ -5929,27 +5949,27 @@
           "id": "sub_stimulants_no_rx",
           "text": "Stimulants obtained without a prescription (e.g., Adderall, cocaine)",
           "kind": "ordinal",
-          "answered": 129,
+          "answered": 197,
           "options": [
             {
               "label": "Never",
-              "count": 117,
-              "pct": 90.7
+              "count": 183,
+              "pct": 92.9
             },
             {
               "label": "Once or twice",
               "count": 9,
-              "pct": 7
+              "pct": 4.6
             },
             {
               "label": "Monthly",
               "count": 2,
-              "pct": 1.6
+              "pct": 1
             },
             {
               "label": "Weekly",
-              "count": 1,
-              "pct": 0.8
+              "count": 3,
+              "pct": 1.5
             },
             {
               "label": "2-3 times per week",
@@ -5975,17 +5995,17 @@
           "id": "sub_mdma",
           "text": "MDMA",
           "kind": "ordinal",
-          "answered": 129,
+          "answered": 197,
           "options": [
             {
               "label": "Never",
-              "count": 114,
-              "pct": 88.4
+              "count": 177,
+              "pct": 89.8
             },
             {
               "label": "Once or twice",
-              "count": 15,
-              "pct": 11.6
+              "count": 20,
+              "pct": 10.2
             },
             {
               "label": "Monthly",
@@ -6021,17 +6041,17 @@
           "id": "sub_psilocybin",
           "text": "Psilocybin (\"magic mushrooms\")",
           "kind": "ordinal",
-          "answered": 128,
+          "answered": 195,
           "options": [
             {
               "label": "Never",
-              "count": 99,
-              "pct": 77.3
+              "count": 152,
+              "pct": 77.9
             },
             {
               "label": "Once or twice",
-              "count": 29,
-              "pct": 22.7
+              "count": 43,
+              "pct": 22.1
             },
             {
               "label": "Monthly",
@@ -6067,17 +6087,17 @@
           "id": "sub_ayahuasca",
           "text": "Ayahuasca or DMT",
           "kind": "ordinal",
-          "answered": 128,
+          "answered": 196,
           "options": [
             {
               "label": "Never",
-              "count": 125,
-              "pct": 97.7
+              "count": 192,
+              "pct": 98
             },
             {
               "label": "Once or twice",
-              "count": 3,
-              "pct": 2.3
+              "count": 4,
+              "pct": 2
             },
             {
               "label": "Monthly",
@@ -6113,22 +6133,22 @@
           "id": "sub_lsd",
           "text": "LSD or other psychedelics",
           "kind": "ordinal",
-          "answered": 128,
+          "answered": 196,
           "options": [
             {
               "label": "Never",
-              "count": 115,
-              "pct": 89.8
+              "count": 180,
+              "pct": 91.8
             },
             {
               "label": "Once or twice",
-              "count": 11,
-              "pct": 8.6
+              "count": 14,
+              "pct": 7.1
             },
             {
               "label": "Monthly",
               "count": 2,
-              "pct": 1.6
+              "pct": 1
             },
             {
               "label": "Weekly",
@@ -6159,27 +6179,27 @@
           "id": "sub_ketamine",
           "text": "Ketamine (recreational, not prescribed)",
           "kind": "ordinal",
-          "answered": 129,
+          "answered": 197,
           "options": [
             {
               "label": "Never",
-              "count": 118,
-              "pct": 91.5
+              "count": 182,
+              "pct": 92.4
             },
             {
               "label": "Once or twice",
-              "count": 9,
-              "pct": 7
+              "count": 13,
+              "pct": 6.6
             },
             {
               "label": "Monthly",
               "count": 1,
-              "pct": 0.8
+              "pct": 0.5
             },
             {
               "label": "Weekly",
               "count": 1,
-              "pct": 0.8
+              "pct": 0.5
             },
             {
               "label": "2-3 times per week",
