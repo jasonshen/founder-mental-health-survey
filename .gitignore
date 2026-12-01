@@ -41,3 +41,11 @@ likert-interaction.png
 # to the public repo. The codebook is harmless on its own but lives next to
 # the response files so the whole folder is gitignored as a unit.
 /exports/
+
+# Local env backups — contain Supabase keys
+.env.local.backup*
+.env.*.backup*
+
+# Email send logs — contain respondent email addresses. Same rule as /exports/:
+# respondent data must NEVER reach the public repo.
+/scripts/.sent/
