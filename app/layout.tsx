@@ -43,8 +43,18 @@ const jetBrainsMono = JetBrains_Mono({
 // need to be listed here. The icons block below adds two extra sizes
 // served from /public so browsers that prefer a smaller or larger
 // favicon can pick the right one.
+// The fallback share description for every page that does not set its own.
+//
+// Next merges metadata shallowly: a page that exports `description` overrides
+// the meta description but still inherits this file's `openGraph` and
+// `twitter` blocks wholesale. So this one string is what shows on a social
+// card for a shared findings or results link, not just for the home page.
+//
+// It deliberately carries no respondent count. Three different cuts of the
+// data are in circulation (see docs/FINDINGS-PAGES-PLAN.md) and a number here
+// would have to be kept in step with whichever one wins.
 const SHARE_DESCRIPTION =
-  "Anonymous. ~10 min. Startup-specific stressors plus clinically validated measures. Made by YC founders, for YC founders.";
+  "Depression, anxiety, ADHD and burnout among venture-backed founders, measured with validated clinical screeners. The 2026 results, published in full.";
 
 export const metadata: Metadata = {
   title: "The Founder Mental Health Survey",
