@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { routes } from "@/lib/routes";
+import { SURVEY_OPEN } from "@/lib/survey-status";
 
 /* Arrow icon used inside the primary CTA. */
 function Arrow() {
@@ -23,7 +24,8 @@ function Arrow() {
 }
 
 /**
- * About-page CTA. Results are the primary action; taking the survey is secondary.
+ * About-page CTA. The survey is closed, so results are the only action; the
+ * secondary "take the survey" link returns if SURVEY_OPEN flips back.
  */
 export default function CohortPicker() {
   return (
@@ -33,10 +35,16 @@ export default function CohortPicker() {
         <Arrow />
       </Link>
       <span className="btn-meta">
-        266 founders and counting ·{" "}
-        <Link href="/survey" style={{ color: "var(--orange)", textDecoration: "underline" }}>
-          Take the survey
-        </Link>
+        {SURVEY_OPEN ? (
+          <>
+            266 founders and counting ·{" "}
+            <Link href="/survey" style={{ color: "var(--orange)", textDecoration: "underline" }}>
+              Take the survey
+            </Link>
+          </>
+        ) : (
+          <>266 founders took part · now closed</>
+        )}
       </span>
     </div>
   );

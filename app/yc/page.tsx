@@ -2,6 +2,7 @@ import Link from "next/link";
 import AuthorPair from "@/components/AuthorPair";
 import QuoteRotator from "@/components/QuoteRotator";
 import { routes } from "@/lib/routes";
+import { SURVEY_OPEN } from "@/lib/survey-status";
 
 /* Plus/minus toggle on accordion summaries. The vertical bar collapses
    to scaleY(0) when the parent <details> is open, leaving the
@@ -67,7 +68,11 @@ export default function YcLandingPage() {
           <span className="left">
             2026 Research <span className="tick">●</span>
           </span>
-          <span>Confidential · Anonymous · ~10 min</span>
+          <span>
+            {SURVEY_OPEN
+              ? "Confidential · Anonymous · ~10 min"
+              : "Confidential · Anonymous · Closed"}
+          </span>
         </div>
 
         <h1 className="title title-l serif">
@@ -104,10 +109,16 @@ export default function YcLandingPage() {
             See the 2026 results →
           </Link>
           <span className="btn-meta">
-            266 founders and counting ·{" "}
-            <Link href="/survey/begin?cohort=yc" style={{ color: "var(--orange)", textDecoration: "underline" }}>
-              Take the survey (YC)
-            </Link>
+            {SURVEY_OPEN ? (
+              <>
+                266 founders and counting ·{" "}
+                <Link href="/survey/begin?cohort=yc" style={{ color: "var(--orange)", textDecoration: "underline" }}>
+                  Take the survey (YC)
+                </Link>
+              </>
+            ) : (
+              <>266 founders took part · now closed</>
+            )}
           </span>
         </div>
 
@@ -180,7 +191,7 @@ export default function YcLandingPage() {
 
         <p className="fmhs-deck short" style={{ marginTop: 32, fontSize: 14, color: "var(--ink-2)" }}>
           Not a YC founder? Take the{" "}
-          <Link href="/survey">general founders version</Link> instead.
+          <Link href="/survey">general founders version</Link>.
         </p>
 
         <footer className="foot">

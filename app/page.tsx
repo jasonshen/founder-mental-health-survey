@@ -117,7 +117,7 @@ export default function AboutPage() {
                 capture not just how driven you are but <em>why</em>, and
                 what you&apos;re driving toward. See{" "}
                 <Link href="/yc">our YC version</Link> or the{" "}
-                <Link href="/survey">general version</Link> to take it.
+                <Link href="/survey">general version</Link>.
               </p>
             </div>
           </details>

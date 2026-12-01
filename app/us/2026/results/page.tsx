@@ -396,13 +396,10 @@ export default function Results2026Page() {
         2026 Results<span className="accent">.</span>
       </h1>
       <p className="fmhs-deck">
-        {totals.responses} founders have taken the survey so far. Below
-        is the full picture — who they are, what they&apos;re building, and how
-        they&apos;re doing across validated clinical screeners and
-        founder-specific dimensions.{" "}
-        <Link href="/survey" style={{ color: "var(--orange)" }}>
-          Add your voice&nbsp;→
-        </Link>
+        {totals.responses} founders took the survey. Below is the full
+        picture — who they are, what they were building, and how they were
+        doing across validated clinical screeners and founder-specific
+        dimensions.
       </p>
 
       {/* ─── Stat band ─────────────────────────────────────────────── */}

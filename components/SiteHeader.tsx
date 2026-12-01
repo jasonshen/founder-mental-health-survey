@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { routes, isNavHidden } from "@/lib/routes";
+import { SURVEY_OPEN } from "@/lib/survey-status";
 
 /**
  * Global site header.
@@ -11,10 +12,10 @@ import { routes, isNavHidden } from "@/lib/routes";
  * reached by direct link, and neither the results page nor the findings were
  * reachable from the home page. This is that header.
  *
- * Deliberately four items and one action. "Take the survey" points at /survey
- * rather than a cohort-specific entry: the consent screener asks the cohort
- * question outright and the respondent's answer is authoritative, so the entry
- * URL only seeds a default.
+ * Three items, plus a "Take the survey" action that appears only while the
+ * survey is open. It points at /survey rather than a cohort-specific entry:
+ * the consent screener asks the cohort question outright and the respondent's
+ * answer is authoritative, so the entry URL only seeds a default.
  *
  * The header hides itself inside the survey flow, where a nav bar would invite
  * people to wander off mid-instrument and lose their progress. That rule lives
@@ -53,9 +54,11 @@ export default function SiteHeader() {
             </li>
           ))}
         </ul>
-        <Link href={routes.survey} className="site-nav-cta">
-          Take the survey
-        </Link>
+        {SURVEY_OPEN && (
+          <Link href={routes.survey} className="site-nav-cta">
+            Take the survey
+          </Link>
+        )}
       </nav>
     </header>
   );

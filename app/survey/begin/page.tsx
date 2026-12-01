@@ -26,6 +26,8 @@ import Textarea from "@/components/QuestionTypes/Textarea";
 import NumberBounded from "@/components/QuestionTypes/NumberBounded";
 import CrisisResourcesBlock from "@/components/CrisisResourcesBlock";
 import PageChrome from "@/components/PageChrome";
+import SurveyClosedNotice from "@/components/SurveyClosedNotice";
+import { SURVEY_OPEN } from "@/lib/survey-status";
 
 // Bump this when the question set changes, to invalidate stale drafts.
 const SURVEY_VERSION = "v5-2026-05";
@@ -542,6 +544,10 @@ export default function SurveyPage() {
   // seed on mount. Defaults to orange if cohort isn't set yet.
   const theme: "orange" | "slate" =
     responses.cohort === "general" ? "slate" : "orange";
+
+  // Survey closed. This sits after every hook has run — an early return
+  // above them would change hook order between renders.
+  if (!SURVEY_OPEN) return <SurveyClosedNotice />;
 
   // Resume prompt
   if (showResumePrompt && pendingDraft) {

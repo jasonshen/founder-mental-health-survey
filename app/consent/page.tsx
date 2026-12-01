@@ -3,6 +3,8 @@
 import { useState, useEffect, Suspense } from "react";
 import { useRouter, useSearchParams } from "next/navigation";
 import PageChrome from "@/components/PageChrome";
+import SurveyClosedNotice from "@/components/SurveyClosedNotice";
+import { SURVEY_OPEN } from "@/lib/survey-status";
 
 // localStorage keys the survey reads on mount to seed section_company.
 // Mirrors fmh_survey_draft format in app/survey/begin/page.tsx.
@@ -349,6 +351,8 @@ function ConsentInner() {
 }
 
 export default function ConsentPage() {
+  if (!SURVEY_OPEN) return <SurveyClosedNotice />;
+
   // useSearchParams requires a Suspense boundary in App Router.
   return (
     <Suspense fallback={null}>
