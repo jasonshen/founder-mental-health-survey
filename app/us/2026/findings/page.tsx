@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import PageChrome from "@/components/PageChrome";
 import { getFindings, getGuides } from "@/lib/findings";
+import { routes } from "@/lib/routes";
 
 export const metadata: Metadata = {
   title: "Findings — Founder Mental Health Survey",
@@ -22,7 +23,7 @@ export default function FindingsIndex() {
       <p className="fmhs-deck">
         Five writeups on what the 2026 survey found, by Jason Shen and Keegan
         Walden. For the underlying tables and distributions, see the{" "}
-        <Link href="/results/2026" style={{ color: "var(--orange)" }}>
+        <Link href={routes.results()} style={{ color: "var(--orange)" }}>
           full 2026 results
         </Link>
         .
@@ -31,7 +32,7 @@ export default function FindingsIndex() {
       <ol className="fnd-index">
         {findings.map((d, i) => (
           <li key={d.slug}>
-            <Link href={`/findings/${d.slug}`} className="fnd-card">
+            <Link href={routes.finding(d.slug)} className="fnd-card">
               <span className="fnd-card-num">{String(i + 1).padStart(2, "0")}</span>
               <span className="fnd-card-body">
                 <span className="fnd-card-title">{d.title}</span>
@@ -55,7 +56,7 @@ export default function FindingsIndex() {
       <ul className="fnd-guide-list">
         {guides.map((g) => (
           <li key={g.slug}>
-            <Link href={`/findings/${g.slug}`}>{g.title}</Link>
+            <Link href={routes.finding(g.slug)}>{g.title}</Link>
             <span className="fnd-guide-meta">
               {g.author} · {g.readingMinutes} min read
             </span>
@@ -64,7 +65,7 @@ export default function FindingsIndex() {
       </ul>
 
       <p className="fnd-p" style={{ marginTop: 36 }}>
-        <Link href="/findings/about-the-sample" style={{ color: "var(--orange)" }}>
+        <Link href={routes.sampleNote()} style={{ color: "var(--orange)" }}>
           About the sample&nbsp;→
         </Link>{" "}
         — who took the survey, and what these findings can and cannot support.

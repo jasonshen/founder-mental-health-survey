@@ -5,6 +5,7 @@ import PageChrome from "@/components/PageChrome";
 import ArticleBody from "@/components/ArticleBody";
 import SupportFooter from "@/components/SupportFooter";
 import { getDoc, getFindings, getSampleNote, getAllSlugs } from "@/lib/findings";
+import { routes } from "@/lib/routes";
 
 export function generateStaticParams() {
   return getAllSlugs().map((slug) => ({ slug }));
@@ -50,7 +51,7 @@ export default async function FindingPage({
       theme="slate"
     >
       <p className="eyebrow">
-        <Link href="/findings" className="fnd-crumb">
+        <Link href={routes.findings()} className="fnd-crumb">
           Findings
         </Link>
       </p>
@@ -63,7 +64,7 @@ export default async function FindingPage({
         {isFinding && (
           <>
             {" · "}
-            <Link href="/findings/about-the-sample">About the sample</Link>
+            <Link href={routes.sampleNote()}>About the sample</Link>
           </>
         )}
       </p>
@@ -76,8 +77,8 @@ export default async function FindingPage({
         <p className="fnd-sample-ptr">
           These figures come from the 2026 survey. For the full tables and
           distributions behind them, see the{" "}
-          <Link href="/results/2026">2026 results</Link>, and{" "}
-          <Link href="/findings/about-the-sample">about the sample</Link> for who
+          <Link href={routes.results()}>2026 results</Link>, and{" "}
+          <Link href={routes.sampleNote()}>about the sample</Link> for who
           took part.
         </p>
       )}
@@ -85,7 +86,7 @@ export default async function FindingPage({
       {(prev || next) && (
         <nav className="fnd-pager">
           {prev ? (
-            <Link href={`/findings/${prev.slug}`} className="fnd-pager-link">
+            <Link href={routes.finding(prev.slug)} className="fnd-pager-link">
               <span className="fnd-pager-dir">← Previous</span>
               <span className="fnd-pager-title">{prev.title}</span>
             </Link>
@@ -93,7 +94,7 @@ export default async function FindingPage({
             <span />
           )}
           {next && (
-            <Link href={`/findings/${next.slug}`} className="fnd-pager-link next">
+            <Link href={routes.finding(next.slug)} className="fnd-pager-link next">
               <span className="fnd-pager-dir">Next →</span>
               <span className="fnd-pager-title">{next.title}</span>
             </Link>

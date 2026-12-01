@@ -1,6 +1,7 @@
 import Link from "next/link";
 import AuthorPair from "@/components/AuthorPair";
 import QuoteRotator from "@/components/QuoteRotator";
+import { routes } from "@/lib/routes";
 
 function Plus() {
   return (
@@ -70,7 +71,7 @@ export default function GeneralLandingPage() {
         </div>
 
         <div className="cta-row">
-          <Link href="/results/2026" className="btn">
+          <Link href={routes.results()} className="btn">
             See the 2026 results →
           </Link>
           <span className="btn-meta">

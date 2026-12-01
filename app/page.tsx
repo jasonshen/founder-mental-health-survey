@@ -1,6 +1,7 @@
 import Link from "next/link";
 import AuthorPair from "@/components/AuthorPair";
 import CohortPicker from "@/components/CohortPicker";
+import FindingsBand from "@/components/FindingsBand";
 
 function Plus() {
   return (
@@ -62,6 +63,11 @@ export default function AboutPage() {
         </p>
 
         <CohortPicker />
+
+        <FindingsBand
+          className="home-findings"
+          sub="What the 2026 survey found, written up by Jason Shen and Keegan Walden."
+        />
 
         <div className="acc-list" style={{ marginTop: 40 }}>
           <details className="acc" open>

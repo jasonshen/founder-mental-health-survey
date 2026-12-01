@@ -1,6 +1,7 @@
 import Link from "next/link";
 import AuthorPair from "@/components/AuthorPair";
 import QuoteRotator from "@/components/QuoteRotator";
+import { routes } from "@/lib/routes";
 
 /* Plus/minus toggle on accordion summaries. The vertical bar collapses
    to scaleY(0) when the parent <details> is open, leaving the
@@ -99,7 +100,7 @@ export default function YcLandingPage() {
         </div>
 
         <div className="cta-row">
-          <Link href="/results/2026" className="btn">
+          <Link href={routes.results()} className="btn">
             See the 2026 results →
           </Link>
           <span className="btn-meta">

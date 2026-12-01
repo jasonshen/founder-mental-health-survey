@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { routes } from "@/lib/routes";
 
 /* Arrow icon used inside the primary CTA. */
 function Arrow() {
@@ -27,7 +28,7 @@ function Arrow() {
 export default function CohortPicker() {
   return (
     <div className="cta-row" style={{ marginTop: 32 }}>
-      <Link href="/results/2026" className="btn">
+      <Link href={routes.results()} className="btn">
         See the 2026 results
         <Arrow />
       </Link>

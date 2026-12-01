@@ -2,8 +2,9 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import PageChrome from "@/components/PageChrome";
 import aggregates from "./aggregates.json";
-import { getFindings } from "@/lib/findings";
 import { CURATED_QUOTES } from "./quotes";
+import { routes } from "@/lib/routes";
+import FindingsBand from "@/components/FindingsBand";
 
 export const metadata: Metadata = {
   title: "2026 Results — Founder Mental Health Survey",
@@ -373,8 +374,6 @@ export default function Results2026Page() {
 
   const lifeQ = (id: string) => sec("life_outlook")?.questions.find((x) => x.id === id);
   const hsQ = (id: string) => sec("help_seeking")?.questions.find((x) => x.id === id);
-  const findings = getFindings();
-
   const therapyYesPct = hsQ("hs_therapy_ever")?.options?.find((o) => o.label === "Yes")?.pct ?? 0;
   const coachYesPct = hsQ("hs_coach_ever")?.options?.find((o) => o.label === "Yes")?.pct ?? 0;
   const consideredPct = hsQ("hs_considered_no_go")?.options?.find((o) => o.label === "Yes")?.pct ?? 0;
@@ -418,30 +417,7 @@ export default function Results2026Page() {
 
       {/* ─── Findings: the written analysis ────────────────────────── */}
 
-      <section className="findings-band">
-        <div className="findings-band-h">
-          <span className="findings-band-label">Findings</span>
-          <Link href="/findings" className="findings-band-all">
-            All findings&nbsp;→
-          </Link>
-        </div>
-        <p className="findings-band-sub">
-          Five writeups on what these numbers mean, by Jason Shen and Keegan
-          Walden. The tables below are the underlying data.
-        </p>
-        <ol className="findings-band-list">
-          {findings.map((f, i) => (
-            <li key={f.slug}>
-              <Link href={`/findings/${f.slug}`}>
-                <span className="findings-band-num">
-                  {String(i + 1).padStart(2, "0")}
-                </span>
-                <span className="findings-band-title">{f.title}</span>
-              </Link>
-            </li>
-          ))}
-        </ol>
-      </section>
+      <FindingsBand sub="Five writeups on what these numbers mean, by Jason Shen and Keegan Walden. The tables below are the underlying data." />
 
       {/* ─── Table of contents ─────────────────────────────────────── */}
 
