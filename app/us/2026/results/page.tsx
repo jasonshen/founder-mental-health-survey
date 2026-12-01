@@ -3,6 +3,8 @@ import type { Metadata } from "next";
 import PageChrome from "@/components/PageChrome";
 import aggregates from "./aggregates.json";
 import { CURATED_QUOTES } from "./quotes";
+import { routes } from "@/lib/routes";
+import FindingsBand from "@/components/FindingsBand";
 
 export const metadata: Metadata = {
   title: "2026 Results — Founder Mental Health Survey",
@@ -372,28 +374,32 @@ export default function Results2026Page() {
 
   const lifeQ = (id: string) => sec("life_outlook")?.questions.find((x) => x.id === id);
   const hsQ = (id: string) => sec("help_seeking")?.questions.find((x) => x.id === id);
+  // The data page earns a freshness stamp more than it earns boilerplate.
+  const updated = new Date(`${aggregates.generatedAt}T00:00:00Z`).toLocaleDateString("en-US", {
+    month: "long",
+    day: "numeric",
+    year: "numeric",
+    timeZone: "UTC",
+  });
+
   const therapyYesPct = hsQ("hs_therapy_ever")?.options?.find((o) => o.label === "Yes")?.pct ?? 0;
   const coachYesPct = hsQ("hs_coach_ever")?.options?.find((o) => o.label === "Yes")?.pct ?? 0;
   const consideredPct = hsQ("hs_considered_no_go")?.options?.find((o) => o.label === "Yes")?.pct ?? 0;
 
   return (
     <PageChrome
-      left="FMHS · 2026 Results"
-      right="Aggregate · Anonymous"
+      left="2026 Results"
+      right={`Updated ${updated}`}
       theme="slate"
     >
-      <p className="eyebrow">The Founder Mental Health Survey</p>
       <h1 className="fmhs-title">
         2026 Results<span className="accent">.</span>
       </h1>
       <p className="fmhs-deck">
-        {totals.responses} founders have taken the survey so far. Below
-        is the full picture — who they are, what they&apos;re building, and how
-        they&apos;re doing across validated clinical screeners and
-        founder-specific dimensions.{" "}
-        <Link href="/survey" style={{ color: "var(--orange)" }}>
-          Add your voice&nbsp;→
-        </Link>
+        {totals.responses} founders took the survey. Below is the full
+        picture — who they are, what they were building, and how they were
+        doing across validated clinical screeners and founder-specific
+        dimensions.
       </p>
 
       {/* ─── Stat band ─────────────────────────────────────────────── */}
@@ -412,6 +418,10 @@ export default function Results2026Page() {
           <div className="stat-lab">YC founders</div>
         </div>
       </div>
+
+      {/* ─── Findings: the written analysis ────────────────────────── */}
+
+      <FindingsBand />
 
       {/* ─── Table of contents ─────────────────────────────────────── */}
 

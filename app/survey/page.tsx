@@ -1,6 +1,8 @@
 import Link from "next/link";
 import AuthorPair from "@/components/AuthorPair";
 import QuoteRotator from "@/components/QuoteRotator";
+import { routes } from "@/lib/routes";
+import { SURVEY_OPEN } from "@/lib/survey-status";
 
 function Plus() {
   return (
@@ -45,9 +47,13 @@ export default function GeneralLandingPage() {
       <div className="page">
         <div className="label-row">
           <span className="left">
-            FMHS · 2026 Research <span className="tick">●</span>
+            2026 Research <span className="tick">●</span>
           </span>
-          <span>Confidential · Anonymous · ~10 min</span>
+          <span>
+            {SURVEY_OPEN
+              ? "Confidential · Anonymous · ~10 min"
+              : "Confidential · Anonymous · Closed"}
+          </span>
         </div>
 
         <h1 className="title title-l serif">
@@ -70,14 +76,20 @@ export default function GeneralLandingPage() {
         </div>
 
         <div className="cta-row">
-          <Link href="/results/2026" className="btn">
+          <Link href={routes.results()} className="btn">
             See the 2026 results →
           </Link>
           <span className="btn-meta">
-            266 founders and counting ·{" "}
-            <Link href="/survey/begin?cohort=general" style={{ color: "var(--orange)", textDecoration: "underline" }}>
-              Take the survey
-            </Link>
+            {SURVEY_OPEN ? (
+              <>
+                266 founders and counting ·{" "}
+                <Link href="/survey/begin?cohort=general" style={{ color: "var(--orange)", textDecoration: "underline" }}>
+                  Take the survey
+                </Link>
+              </>
+            ) : (
+              <>266 founders took part · now closed</>
+            )}
           </span>
         </div>
 

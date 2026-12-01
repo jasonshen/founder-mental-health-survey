@@ -1,5 +1,5 @@
 /**
- * Build the public aggregates JSON that powers the /results/2026 page.
+ * Build the public aggregates JSON that powers the /us/2026/results page.
  *
  * Usage:
  *   npx tsx scripts/build-results-aggregates.ts <exports-dir> [out.json]
@@ -8,7 +8,7 @@
  * produced by export-flat-csv.ts) and emits ONLY aggregate counts —
  * never row-level data — to:
  *
- *   app/results/2026/aggregates.json   (default; safe to commit)
+ *   app/us/2026/results/aggregates.json   (default; safe to commit)
  *
  * The flat CSV encodes single_select / dropdown answers as the 0-based
  * index into the question's options; the codebook maps those indices back
@@ -170,7 +170,7 @@ function main() {
     process.exit(1);
   }
   const dir = resolve(dirArg);
-  const outPath = resolve(outArg ?? "app/results/2026/aggregates.json");
+  const outPath = resolve(outArg ?? "app/us/2026/results/aggregates.json");
 
   const flat = parseCsv(readFileSync(join(dir, "flat-responses.csv"), "utf8"));
   const codebook = parseCsv(readFileSync(join(dir, "codebook.csv"), "utf8"));

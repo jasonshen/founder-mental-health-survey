@@ -1,6 +1,7 @@
 import Link from "next/link";
 import AuthorPair from "@/components/AuthorPair";
 import CohortPicker from "@/components/CohortPicker";
+import FindingsBand from "@/components/FindingsBand";
 
 function Plus() {
   return (
@@ -45,7 +46,7 @@ export default function AboutPage() {
       <div className="page">
         <div className="label-row">
           <span className="left">
-            FMHS · About <span className="tick">●</span>
+            About <span className="tick">●</span>
           </span>
           <span>Confidential · Anonymous · Open source</span>
         </div>
@@ -62,6 +63,8 @@ export default function AboutPage() {
         </p>
 
         <CohortPicker />
+
+        <FindingsBand className="home-findings" />
 
         <div className="acc-list" style={{ marginTop: 40 }}>
           <details className="acc" open>
@@ -111,7 +114,7 @@ export default function AboutPage() {
                 capture not just how driven you are but <em>why</em>, and
                 what you&apos;re driving toward. See{" "}
                 <Link href="/yc">our YC version</Link> or the{" "}
-                <Link href="/survey">general version</Link> to take it.
+                <Link href="/survey">general version</Link>.
               </p>
             </div>
           </details>
