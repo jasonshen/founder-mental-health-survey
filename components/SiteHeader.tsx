@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { routes } from "@/lib/routes";
+import { routes, isNavHidden } from "@/lib/routes";
 
 /**
  * Global site header.
@@ -17,7 +17,8 @@ import { routes } from "@/lib/routes";
  * URL only seeds a default.
  *
  * The header hides itself inside the survey flow, where a nav bar would invite
- * people to wander off mid-instrument and lose their progress.
+ * people to wander off mid-instrument and lose their progress. That rule lives
+ * in lib/routes.ts, because the page chrome depends on it too.
  */
 
 const NAV = [
@@ -26,12 +27,9 @@ const NAV = [
   { href: routes.home, label: "About" },
 ];
 
-/** Routes where the header is suppressed: the survey run and admin. */
-const HIDDEN = [/^\/survey\/begin/, /^\/consent/, /^\/admin/, /^\/results\/[^/]+$/, /^\/email/];
-
 export default function SiteHeader() {
   const pathname = usePathname() ?? "/";
-  if (HIDDEN.some((re) => re.test(pathname))) return null;
+  if (isNavHidden(pathname)) return null;
 
   const isActive = (href: string) =>
     href === "/" ? pathname === "/" : pathname.startsWith(href);

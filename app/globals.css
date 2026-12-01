@@ -2283,7 +2283,9 @@ ol.fnd-list-num { list-style: decimal outside; }
   z-index: 40;
   background: color-mix(in srgb, var(--bg) 92%, transparent);
   backdrop-filter: saturate(140%) blur(8px);
-  border-bottom: 1px solid var(--line);
+  /* Faint on purpose: the page's own label row carries a dark rule a few
+     pixels below, and two strong horizontal lines read as a double divider. */
+  border-bottom: 1px solid var(--line-2);
 }
 .site-nav {
   max-width: 760px;

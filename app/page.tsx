@@ -46,7 +46,7 @@ export default function AboutPage() {
       <div className="page">
         <div className="label-row">
           <span className="left">
-            FMHS · About <span className="tick">●</span>
+            About <span className="tick">●</span>
           </span>
           <span>Confidential · Anonymous · Open source</span>
         </div>

@@ -15,8 +15,7 @@ export default function FindingsIndex() {
   const guides = getGuides();
 
   return (
-    <PageChrome left="FMHS · Findings" right="Aggregate · Anonymous" theme="slate">
-      <p className="eyebrow">The Founder Mental Health Survey</p>
+    <PageChrome left="Findings" theme="slate">
       <h1 className="fmhs-title">
         Findings<span className="accent">.</span>
       </h1>

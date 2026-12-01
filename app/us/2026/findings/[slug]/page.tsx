@@ -46,8 +46,7 @@ export default async function FindingPage({
 
   return (
     <PageChrome
-      left={isFinding ? `FMHS · Finding ${idx + 1} of ${findings.length}` : "FMHS · Guide"}
-      right="Aggregate · Anonymous"
+      left={isFinding ? `Finding ${idx + 1} of ${findings.length}` : "Guide"}
       theme="slate"
     >
       <p className="eyebrow">

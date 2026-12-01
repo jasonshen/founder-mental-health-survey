@@ -39,3 +39,19 @@ export const routes = {
 export function studyLabel(s: Study = CURRENT): string {
   return `${s.regionLabel} ${s.year}`;
 }
+
+/**
+ * Routes where the global header is suppressed: the survey run itself, the
+ * private report, and admin. A nav bar mid-instrument invites people to
+ * wander off and lose progress.
+ *
+ * These are also the pages whose PageChrome label row should keep the
+ * "FMHS · " prefix — with no header above them, that line carries the
+ * identity. Everywhere else the header already does, so the prefix would
+ * just repeat it.
+ */
+const NAV_HIDDEN = [/^\/survey\/begin/, /^\/consent/, /^\/admin/, /^\/email/, /^\/results\/[^/]+$/];
+
+export function isNavHidden(pathname: string): boolean {
+  return NAV_HIDDEN.some((re) => re.test(pathname));
+}

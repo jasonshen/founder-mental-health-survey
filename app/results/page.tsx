@@ -11,7 +11,7 @@ function ResultsContent() {
 
   if (!token) {
     return (
-      <PageChrome left="FMHS · Results" right="Anonymous">
+      <PageChrome left="Results" right="Anonymous">
         <div className="alert alert-error" role="alert">
           <p className="alert-h">No token provided.</p>
           <ul>
@@ -29,7 +29,7 @@ export default function ResultsPage() {
   return (
     <Suspense
       fallback={
-        <PageChrome left="FMHS · Results" right="Loading">
+        <PageChrome left="Results" right="Loading">
           <p className="fmhs-deck">Loading…</p>
         </PageChrome>
       }

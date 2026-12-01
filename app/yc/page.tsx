@@ -65,7 +65,7 @@ export default function YcLandingPage() {
       <div className="page">
         <div className="label-row">
           <span className="left">
-            FMHS · 2026 Research <span className="tick">●</span>
+            2026 Research <span className="tick">●</span>
           </span>
           <span>Confidential · Anonymous · ~10 min</span>
         </div>
