@@ -64,10 +64,7 @@ export default function AboutPage() {
 
         <CohortPicker />
 
-        <FindingsBand
-          className="home-findings"
-          sub="What the 2026 survey found, written up by Jason Shen and Keegan Walden."
-        />
+        <FindingsBand className="home-findings" />
 
         <div className="acc-list" style={{ marginTop: 40 }}>
           <details className="acc" open>

@@ -1,19 +1,19 @@
 import Link from "next/link";
-import { getFindings } from "@/lib/findings";
+import { getFindings, FINDINGS_BLURB } from "@/lib/findings";
 import { routes } from "@/lib/routes";
 
 /**
- * The five writeups, as a compact linked list.
+ * The findings, as a compact linked list.
  *
  * Used on the results page (between the stat band and the section navigation)
  * and on the home page, so that someone arriving from a shared article link
  * can find the other four.
  */
 export default function FindingsBand({
-  sub,
+  sub = FINDINGS_BLURB,
   className,
 }: {
-  sub: string;
+  sub?: string;
   className?: string;
 }) {
   const findings = getFindings();

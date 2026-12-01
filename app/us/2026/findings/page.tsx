@@ -1,13 +1,12 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import PageChrome from "@/components/PageChrome";
-import { getFindings, getGuides } from "@/lib/findings";
+import { getFindings, getGuides, FINDINGS_BLURB, GUIDES_BLURB } from "@/lib/findings";
 import { routes } from "@/lib/routes";
 
 export const metadata: Metadata = {
   title: "Findings — Founder Mental Health Survey",
-  description:
-    "Five writeups from the 2026 Founder Mental Health Survey: depression and anxiety, ADHD, coaching and therapy, ambition and motivation, and cofounder dynamics.",
+  description: FINDINGS_BLURB,
 };
 
 export default function FindingsIndex() {
@@ -19,14 +18,7 @@ export default function FindingsIndex() {
       <h1 className="fmhs-title">
         Findings<span className="accent">.</span>
       </h1>
-      <p className="fmhs-deck">
-        Five writeups on what the 2026 survey found, by Jason Shen and Keegan
-        Walden. For the underlying tables and distributions, see the{" "}
-        <Link href={routes.results()} style={{ color: "var(--orange)" }}>
-          full 2026 results
-        </Link>
-        .
-      </p>
+      <p className="fmhs-deck">{FINDINGS_BLURB}</p>
 
       <ol className="fnd-index">
         {findings.map((d, i) => (
@@ -48,10 +40,7 @@ export default function FindingsIndex() {
       <h2 className="fnd-h2" style={{ marginTop: 44 }}>
         Guides
       </h2>
-      <p className="fnd-p">
-        Practical pieces the findings refer to, on finding a coach and on
-        working through cofounder conflict.
-      </p>
+      <p className="fnd-p">{GUIDES_BLURB}</p>
       <ul className="fnd-guide-list">
         {guides.map((g) => (
           <li key={g.slug}>

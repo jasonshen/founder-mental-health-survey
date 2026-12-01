@@ -421,7 +421,7 @@ export default function Results2026Page() {
 
       {/* ─── Findings: the written analysis ────────────────────────── */}
 
-      <FindingsBand sub="Five writeups on what these numbers mean, by Jason Shen and Keegan Walden. The tables below are the underlying data." />
+      <FindingsBand />
 
       {/* ─── Table of contents ─────────────────────────────────────── */}
 

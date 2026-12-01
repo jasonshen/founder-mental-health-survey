@@ -22,6 +22,17 @@ export interface Doc {
   readingMinutes: number;
 }
 
+/**
+ * Standing descriptions of the two collections.
+ *
+ * Deliberately free of author names and counts: contributors and pieces will
+ * be added over time, and copy that enumerates either goes stale silently.
+ */
+export const FINDINGS_BLURB =
+  "Targeted analyses on specific demographics or aspects of mental health from our data.";
+export const GUIDES_BLURB =
+  "Practical guidance on the issues these findings raise.";
+
 const ROOT = join(process.cwd(), "content");
 
 function parseFrontmatter(raw: string): { data: Record<string, string | string[]>; body: string } {

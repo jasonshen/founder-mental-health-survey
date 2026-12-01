@@ -20,8 +20,8 @@ export default function SurveyClosedNotice() {
       </h1>
 
       <p className="fmhs-deck">
-        Thank you to the founders who took it. The 2026 results are published in
-        full, along with five writeups on what they mean.
+        Thank you to the founders who took it. The 2026 results are published
+        in full, along with the findings drawn from them.
       </p>
 
       <div className="cta-row" style={{ marginTop: 28 }}>
